@@ -3,9 +3,19 @@
   "failed_count": 0,
   "sold_out_events": [
     {
+      "url": "https://www.ticketweb.ca/event/blue-hawaii-w-silkrad-heavy-double-dragon-tickets/14372114",
+      "title": "Tickets for Blue Hawaii w/ Silkr\u2205ad Heavy Industries & Victrix - Winterruption YEG 2027",
+      "event_dt": "2027-01-22T22:15:00+00:00"
+    },
+    {
       "url": "https://www.ticketweb.ca/event/bonnie-prince-billy-hollywood-theatre-tickets/14851793",
       "title": "Tickets for Bonnie Prince Billy, Tiny Vipers",
-      "event_dt": "2027-01-29T00:00:00+00:00"
+      "event_dt": "2027-01-28T20:00:00+00:00"
+    },
+    {
+      "url": "https://www.ticketweb.ca/event/nick-colletti-the-laugh-shop-tickets/14304934",
+      "title": "Tickets for Nick Colletti",
+      "event_dt": "2027-06-25T19:00:00+00:00"
     }
   ],
   "failed_urls": []
