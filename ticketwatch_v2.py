@@ -1044,11 +1044,13 @@ def telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_correcti
     if not (TG_TOKEN and TG_CHAT):
         return
 
-    urgent = [row for row in limit_alert_rows if row[3] != "STILL"]
-    still = [row for row in limit_alert_rows if row[3] == "STILL"]
-    if urgent:
+    # low_stock: the page limit is 4 but the + button stops at 3 or fewer.
+    # A 2-pack that is simply capped at 2 is not "running out", so it is not texted.
+    # Already-known low stock is included too. The first cloud scan hid those, so they never arrived.
+    low_stock = [row for row in limit_alert_rows if row[2].get("reason") == "low_stock"]
+    if low_stock:
         lines = []
-        for event, url, alert, status in urgent:
+        for event, url, alert, status in low_stock:
             title = _tg_escape((event.get("title") or "").replace("Tickets for ", "").strip())
             when = ""
             if event.get("event_dt"):
@@ -1059,8 +1061,6 @@ def telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_correcti
             lines.append(f"🚨 <b>[{_tg_escape(status)}]</b> {title}{when}")
             lines.append(_tg_escape(describe_limit_alert(alert)))
             lines.append(f"🔗 <a href='{url}'>Check this event</a>\n")
-        if still:
-            lines.append(f"Also still below the page limit: {len(still)} (not listed again).")
         telegram_lines("🚨 Ticket limit — check manually", lines)
 
     if ticket_type_changes:
