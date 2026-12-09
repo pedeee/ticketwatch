@@ -1,30 +1,54 @@
 # Ticketwatch URLs - Automatically sorted by event date
 # Format: URL  # Event Name - Date
 
-# === February 2026 ===
-https://www.ticketweb.ca/event/runo-plum-longboat-hall-tickets/14607533  # Tickets for Runo Plum - Feb 07
-https://www.ticketweb.ca/event/cedric-burnside-the-starlite-room-tickets/14711743  # Tickets for Cedric Burnside - Feb 07
-https://www.ticketweb.ca/event/pulse-x-spot-1-grill-music-tickets/14048534  # Tickets for PULSE X - Feb 08
-https://www.ticketweb.ca/event/stacked-pres-peekaboo-the-palace-theatre-tickets/14736003  # Tickets for Stacked Pres: Peekaboo - Feb 21
-https://www.ticketweb.ca/event/permanent-waves-the-starlight-room-at-the-tickets/13945294  # Tickets for Permanent Waves - Feb 22
-https://www.ticketweb.ca/event/reaper-360-boneyard-pawn-shop-live-formally-known-tickets/14005374  # Tickets for REAPER - 360° Boneyard Tour - Presented by boodang and Nightshift Entertainemnt - Feb 22
-https://www.ticketweb.ca/event/soap-scum-presents-space-quest-sidestage-tickets/13979104  # Tickets for Soap Scum Presents: Space Quest - Feb 25
+# === December 2026 ===
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/14452864  # Tickets for FOR REAL FRIDAYS: JUSTIN BIEBER 4EVER - Dec 12
+https://www.ticketweb.ca/event/house-party-rave-a-the-pearl-tickets/14438154  # Tickets for House Party Rave  A sweaty love-letter to the 2010s rager - Dec 12
+https://www.ticketweb.ca/event/justin-jay-village-studios-tickets/14414154  # Tickets for Justin Jay - Dec 13
+https://www.ticketweb.ca/event/daniel-allan-commonwealth-bar-stage-tickets/15003943  # Tickets for Daniel Allan @ Common Saturdays - Dec 13
+https://www.ticketweb.ca/event/the-orvald-wayne-show-christmas-the-starlite-room-tickets/15059073  # Tickets for The Orvald Wayne Show Christmas Special with Amy Nelson, Carter Felker and Special Guest Spank Williams - Dec 19
+https://www.ticketweb.ca/event/lynnic-itsarius-fortune-sound-club-tickets/14384814  # Tickets for Lynnic & ItsArius - Dec 19
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436374  # Tickets for Take Me Back to 2016 (last edition) at Wya? Saturdays - Dec 20
 
-# === March 2026 ===
-https://www.ticketweb.ca/event/twilight-symphony-broadway-casa-loma-tickets/13989344  # Tickets for Twilight Symphony - Broadway to Opera - Mar 01
+# === January 2027 ===
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436444  # Tickets for Wya? Saturdays - Jan 10
+https://www.ticketweb.ca/event/bill-callahan-with-special-guests-commonwealth-bar-stage-tickets/14407104  # Tickets for Bill Callahan with Special Guests - Jan 21
+https://www.ticketweb.ca/event/parlor-greens-w-aladean-kheroufi-rocky-mountain-icehouse-tickets/14364494  # Tickets for Parlor Greens w/ Aladean Kheroufi & Paul & The Feels - Winterruption YEG 2027 - Jan 22
+https://www.ticketweb.ca/event/deadbolt-w-confusionaires-double-suede-the-starlite-room-tickets/14371914  # Tickets for Deadbolt w/ Confusionaires, Double Suede & Sawbones - Winterruption YEG 2027 - Jan 22
+https://www.ticketweb.ca/event/bar-jay-bar-w-dani-rocky-mountain-icehouse-tickets/14372984  # Tickets for Bar Jay Bar w/ Dani-Rae Clark & The Western Thistles - Winterruption YEG 2027/ Tear in Your Beer presents - Jan 23
+https://www.ticketweb.ca/event/jacques-greene-jg-fortune-sound-club-tickets/14411374  # Tickets for Jacques Greene - jg Tour - Jan 23
+https://www.ticketweb.ca/event/brooke-lynn-hytes-with-miss-evolution-wonderlounge-tickets/14373714  # Tickets for Brooke Lynn Hytes with Miss Michaels, Karly Klimax, Orpheus, Onika Xtravaganza - WYEG 2027 - Jan 24
+https://www.ticketweb.ca/event/aprs-arlo-ski-tour-village-studios-tickets/15054573  # Tickets for Après Arlo Ski Tour - Jan 24
+https://www.ticketweb.ca/event/cola-w-gizmo-void-double-dragon-tickets/14373484  # Tickets for Cola w/ Gizmo & Void Comp - Winterruption YEG 2027 - Jan 24
+https://www.ticketweb.ca/event/tanika-charles-w-kate-stevens-rocky-mountain-icehouse-tickets/14373864  # Tickets for Tanika Charles w/ Kate Stevens & DJ Aladean Kheroufi - Winterruption YEG Wrap-Up Party2027 - Jan 24
 
-# === May 2026 ===
-https://www.ticketweb.ca/event/faetooth-with-iress-nightosphere-the-fox-cabaret-tickets/14542473  # Tickets for Faetooth with Iress & Nightosphere - May 12
+# === February 2027 ===
+https://www.ticketweb.ca/event/reuben-and-the-dark-bos-bar-stage-tickets/14992873  # Tickets for REUBEN AND THE DARK - Feb 06
+https://www.ticketweb.ca/event/playhouse-pres-tobiahs-celebrities-nightclub-tickets/14414394  # Tickets for Playhouse Pres: Tobiahs - Feb 07
+https://www.ticketweb.ca/event/blade-rave-the-pearl-tickets/15046233  # Tickets for Blade Rave - Feb 13
+https://www.ticketweb.ca/event/mariel-buckley-her-band-bos-bar-stage-tickets/14363664  # Tickets for MARIEL BUCKLEY & HER BAND  w. WYATT C. LOUIS I STRANGE TRIP AHEAD TOUR - Feb 16
+https://www.ticketweb.ca/event/-at-band-wendy-eisenberg-the-fox-cabaret-tickets/14289134  # Tickets for @ (at band), Wendy Eisenberg - Feb 20
+https://www.ticketweb.ca/event/donovan-woods-i-the-no-bos-bar-stage-tickets/14385084  # Tickets for DONOVAN WOODS I THE NO DAYS OFF TOUR - Feb 24
+https://www.ticketweb.ca/event/sungazer-button-masher-hollywood-theatre-tickets/14337604  # Tickets for Sungazer, Button Masher - Feb 26
+https://www.ticketweb.ca/event/james-marriott-the-pearl-tickets/15024223  # Tickets for James Marriott - Feb 26
 
-# === Events without dates ===
-https://www.ticketweb.ca/event/a-night-with-the-forsaken-sidestage-tickets/14631583  # Unknown Event - No date found
-https://www.ticketweb.ca/event/marie-vaunt-village-studios-tickets/14735813  # Unknown Event - No date found
-https://www.ticketweb.ca/event/twilight-symphony-rock-casa-loma-tickets/13989294  # Unknown Event - No date found
-https://www.ticketweb.ca/event/jauz-dprtmnt-tickets/14721273  # Unknown Event - No date found
-https://www.ticketweb.ca/event/up-all-night-one-direction-the-dance-cave-tickets/14021064  # Unknown Event - No date found
-https://www.ticketweb.ca/event/rennie-pawn-shop-live-formally-known-tickets/14018764  # Unknown Event - No date found
-https://www.ticketweb.ca/event/kasador-the-horseshoe-tavern-tickets/14004454  # Unknown Event - No date found
-https://www.ticketweb.ca/event/magic-city-hippies-winter-tour-the-pearl-tickets/13816484  # Unknown Event - No date found
-https://www.ticketweb.ca/event/harm-ease-the-brass-monkey-tickets/14552423  # Unknown Event - No date found
-https://www.ticketweb.ca/event/clara-cuv-noir-inside-rebel-tickets/14670103  # Unknown Event - No date found
-https://www.ticketweb.ca/event/uncle-strut-with-special-guests-the-wise-hall-tickets/14557873  # Unknown Event - No date found
+# === March 2027 ===
+https://www.ticketweb.ca/event/playhouse-pres-jerro-celebrities-nightclub-tickets/14428924  # Tickets for Playhouse Pres: Jerro - Mar 14
+https://www.ticketweb.ca/event/jeff-martin-the-tea-party-bos-bar-stage-tickets/14404264  # Tickets for JEFF MARTIN (The Tea Party) Exile and The Kingdom 21st Anniversary Tour - Mar 16
+https://www.ticketweb.ca/event/bo-staloch-the-hollywood-theatre-tickets/14330684  # Tickets for Bo Staloch - The 'Too Big, Too Big’ Tour, RYMAN - Mar 17
+https://www.ticketweb.ca/event/death-from-above-1979-bos-bar-stage-tickets/14325264  # Tickets for Death From Above 1979 w/ Wine Lips - Private Lives Tour '27 - Mar 22
+
+# === April 2027 ===
+https://www.ticketweb.ca/event/thao-show-me-the-fox-cabaret-tickets/14330604  # Tickets for THAO - "SHOW ME" TOUR, V.V. Lightbody - Apr 01
+https://www.ticketweb.ca/event/radio-free-alice-with-special-the-american-tickets/14434064  # Tickets for Radio Free Alice with Special Guests - Apr 04
+https://www.ticketweb.ca/event/haywire-the-pearl-tickets/15053113  # Tickets for HAYWIRE - Apr 29
+
+# === May 2027 ===
+https://www.ticketweb.ca/event/she-stole-my-beer-the-pearl-tickets/14307644  # Tickets for SHE STOLE MY BEER - May 01
+https://www.ticketweb.ca/event/idemi-village-studios-tickets/14312024  # Tickets for IDEMI - May 15
+https://www.ticketweb.ca/event/mbbm-tour-featuring-the-buckingham-tickets/14450014  # Tickets for MBBM TOUR - Featuring Authority Zero w/ Guests Belvedere, Ratsalad, and Melonball - May 19
+https://www.ticketweb.ca/event/whitney-light-upon-the-lake-the-pearl-tickets/14393354  # Tickets for Whitney: Light Upon the Lake Anniversary Tour with Tyler Ballgame - May 19
+
+# === June 2027 ===
+https://www.ticketweb.ca/event/ty-segall-the-park-theatre-tickets/14442164  # Tickets for Ty Segall - Jun 02
+https://www.ticketweb.ca/event/bodyjar-w-guests-tba-modern-love-tickets/14446044  # Tickets for Bodyjar w/ Guests TBA - Jun 04

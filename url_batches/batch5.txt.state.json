@@ -1,222 +1,1495 @@
 {
-  "https://www.ticketweb.ca/event/antonio-larosa-honeybear-the-pearl-tickets/13970954": {
-    "title": "Tickets for Antonio Larosa + Honeybear",
-    "price": 20.0,
+  "https://www.ticketweb.ca/event/ruby-haunt-with-special-guests-the-fox-cabaret-tickets/14965773": {
+    "title": "Tickets for Ruby Haunt with VHS Ghost",
+    "price": 32.06,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-04-25T23:30:00+00:00"
+    "event_dt": "2026-12-12T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 32.06,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 32.06,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/brigitte-calls-me-baby-the-fox-cabaret-tickets/14058554": {
-    "title": "Tickets for Brigitte Calls Me Baby \u2013 Irreversible Tour",
-    "price": 36.37,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": true,
-    "sold_out_banner": false,
-    "event_dt": "2026-04-25T23:30:00+00:00"
-  },
-  "https://www.ticketweb.ca/event/saxsquatch-with-special-guests-the-pearl-tickets/13951324": {
-    "title": "Tickets for SAXSQUATCH with Special Guests",
-    "price": 43.07,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-04-27T00:00:00+00:00"
-  },
-  "https://www.ticketweb.ca/event/clan-of-xymox-with-rosa-the-phoenix-concert-theatre-tickets/14683013": {
-    "title": "Tickets for Clan of Xymox with Rosa Ansch\u00fctz, Cold Cave & Buzzkill",
-    "price": 51.78,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-04-28T23:30:00+00:00"
-  },
-  "https://www.ticketweb.ca/event/archspire-long-roads-the-phoenix-concert-theatre-tickets/13999204": {
-    "title": "Tickets for ARCHSPIRE - LONG ROADS BIG LOADS TOUR",
-    "price": 48.47,
+  "https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913": {
+    "title": "Tickets for Michael Smoak - The Purpose Progression: Understanding Your \"Why\"",
+    "price": 91.09,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-04-30T22:00:00+00:00"
+    "event_dt": "2026-12-19T22:30:00+00:00",
+    "ticket_type": "VIP Gold Package \u2013 VIP2",
+    "available_ticket_types": [
+      "VIP Gold Package \u2013 VIP2",
+      "Floor \u2013 ADV",
+      "Dress Circle \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "VIP Gold Package \u2013 VIP2",
+        "section": "VIP Gold Package",
+        "tier": "VIP2",
+        "price": 91.09,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Floor \u2013 ADV",
+        "section": "Floor",
+        "tier": "ADV",
+        "price": 52.28,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Dress Circle \u2013 ADV",
+        "section": "Dress Circle",
+        "tier": "ADV",
+        "price": 47.64,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 45.07,
+        "soldout": false,
+        "selectable": 1,
+        "configured_max": 4,
+        "availability": "L"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [
+      {
+        "ticket": "Balcony \u2013 ADV",
+        "selectable": 1,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 3,
+        "stepper_max": 1
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 45.07,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/emeline-emotional-virgin-drake-underground-tickets/14057644": {
-    "title": "Tickets for EMELINE - Emotional Virgin World Tour 2026",
-    "price": 29.25,
+  "https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004": {
+    "title": "Tickets for Eluveitie w/ NiNi & Illumishade",
+    "price": 54.94,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-03T23:00:00+00:00"
+    "event_dt": "2027-02-23T23:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 54.94,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 54.94,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/corrosion-of-conformity-whores-the-phoenix-concert-theatre-tickets/14087864": {
-    "title": "Tickets for Corrosion of Conformity, Whores",
-    "price": 48.47,
+  "https://www.ticketweb.ca/event/too-many-zooz-audio-lipstick-the-pearl-tickets/14330324": {
+    "title": "Tickets for Too Many Zooz: Audio Lipstick Tour",
+    "price": 44.05,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-05T22:30:00+00:00"
+    "event_dt": "2027-05-15T22:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 44.05,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.05,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/foxtide-drake-underground-tickets/14061814": {
-    "title": "Tickets for Foxtide",
-    "price": 29.25,
+  "https://www.ticketweb.ca/event/stacked-pres-know-good-commonwealth-bar-stage-tickets/14331144": {
+    "title": "Tickets for Stacked Pres: Know Good",
+    "price": 34.36,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-05T23:00:00+00:00"
+    "event_dt": "2027-02-05T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 3,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [
+      {
+        "ticket": "General Admission \u2013 Tier 1",
+        "selectable": 3,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 3
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/bobby-bazini-with-special-guests-the-fox-cabaret-tickets/14557833": {
-    "title": "Tickets for BOBBY BAZINI with Special Guests",
-    "price": 43.14,
+  "https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104": {
+    "title": "Tickets for Badlands Music Festival - OUTLAW PASS 2027",
+    "price": 482.72,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-16T23:00:00+00:00"
+    "event_dt": "2027-07-08T21:00:00+00:00",
+    "ticket_type": "OUTLAW PASS \u2013 Tier 3 (Full Price)",
+    "available_ticket_types": [
+      "OUTLAW PASS \u2013 Tier 3 (Full Price)",
+      "OUTLAW PASS \u2013 Tier 3 - DEPOSIT (Payment Plan)"
+    ],
+    "tickets": [
+      {
+        "label": "OUTLAW PASS \u2013 Tier 3 (Full Price)",
+        "section": "OUTLAW PASS",
+        "tier": "Tier 3 (Full Price)",
+        "price": 482.72,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "OUTLAW PASS \u2013 Tier 3 - DEPOSIT (Payment Plan)",
+        "section": "OUTLAW PASS",
+        "tier": "Tier 3 - DEPOSIT (Payment Plan)",
+        "price": 93.77,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 93.77,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/children-of-metal-with-full-lees-palace-tickets/14608253": {
-    "title": "Tickets for Children of Metal with Full Throttle & Ovary Axe",
-    "price": 26.1,
+  "https://www.ticketweb.ca/event/jess-williamson-with-special-guests-the-pearl-tickets/15017663": {
+    "title": "Tickets for Jess Williamson with Andrew Sa",
+    "price": 35.08,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-17T01:00:00+00:00"
+    "event_dt": "2027-02-11T23:30:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 35.08,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 46.63,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.08,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/alpha-wolf-let-it-rip-rum-runners-tickets/14084384": {
-    "title": "Tickets for ALPHA WOLF: Let It Rip Tour",
-    "price": 40.51,
+  "https://www.ticketweb.ca/event/mobb-deep-the-starlite-room-tickets/14366574": {
+    "title": "Tickets for Mobb Deep",
+    "price": 62.18,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-24T23:00:00+00:00"
+    "event_dt": "2026-12-14T00:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission",
+      "General Admission \u2013 VIP Meet & Greet"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 57.03,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 8,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 62.18,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 VIP Meet & Greet",
+        "section": "General Admission",
+        "tier": "VIP Meet & Greet",
+        "price": 103.38,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 12.03,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/fit-for-a-king-london-music-hall-tickets/14088494": {
-    "title": "Tickets for Fit For A King - Lonely God North America Tour",
-    "price": 53.38,
+  "https://www.ticketweb.ca/event/blue-hawaii-village-studios-tickets/14370744": {
+    "title": "Tickets for Blue Hawaii",
+    "price": null,
+    "price_range": null,
+    "soldout": true,
+    "cancelled": true,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-17T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 28.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": null,
+    "price_source": "legacy"
+  },
+  "https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034": {
+    "title": "Tickets for Nadja w/ The Nausea & Old Mound - Winterruption YEG 2027",
+    "price": 29.0,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-27T23:00:00+00:00"
+    "event_dt": "2027-01-23T01:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 29.0,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 10,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.0,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/80s-gone-wild-spot-1-grill-music-tickets/14082144": {
-    "title": "Tickets for 80s GONE WILD",
-    "price": 25.2,
+  "https://www.ticketweb.ca/event/habibi-w-subcell-pearly-double-dragon-tickets/14362564": {
+    "title": "Tickets for Habibi w/ Sub//Cell & Pearly Moon - Winterruption YEG 2027",
+    "price": 40.55,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-05-31T01:00:00+00:00"
+    "event_dt": "2027-01-20T23:30:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 40.55,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 10,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 40.55,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/dallas-snl-orangeman-dallas-tickets/14668213": {
-    "title": "Tickets for Dallas SNL: Orangeman",
-    "price": 18.95,
+  "https://www.ticketweb.ca/event/shout-out-out-out-out-the-starlite-room-tickets/14373334": {
+    "title": "Tickets for Shout Out Out Out Out w/ Slash Need & Mox Jet - Winterruption YEG 2027",
+    "price": 45.95,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-06-13T23:30:00+00:00"
+    "event_dt": "2027-01-23T21:45:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 45.95,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 10,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 45.95,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/dead-calm-lees-palace-tickets/14093264": {
-    "title": "Tickets for Dead Calm",
-    "price": 41.49,
+  "https://www.ticketweb.ca/event/mobb-deep-with-havoc-the-pearl-tickets/14378274": {
+    "title": "Tickets for MOBB DEEP with Havoc - Big Noyd - DJ L.E.S & JUNK Plus DJs Flipout & Rhek",
+    "price": 59.74,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-06-21T23:00:00+00:00"
+    "event_dt": "2026-12-17T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 GA",
+    "available_ticket_types": [
+      "General Admission \u2013 GA",
+      "Balcony \u2013 ADV",
+      "VIP Meet & Greet \u2013 VIP"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 48.69,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 GA",
+        "section": "General Admission",
+        "tier": "GA",
+        "price": 59.74,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 81.84,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "VIP Meet & Greet \u2013 VIP",
+        "section": "VIP Meet & Greet",
+        "tier": "VIP",
+        "price": 102.95,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 9.19,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/country-greats-a-tribute-to-ferndale-banquet-hall-tickets/14561713": {
-    "title": "Tickets for Country Greats: A Tribute to Zac Brown Band, Garth Brooks & Alabama",
-    "price": 47.98,
+  "https://www.ticketweb.ca/event/fish56octagon-village-studios-tickets/14384304": {
+    "title": "Tickets for Fish56Octagon",
+    "price": 46.09,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-06-24T23:30:00+00:00"
+    "event_dt": "2026-12-19T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 46.09,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 46.09,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/great-big-sea-tribute-off-spot-1-grill-music-tickets/14113044": {
-    "title": "Tickets for GREAT BIG SEA Tribute OFF THE ROCK",
-    "price": 19.15,
+  "https://www.ticketweb.ca/event/faze-w-mean-bikini-99ten-tickets/14372174": {
+    "title": "Tickets for FAZE w/ Mean Bikini & Open Eyes - Winterruption YEG 2027",
+    "price": 29.0,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-06-28T00:30:00+00:00"
+    "event_dt": "2027-01-23T00:30:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 29.0,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 10,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.0,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/aldous-harding-hollywood-theatre-tickets/14012894": {
-    "title": "Tickets for Aldous Harding",
+  "https://www.ticketweb.ca/event/beast-in-black-north-american-the-pearl-tickets/14402354": {
+    "title": "Tickets for Beast In Black: North American Tour 2027 w/ Gloryhammer",
+    "price": 44.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-27T23:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 44.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/beast-in-black-north-american-the-starlite-room-tickets/14402434": {
+    "title": "Tickets for Beast In Black: North American Tour 2027",
+    "price": 49.83,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-02T23:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 49.83,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 49.83,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/haken-in-a-fever-dream-the-pearl-tickets/14999263": {
+    "title": "Tickets for Haken: In A Fever Dream Tour",
+    "price": 57.16,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-14T22:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 57.16,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 74.11,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 57.16,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/haywire-w-bton-arm-the-exchange-tickets/15054273": {
+    "title": "Tickets for HAYWIRE w/ B\u00c9TON ARM\u00c9 & Guests",
+    "price": 39.46,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-23T22:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 39.46,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 39.46,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14406244": {
+    "title": "Tickets for Bill Callahan with Special Guests",
     "price": null,
     "price_range": null,
     "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-09-25T23:00:00+00:00"
+    "sold_out_banner": true,
+    "event_dt": "2027-01-20T00:00:00+00:00",
+    "ticket_type": null,
+    "available_ticket_types": [],
+    "tickets": [],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": null,
+    "price_source": "legacy"
   },
-  "https://www.ticketweb.ca/event/armand-hammer-lees-palace-tickets/13990314": {
-    "title": "Tickets for Armand Hammer",
-    "price": 41.49,
+  "https://www.ticketweb.ca/event/galdive-rumgold-a-friend-the-pearl-tickets/14412504": {
+    "title": "Tickets for galdive & rum.gold: A Friend Tour",
+    "price": 39.71,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-10-08T00:00:00+00:00"
+    "event_dt": "2027-02-02T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 39.71,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 39.71,
+    "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/ian-bw-w-vends-ghoulfriend-sneaky-dees-concert-venue-tickets/14055074": {
-    "title": "Tickets for Ian BW w/ Vends, Ghoulfriend & Droning",
-    "price": 16.48,
+  "https://www.ticketweb.ca/event/le-youth-commonwealth-bar-stage-tickets/14409174": {
+    "title": "Tickets for Le Youth",
+    "price": 40.78,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-02-06T23:30:00+00:00"
+    "event_dt": "2027-02-06T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 40.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 40.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/zorzas-internet-niche-fame-tour-village-studios-tickets/14405384": {
+    "title": "Tickets for ZORZA's internet niche fame Tour",
+    "price": 28.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 28.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 28.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/playhouse-pres-no-thanks-boxing-celebrities-nightclub-tickets/14368964": {
+    "title": "Tickets for Playhouse Pres: No Thanks (Boxing Day Bash)",
+    "price": 29.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-27T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 29.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/horse-lords-with-mariam-rezaei-the-pearl-tickets/15053033": {
+    "title": "Tickets for HORSE LORDS with Mariam Rezaei",
+    "price": 37.14,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-05T23:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 34.56,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 37.14,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 9.56,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/justin-jay-moe-joes-tickets/14414294": {
+    "title": "Tickets for Justin Jay",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-14T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/samus-battle-of-the-bands-the-starlite-room-tickets/14415654": {
+    "title": "Tickets for SAMU's Battle of the Bands feat: Allura Red, Kristen Elin, Pails/Buckets, Petrichord, and Scene 17",
+    "price": 17.72,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-08T23:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 17.72,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 17.72,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436384": {
+    "title": "Tickets for Wya? Saturdays",
+    "price": 0.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-24T02:00:00+00:00",
+    "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+    "available_ticket_types": [
+      "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+      "All Night Entry \u2013 General Admission - All Night Entry",
+      "All Night Entry \u2013 Fast Lane + Stage Access"
+    ],
+    "tickets": [
+      {
+        "label": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+        "section": "Free RSVP Before 11:00 PM",
+        "tier": "Free Before 11PM",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "All Night Entry \u2013 General Admission - All Night Entry",
+        "section": "All Night Entry",
+        "tier": "General Admission - All Night Entry",
+        "price": 18.87,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "All Night Entry \u2013 Fast Lane + Stage Access",
+        "section": "All Night Entry",
+        "tier": "Fast Lane + Stage Access",
+        "price": 39.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/hotel-mira-with-con-the-capitol-music-club-tickets/15018043": {
+    "title": "Tickets for Hotel Mira with Con The Artist",
+    "price": 34.15,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-04T23:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 34.15,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.15,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/rdso-presents-feel-bos-bar-stage-tickets/14439064": {
+    "title": "Tickets for RDSO PRESENTS - FEEL THE BURNS I A performance by members of the Red Deer Symphony",
+    "price": 24.55,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-23T00:30:00+00:00",
+    "ticket_type": "Assigned Table Seating \u2013 ASSIGNED PREMIUM SEATING",
+    "available_ticket_types": [
+      "Assigned Table Seating \u2013 ASSIGNED PREMIUM SEATING",
+      "Assigned Table Seating \u2013 ASSIGNED TIER TWO SEATING",
+      "Assigned Table Seating \u2013 BAR SEATING"
+    ],
+    "tickets": [
+      {
+        "label": "Assigned Table Seating \u2013 ASSIGNED PREMIUM SEATING",
+        "section": "Assigned Table Seating ",
+        "tier": "ASSIGNED PREMIUM SEATING",
+        "price": 24.55,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Assigned Table Seating \u2013 ASSIGNED TIER TWO SEATING",
+        "section": "Assigned Table Seating ",
+        "tier": "ASSIGNED TIER TWO SEATING",
+        "price": 18.41,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Assigned Table Seating \u2013 BAR SEATING",
+        "section": "Assigned Table Seating ",
+        "tier": "BAR SEATING",
+        "price": 24.55,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 18.41,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436434": {
+    "title": "Tickets for Wya? Saturdays",
+    "price": 0.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T02:00:00+00:00",
+    "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+    "available_ticket_types": [
+      "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+      "All Night Entry \u2013 General Admission - All Night Entry",
+      "All Night Entry \u2013 Fast Lane + Stage Access"
+    ],
+    "tickets": [
+      {
+        "label": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+        "section": "Free RSVP Before 11:00 PM",
+        "tier": "Free Before 11PM",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "All Night Entry \u2013 General Admission - All Night Entry",
+        "section": "All Night Entry",
+        "tier": "General Admission - All Night Entry",
+        "price": 18.87,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "All Night Entry \u2013 Fast Lane + Stage Access",
+        "section": "All Night Entry",
+        "tier": "Fast Lane + Stage Access",
+        "price": 39.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14451174": {
+    "title": "Tickets for Bill Callahan with Special Guests",
+    "price": 44.57,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-19T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 44.57,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 55.62,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.57,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/brandon-common-saturdays-commonwealth-bar-stage-tickets/14441014": {
+    "title": "Tickets for BRANDON @ Common Saturdays",
+    "price": 28.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-21T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 28.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 28.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/14452534": {
+    "title": "Tickets for Hannah Flawed Art & The Buckingham",
+    "price": 47.7,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-29T23:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 47.7,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 47.7,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/narrow-head-horse-jumper-of-rickshaw-theatre-tickets/14444734": {
+    "title": "Tickets for Narrow Head, Horse Jumper of Love, Knumears, Worlds Worst",
+    "price": 38.87,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-03T23:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Public Onsale",
+    "available_ticket_types": [
+      "General Admission \u2013 Public Onsale"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Public Onsale",
+        "section": "General Admission",
+        "tier": "Public Onsale",
+        "price": 38.87,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 38.87,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/ty-segall-the-starlite-room-tickets/14442084": {
+    "title": "Tickets for Ty Segall",
+    "price": 47.09,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-06-05T23:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 47.09,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 47.09,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/queer-coded-pres-crush-club-celebrities-nightclub-tickets/14451274": {
+    "title": "Tickets for Queer Coded Pres: Crush Club",
+    "price": 29.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-17T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 29.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/mariel-buckley-with-janky-bungag-studio-919-previously-known-as-tickets/14339644": {
+    "title": "Tickets for Mariel Buckley with Janky Bungag",
+    "price": 34.58,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-08T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 34.58,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.58,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/the-harbour-tour-modern-love-tickets/14404634": {
+    "title": "Tickets for The Harbour Tour - Jon Bryant",
+    "price": 35.67,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-27T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 35.67,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.67,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/charlotte-adigry-bolis-pupul-hollywood-theatre-tickets/14231184": {
+    "title": "Tickets for Charlotte Adig\u00e9ry & Bolis Pupul: Mainland Madinina",
+    "price": 39.7,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-28T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 39.7,
+        "soldout": false,
+        "selectable": 6,
+        "configured_max": 6,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 6,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 39.7,
+    "price_source": "page_data"
   }
 }

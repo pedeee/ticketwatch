@@ -1,0 +1,72 @@
+name: Ticketwatch scheduled scan
+
+# Scans batches 1–5 on GitHub's servers and sends Telegram alerts.
+# Run it from a phone: GitHub app → Actions → Ticketwatch scheduled scan → Run workflow.
+on:
+  schedule:
+    # Every 6 hours. UTC: 00:00, 06:00, 12:00, 18:00 (8pm, 2am, 8am, 2pm Halifax AST).
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ticketwatch-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      # Batches 2–5 first, so batch 1 (the primary) can include their sold-out stats
+      # in the one combined reminder.
+      - name: Scan batches 2-5
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          PRIMARY: "false"
+        run: |
+          set +e
+          for i in 2 3 4 5; do
+            echo "===== batch $i ====="
+            python ticketwatch_v2.py "url_batches/batch${i}.txt"
+          done
+
+      - name: Scan batch 1
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          PRIMARY: "true"
+        run: |
+          set +e
+          python ticketwatch_v2.py url_batches/batch1.txt
+
+      - name: Save scan results
+        if: always()
+        run: |
+          git config user.email "215775537+pedeee@users.noreply.github.com"
+          git config user.name "pedeee"
+          for f in url_batches/batch[1-5].txt url_batches/batch[1-5].txt.state.json url_batches/batch[1-5].txt.stats.json url_batches/batch[1-5].txt.failed.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "No scan results to save"
+            exit 0
+          fi
+          git commit -m "auto: scan results"
+          git pull --rebase origin main
+          git push

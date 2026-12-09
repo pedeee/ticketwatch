@@ -1,17 +1,5 @@
 {
-  "failed_urls": [
-    "https://www.ticketweb.ca/event/clan-of-xymox-with-rosa-the-phoenix-concert-theatre-tickets/14683013",
-    "https://www.ticketweb.ca/event/antonio-larosa-honeybear-the-pearl-tickets/13970954",
-    "https://www.ticketweb.ca/event/emeline-emotional-virgin-drake-underground-tickets/14057644",
-    "https://www.ticketweb.ca/event/saxsquatch-with-special-guests-the-pearl-tickets/13951324",
-    "https://www.ticketweb.ca/event/ian-bw-w-vends-ghoulfriend-sneaky-dees-concert-venue-tickets/14055074",
-    "https://www.ticketweb.ca/event/children-of-metal-with-full-lees-palace-tickets/14608253",
-    "https://www.ticketweb.ca/event/80s-gone-wild-spot-1-grill-music-tickets/14082144",
-    "https://www.ticketweb.ca/event/archspire-long-roads-the-phoenix-concert-theatre-tickets/13999204",
-    "https://www.ticketweb.ca/event/dead-calm-lees-palace-tickets/14093264",
-    "https://www.ticketweb.ca/event/dallas-snl-orangeman-dallas-tickets/14668213",
-    "https://www.ticketweb.ca/event/alpha-wolf-let-it-rip-rum-runners-tickets/14084384"
-  ],
-  "timestamp": "2026-02-06T17:54:09.594919",
-  "count": 11
+  "failed_urls": [],
+  "timestamp": "2026-12-08T14:40:13.323737",
+  "count": 0
 }
