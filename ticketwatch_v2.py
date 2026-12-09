@@ -180,6 +180,42 @@ def _ticket_label(section_name: Optional[str], tier_name: Optional[str]) -> str:
         return tier_name
     return f"{section_name} – {tier_name}"
 
+def _parse_event_dt(date_str: str, html: str):
+    """Parse a show time into UTC without using this computer's timezone.
+
+    A time with no timezone used to be read as local time, so the same show was stored
+    4 hours differently on the laptop than on GitHub, and every event looked changed.
+    """
+    parsed = dtparse.parse(date_str)
+    if parsed.tzinfo is not None:
+        return parsed.astimezone(tz.tzutc())
+    payload = _next_payload(html)
+    details = _embedded_object(payload, "eventDetails") if payload else None
+    start = (details or {}).get("startTime")
+    if start:
+        zoned = dtparse.parse(start)
+        if zoned.tzinfo is not None:
+            return zoned.astimezone(tz.tzutc())
+    # No timezone anywhere. Keep the clock time as written so every machine stores the same value.
+    return parsed.replace(tzinfo=tz.tzutc())
+
+def _prices_differ(old_price, new_price) -> bool:
+    if old_price is None and new_price is None:
+        return False
+    if old_price is None or new_price is None:
+        return True
+    return abs(float(old_price) - float(new_price)) >= 0.01
+
+def status_changed(old: Dict[str, Any], now: Dict[str, Any]) -> bool:
+    """True only when the alert-worthy status changed: sold out, or the price by a cent or more.
+
+    A rewritten show time, title, or identical price must not count. Those rewrites are what
+    turned every event into a price-change alert on the first GitHub scan.
+    """
+    if bool(old.get("soldout")) != bool(now.get("soldout")):
+        return True
+    return _prices_differ(old.get("price"), now.get("price"))
+
 def _as_int(v) -> Optional[int]:
     try:
         return int(v)
@@ -573,7 +609,7 @@ def extract_status(html: str) -> Dict[str, Any]:
     event_dt = None
     if date_str:
         try:
-            event_dt = dtparse.parse(date_str).astimezone(tz.tzutc())
+            event_dt = _parse_event_dt(date_str, html)
         except (ValueError, TypeError, dtparse.ParserError) as e:
             if DEBUG_DATE:
                 print("DEBUG parse fail:", e, date_str)
@@ -1585,8 +1621,8 @@ async def main():
             price_corrections.append((now, url, old.get("price"), now.get("price")))
             old_cmp["price"] = now_cmp.get("price")
 
-        # Ticket fields are excluded here so they don't show up as price/status changes
-        if now_cmp != old_cmp:
+        # Only a real sold-out or price change is an alert. Date and title rewrites are saved, not sent.
+        if status_changed(old_cmp, now_cmp):
             change = Change(
                 title=now["title"],
                 old_status=fmt(old),
