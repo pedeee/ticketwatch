@@ -920,14 +920,22 @@ def telegram_push(title: str, message: str, url: str = None):
     if not (TG_TOKEN and TG_CHAT):
         print(f"⚠️ Telegram credentials missing: TG_TOKEN={'✓' if TG_TOKEN else '✗'}, TG_CHAT={'✓' if TG_CHAT else '✗'}")
         return
-    api = f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage"
-    
-    # Enhanced formatting with better emojis
     if url:
-        msg = f"🎫 <b>{title}</b>\n\n{message}\n\n🔗 <a href='{url}'>View Event</a>"
-    else:
-        msg = f"🎫 <b>{title}</b>\n\n{message}"
-    
+        message = f"{message}\n\n🔗 <a href='{url}'>View Event</a>"
+
+    # During a multi-batch scan, hold every alert and send them together at the end.
+    alerts_path = os.getenv("TW_ALERTS_FILE")
+    if alerts_path:
+        try:
+            with open(alerts_path, "a") as f:
+                f.write(json.dumps({"title": title, "text": message}, ensure_ascii=False) + "\n")
+            print(f"📝 Queued alert: {title}")
+        except Exception as e:
+            print(f"⚠️ Could not queue alert: {e}")
+        return
+
+    msg = f"🎫 <b>{title}</b>\n\n{message}"
+    api = f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage"
     try:
         print(f"📱 Sending Telegram notification: {title}")
         response = requests.post(api,
@@ -937,6 +945,29 @@ def telegram_push(title: str, message: str, url: str = None):
         print(f"✅ Telegram sent successfully: {response.status_code}")
     except (requests.RequestException, requests.Timeout) as e:
         print("✖ Telegram error:", e)
+
+def send_queued_alerts(path: str) -> None:
+    """Send alerts that were held during the scan, back to back, grouped by title."""
+    os.environ.pop("TW_ALERTS_FILE", None)
+    if not os.path.exists(path):
+        print("No queued alerts")
+        return
+    items = []
+    with open(path) as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                items.append(json.loads(line))
+    groups = []
+    for item in items:
+        if groups and groups[-1]["title"] == item["title"] and len(groups[-1]["text"]) + len(item["text"]) < 3400:
+            groups[-1]["text"] += "\n" + item["text"]
+        else:
+            groups.append({"title": item["title"], "text": item["text"]})
+    print(f"Sending {len(groups)} message(s) from {len(items)} queued alert(s)")
+    for group in groups:
+        telegram_push(group["title"], group["text"])
+        time.sleep(0.4)
 
 def send_failed_urls_notification(failed_urls):
     """Send notification about URLs that failed to scan"""
@@ -1910,4 +1941,7 @@ def run_main():
 
 # ──────────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    run_main()
+    if len(sys.argv) > 2 and sys.argv[1] == "--send-queued-alerts":
+        send_queued_alerts(sys.argv[2])
+    else:
+        run_main()

@@ -39,6 +39,7 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           PRIMARY: "false"
+          TW_ALERTS_FILE: tw-alerts.jsonl
         run: |
           set +e
           for i in 2 3 4 5; do
@@ -51,9 +52,23 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           PRIMARY: "true"
+          TW_ALERTS_FILE: tw-alerts.jsonl
         run: |
           set +e
           python ticketwatch_v2.py url_batches/batch1.txt
+
+      - name: Send alerts together
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+        run: |
+          if [ -f tw-alerts.jsonl ]; then
+            python ticketwatch_v2.py --send-queued-alerts tw-alerts.jsonl
+            rm -f tw-alerts.jsonl
+          else
+            echo "No alerts to send"
+          fi
 
       - name: Save scan results
         if: always()

@@ -192,3 +192,7 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Ticketwatch local sync memory and held alerts
+url_batches/.batch-sync-base.json
+tw-alerts.jsonl
