@@ -8,7 +8,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-12T19:00:00+00:00",
+    "event_dt": "2026-12-13T02:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -40,7 +40,7 @@
     "terminated": false,
     "presale": true,
     "sold_out_banner": false,
-    "event_dt": "2027-01-28T20:00:00+00:00",
+    "event_dt": "2027-01-29T03:00:00+00:00",
     "ticket_type": null,
     "available_ticket_types": [],
     "tickets": [],
@@ -59,7 +59,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-06-25T19:00:00+00:00",
+    "event_dt": "2027-06-26T01:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -73,7 +73,7 @@
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,
-        "availability": "M"
+        "availability": "H"
       }
     ],
     "purchase_limit": 8,
@@ -91,7 +91,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-19T22:00:00+00:00",
+    "event_dt": "2026-12-20T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
       "General Admission \u2013 Tier 2"
@@ -123,7 +123,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-11T22:00:00+00:00",
+    "event_dt": "2026-12-12T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 GA2",
     "available_ticket_types": [
       "General Admission \u2013 GA2"
@@ -165,7 +165,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-27T19:00:00+00:00",
+    "event_dt": "2027-03-28T02:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -197,7 +197,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-09T20:00:00+00:00",
+    "event_dt": "2027-03-10T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV",
@@ -240,7 +240,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-02-06T22:00:00+00:00",
+    "event_dt": "2027-02-07T05:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -272,7 +272,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-10T19:30:00+00:00",
+    "event_dt": "2026-12-11T02:30:00+00:00",
     "ticket_type": "General Admission \u2013 Regular",
     "available_ticket_types": [
       "General Admission \u2013 Regular"
@@ -304,7 +304,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-02-03T20:00:00+00:00",
+    "event_dt": "2027-02-04T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -336,7 +336,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-14T20:00:00+00:00",
+    "event_dt": "2027-03-15T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -368,7 +368,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-02-06T20:00:00+00:00",
+    "event_dt": "2027-02-07T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -400,7 +400,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-11T22:00:00+00:00",
+    "event_dt": "2026-12-12T05:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
       "General Admission \u2013 Tier 2"
@@ -432,7 +432,7 @@
     "terminated": true,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-22T22:15:00+00:00",
+    "event_dt": "2027-01-23T04:15:00+00:00",
     "ticket_type": null,
     "available_ticket_types": [],
     "tickets": [],
@@ -451,7 +451,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-21T19:00:00+00:00",
+    "event_dt": "2027-01-22T01:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -483,7 +483,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-22T20:40:00+00:00",
+    "event_dt": "2027-01-23T02:40:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -515,7 +515,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-23T19:00:00+00:00",
+    "event_dt": "2027-01-24T01:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -547,7 +547,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-22T20:30:00+00:00",
+    "event_dt": "2027-01-23T02:30:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -579,7 +579,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-23T20:00:00+00:00",
+    "event_dt": "2027-03-24T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -611,7 +611,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-15T22:00:00+00:00",
+    "event_dt": "2027-01-16T05:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
       "General Admission \u2013 Tier 1"
@@ -643,7 +643,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-04-18T20:00:00+00:00",
+    "event_dt": "2027-04-19T03:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -675,7 +675,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-12T22:30:00+00:00",
+    "event_dt": "2026-12-13T05:30:00+00:00",
     "ticket_type": "General Admission \u2013 GA2",
     "available_ticket_types": [
       "General Admission \u2013 GA2"
@@ -717,7 +717,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-17T19:30:00+00:00",
+    "event_dt": "2027-01-18T02:30:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -749,7 +749,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-23T22:00:00+00:00",
+    "event_dt": "2027-01-24T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
       "General Admission \u2013 Tier 1"
@@ -781,7 +781,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-11T19:30:00+00:00",
+    "event_dt": "2027-03-12T02:30:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -806,17 +806,17 @@
   },
   "https://www.ticketweb.ca/event/new-years-eve-countdown-the-pearl-tickets/14425824": {
     "title": "Tickets for NEW YEARS EVE COUNTDOWN",
-    "price": 34.29,
+    "price": 40.95,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-31T21:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 1",
+    "event_dt": "2027-01-01T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 1"
+      "General Admission \u2013 Tier 2"
     ],
     "tickets": [
       {
@@ -824,26 +824,26 @@
         "section": "General Admission",
         "tier": "Tier 1",
         "price": 34.29,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 40.95,
         "soldout": false,
-        "selectable": 1,
+        "selectable": 4,
         "configured_max": 4,
         "availability": "H"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission \u2013 Tier 1",
-        "selectable": 1,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 1
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 34.29,
+    "legacy_price": 8.04,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/timbal-presents-la-rebelin-the-pearl-tickets/14424464": {
@@ -855,7 +855,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-12T22:30:00+00:00",
+    "event_dt": "2026-12-13T05:30:00+00:00",
     "ticket_type": "General Admission \u2013 Early Bird",
     "available_ticket_types": [
       "General Admission \u2013 Early Bird"
@@ -887,7 +887,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-02T22:00:00+00:00",
+    "event_dt": "2027-01-03T05:00:00+00:00",
     "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
     "available_ticket_types": [
       "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
@@ -941,7 +941,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-02-20T22:00:00+00:00",
+    "event_dt": "2027-02-21T05:00:00+00:00",
     "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
     "available_ticket_types": [
       "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
@@ -995,7 +995,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-11T22:00:00+00:00",
+    "event_dt": "2026-12-12T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Early Bird",
     "available_ticket_types": [
       "General Admission \u2013 Early Bird"
@@ -1027,7 +1027,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-31T21:00:00+00:00",
+    "event_dt": "2027-01-01T02:00:00+00:00",
     "ticket_type": "NYE GA - Standing Only",
     "available_ticket_types": [
       "NYE GA - Standing Only"
@@ -1059,7 +1059,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-06-03T20:00:00+00:00",
+    "event_dt": "2027-06-04T02:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -1091,7 +1091,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-27T19:30:00+00:00",
+    "event_dt": "2027-03-28T02:30:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"
@@ -1123,7 +1123,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-26T22:00:00+00:00",
+    "event_dt": "2026-12-27T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
       "General Admission \u2013 Tier 1"
@@ -1155,7 +1155,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-21T18:00:00+00:00",
+    "event_dt": "2027-03-22T00:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
       "General Admission"
@@ -1187,7 +1187,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-03-20T22:00:00+00:00",
+    "event_dt": "2027-03-21T05:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
       "General Admission \u2013 Tier 1"
@@ -1219,7 +1219,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-15T20:00:00+00:00",
+    "event_dt": "2027-01-16T01:00:00+00:00",
     "ticket_type": "General Admission - Standing Only",
     "available_ticket_types": [
       "General Admission - Standing Only"
@@ -1251,7 +1251,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-22T20:00:00+00:00",
+    "event_dt": "2027-01-23T03:00:00+00:00",
     "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
       "General Admission \u2013 ADV"

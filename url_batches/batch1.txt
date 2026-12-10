@@ -2,58 +2,58 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/missio-with-special-guests-the-pearl-tickets/14212334  # Tickets for Missio with Kent Osborne & Wrung - Dec 12
-https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # Tickets for Jkyl & Hyde - Dec 18
-https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114  # Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026 - Dec 18
-https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574  # Tickets for Malefaction - Dec 19
-https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384  # Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026 - Dec 19
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436364  # Tickets for Best of 2010's at Wya? Saturdays - Dec 26
-https://www.ticketweb.ca/event/buck-shiddy-tunes-presents-mitch-the-buckingham-tickets/14452544  # Tickets for Buck Shiddy Tunes Presents: Mitch Davis, Jeremy Witten with Band and Dylan Ella - Dec 27
+https://www.ticketweb.ca/event/missio-with-special-guests-the-pearl-tickets/14212334  # Tickets for Missio with Kent Osborne & Wrung - Dec 13
+https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # Tickets for Jkyl & Hyde - Dec 19
+https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114  # Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026 - Dec 19
+https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574  # Tickets for Malefaction - Dec 20
+https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384  # Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026 - Dec 20
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436364  # Tickets for Best of 2010's at Wya? Saturdays - Dec 27
+https://www.ticketweb.ca/event/buck-shiddy-tunes-presents-mitch-the-buckingham-tickets/14452544  # Tickets for Buck Shiddy Tunes Presents: Mitch Davis, Jeremy Witten with Band and Dylan Ella - Dec 28
 
 # === January 2027 ===
-https://www.ticketweb.ca/event/anna-von-hausswolff-iconoclasts-tour-the-concert-hall-tickets/14564433  # Tickets for Anna von Hausswolff: Iconoclasts Tour - Jan 17
-https://www.ticketweb.ca/event/verttigo-stormy-lake-frank-mighty-the-dive-bar-tickets/14364534  # Tickets for Verttigo, Stormy Lake, Frank Mighty, Kaeley Jade & Birds Bear Arms - Winterruption YEG 2027/ Northern Arts Conference showcase - Jan 21
-https://www.ticketweb.ca/event/scenic-route-to-alaska-w-cask-barrel-tickets/14372084  # Tickets for Scenic Route to Alaska w/ Alexandria Maillot & Vailhalen - Winterruption YEG 2027 LATE NIGHT LOUNGE - Jan 22
-https://www.ticketweb.ca/event/chad-van-gaalen-w-christo-ckua-tickets/14373524  # Tickets for Chad Van Gaalen w/ Christo Graham & Nisha Patel - Winterruption YEG 2027 - Jan 23
-https://www.ticketweb.ca/event/jacquie-daniels-the-blank-rocky-mountain-icehouse-tickets/14373474  # Tickets for Jacquie Daniels & The Blank Slates w/ Rich Hope, The Nico Tobias Band & Next Stop, Otago! - Winterruption YEG 2027/ Down By The River presents - Jan 23
-https://www.ticketweb.ca/event/shub-handsome-tiger-w-99ten-tickets/14373604  # Tickets for Shub & Handsome Tiger w/ Osani & Sean Beaver - Winterruption YEG 2027 - Jan 23
-https://www.ticketweb.ca/event/stacked-pres-taiki-nulight-full-commonwealth-bar-stage-tickets/14434314  # Tickets for Stacked pres. Taiki Nulight: Full Circle Tour - Jan 28
-https://www.ticketweb.ca/event/nu-family-values-nu-metal-dickens-pub-tickets/14446634  # Tickets for NU FAMILY VALUES: Nu Metal Calgary at Dickens - Jan 29 2027 - Jan 29
-https://www.ticketweb.ca/event/stacked-presents-taiki-nulight-village-studios-tickets/14434354  # Tickets for Stacked Presents : Taiki Nulight: Full Circle Tour - Jan 29
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436424  # Tickets for Wya? Saturdays - Jan 30
-https://www.ticketweb.ca/event/blisspop-presents-cant-feel-my-the-pearl-tickets/15026423  # Tickets for Blisspop Presents: Can't Feel My Face - 2010's Dance Party - Jan 30
+https://www.ticketweb.ca/event/anna-von-hausswolff-iconoclasts-tour-the-concert-hall-tickets/14564433  # Tickets for Anna von Hausswolff: Iconoclasts Tour - Jan 18
+https://www.ticketweb.ca/event/verttigo-stormy-lake-frank-mighty-the-dive-bar-tickets/14364534  # Tickets for Verttigo, Stormy Lake, Frank Mighty, Kaeley Jade & Birds Bear Arms - Winterruption YEG 2027/ Northern Arts Conference showcase - Jan 22
+https://www.ticketweb.ca/event/scenic-route-to-alaska-w-cask-barrel-tickets/14372084  # Tickets for Scenic Route to Alaska w/ Alexandria Maillot & Vailhalen - Winterruption YEG 2027 LATE NIGHT LOUNGE - Jan 23
+https://www.ticketweb.ca/event/chad-van-gaalen-w-christo-ckua-tickets/14373524  # Tickets for Chad Van Gaalen w/ Christo Graham & Nisha Patel - Winterruption YEG 2027 - Jan 24
+https://www.ticketweb.ca/event/jacquie-daniels-the-blank-rocky-mountain-icehouse-tickets/14373474  # Tickets for Jacquie Daniels & The Blank Slates w/ Rich Hope, The Nico Tobias Band & Next Stop, Otago! - Winterruption YEG 2027/ Down By The River presents - Jan 24
+https://www.ticketweb.ca/event/shub-handsome-tiger-w-99ten-tickets/14373604  # Tickets for Shub & Handsome Tiger w/ Osani & Sean Beaver - Winterruption YEG 2027 - Jan 24
+https://www.ticketweb.ca/event/stacked-pres-taiki-nulight-full-commonwealth-bar-stage-tickets/14434314  # Tickets for Stacked pres. Taiki Nulight: Full Circle Tour - Jan 29
+https://www.ticketweb.ca/event/nu-family-values-nu-metal-dickens-pub-tickets/14446634  # Tickets for NU FAMILY VALUES: Nu Metal Calgary at Dickens - Jan 29 2027 - Jan 30
+https://www.ticketweb.ca/event/stacked-presents-taiki-nulight-village-studios-tickets/14434354  # Tickets for Stacked Presents : Taiki Nulight: Full Circle Tour - Jan 30
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436424  # Tickets for Wya? Saturdays - Jan 31
+https://www.ticketweb.ca/event/blisspop-presents-cant-feel-my-the-pearl-tickets/15026423  # Tickets for Blisspop Presents: Can't Feel My Face - 2010's Dance Party - Jan 31
 
 # === February 2027 ===
-https://www.ticketweb.ca/event/stacked-pres-know-good-village-studios-tickets/14331274  # Tickets for Stacked Pres: Know Good - Feb 05
-https://www.ticketweb.ca/event/dubfire-village-studios-tickets/14444294  # Tickets for Dubfire - Feb 06
-https://www.ticketweb.ca/event/aubory-bugg-the-fox-cabaret-tickets/14329704  # Tickets for Aubory Bugg - Feb 16
-https://www.ticketweb.ca/event/heated-rivalry-party-the-pearl-tickets/14443894  # Tickets for Heated Rivalry Party - Feb 19
-https://www.ticketweb.ca/event/jon-bryant-sidestage-tickets/15054353  # Tickets for Jon Bryant - Feb 21
-https://www.ticketweb.ca/event/the-harbour-tour-double-dragon-tickets/14404654  # Tickets for The Harbour Tour - Jon Bryant - Feb 25
-https://www.ticketweb.ca/event/1tbsp-hollywood-theatre-tickets/14413994  # Tickets for 1tbsp - Feb 27
-https://www.ticketweb.ca/event/spencer-brown-nubreed-village-studios-tickets/14451514  # Tickets for Spencer Brown: nubreed - Feb 27
+https://www.ticketweb.ca/event/stacked-pres-know-good-village-studios-tickets/14331274  # Tickets for Stacked Pres: Know Good - Feb 06
+https://www.ticketweb.ca/event/dubfire-village-studios-tickets/14444294  # Tickets for Dubfire - Feb 07
+https://www.ticketweb.ca/event/aubory-bugg-the-fox-cabaret-tickets/14329704  # Tickets for Aubory Bugg - Feb 17
+https://www.ticketweb.ca/event/heated-rivalry-party-the-pearl-tickets/14443894  # Tickets for Heated Rivalry Party - Feb 20
+https://www.ticketweb.ca/event/jon-bryant-sidestage-tickets/15054353  # Tickets for Jon Bryant - Feb 22
+https://www.ticketweb.ca/event/the-harbour-tour-double-dragon-tickets/14404654  # Tickets for The Harbour Tour - Jon Bryant - Feb 26
+https://www.ticketweb.ca/event/1tbsp-hollywood-theatre-tickets/14413994  # Tickets for 1tbsp - Feb 28
+https://www.ticketweb.ca/event/spencer-brown-nubreed-village-studios-tickets/14451514  # Tickets for Spencer Brown: nubreed - Feb 28
 
 # === March 2027 ===
-https://www.ticketweb.ca/event/beast-in-black-north-american-the-palace-theatre-tickets/14402444  # Tickets for Beast In Black: North American Tour 2027 - Mar 03
-https://www.ticketweb.ca/event/vincent-lima-hollywood-theatre-tickets/14384184  # Tickets for Vincent Lima - Mar 08
+https://www.ticketweb.ca/event/beast-in-black-north-american-the-palace-theatre-tickets/14402444  # Tickets for Beast In Black: North American Tour 2027 - Mar 04
+https://www.ticketweb.ca/event/vincent-lima-hollywood-theatre-tickets/14384184  # Tickets for Vincent Lima - Mar 09
 
 # === April 2027 ===
-https://www.ticketweb.ca/event/hotel-mira-with-con-the-the-palace-theatre-tickets/15018013  # Tickets for Hotel Mira with Con The Artist - Apr 02
-https://www.ticketweb.ca/event/hotel-mira-with-con-the-west-end-cultural-centre-tickets/15018093  # Tickets for Hotel Mira with Con The Artist - Apr 06
-https://www.ticketweb.ca/event/peel-dream-magazine-the-fox-cabaret-tickets/14418364  # Tickets for Peel Dream Magazine - North America 2027, Dari Bay - Apr 16
-https://www.ticketweb.ca/event/earth-tongue-commonwealth-bar-stage-tickets/14335164  # Tickets for Earth Tongue - Apr 27
-https://www.ticketweb.ca/event/earth-tongue-with-special-guests-double-dragon-tickets/14333734  # Tickets for Earth Tongue with Special Guests - Apr 28
-https://www.ticketweb.ca/event/earth-tongue-with-special-guests-the-pearl-tickets/14333744  # Tickets for Earth Tongue with Special Guests - Apr 30
+https://www.ticketweb.ca/event/hotel-mira-with-con-the-the-palace-theatre-tickets/15018013  # Tickets for Hotel Mira with Con The Artist - Apr 03
+https://www.ticketweb.ca/event/hotel-mira-with-con-the-west-end-cultural-centre-tickets/15018093  # Tickets for Hotel Mira with Con The Artist - Apr 07
+https://www.ticketweb.ca/event/peel-dream-magazine-the-fox-cabaret-tickets/14418364  # Tickets for Peel Dream Magazine - North America 2027, Dari Bay - Apr 17
+https://www.ticketweb.ca/event/earth-tongue-commonwealth-bar-stage-tickets/14335164  # Tickets for Earth Tongue - Apr 28
+https://www.ticketweb.ca/event/earth-tongue-with-special-guests-double-dragon-tickets/14333734  # Tickets for Earth Tongue with Special Guests - Apr 29
 
 # === May 2027 ===
-https://www.ticketweb.ca/event/earth-tongue-with-special-guests-studio-919-previously-known-as-tickets/14333754  # Tickets for Earth Tongue with Special Guests - May 01
-https://www.ticketweb.ca/event/two-lanes-commonwealth-bar-stage-tickets/14409614  # Tickets for TWO LANES - May 15
-https://www.ticketweb.ca/event/the-limianas-with-native-sun-the-american-tickets/14777703  # Tickets for THE LIMIÑANAS with Native Sun - May 19
-https://www.ticketweb.ca/event/authority-zero-belvedere-w-bos-bar-stage-tickets/14449734  # Tickets for AUTHORITY ZERO & BELVEDERE w/ RATSALAD & MELONBALL - May 20
+https://www.ticketweb.ca/event/earth-tongue-with-special-guests-the-pearl-tickets/14333744  # Tickets for Earth Tongue with Special Guests - May 01
+https://www.ticketweb.ca/event/earth-tongue-with-special-guests-studio-919-previously-known-as-tickets/14333754  # Tickets for Earth Tongue with Special Guests - May 02
+https://www.ticketweb.ca/event/two-lanes-commonwealth-bar-stage-tickets/14409614  # Tickets for TWO LANES - May 16
+https://www.ticketweb.ca/event/the-limianas-with-native-sun-the-american-tickets/14777703  # Tickets for THE LIMIÑANAS with Native Sun - May 20
+https://www.ticketweb.ca/event/authority-zero-belvedere-w-bos-bar-stage-tickets/14449734  # Tickets for AUTHORITY ZERO & BELVEDERE w/ RATSALAD & MELONBALL - May 21
 
 # === June 2027 ===
-https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354  # Tickets for Bodyjar - Jun 01
-https://www.ticketweb.ca/event/ty-segall-the-palace-theatre-tickets/14441884  # Tickets for Ty Segall - Jun 06
+https://www.ticketweb.ca/event/bodyjar-sidestage-tickets/14442354  # Tickets for Bodyjar - Jun 02
+https://www.ticketweb.ca/event/ty-segall-the-palace-theatre-tickets/14441884  # Tickets for Ty Segall - Jun 07
 
 # === July 2027 ===
-https://www.ticketweb.ca/event/badlands-music-festival-with-fisher-badlands-tent-tickets/14435964  # Tickets for Badlands Music Festival With Fisher - Jul 11
+https://www.ticketweb.ca/event/badlands-music-festival-with-fisher-badlands-tent-tickets/14435964  # Tickets for Badlands Music Festival With Fisher - Jul 12

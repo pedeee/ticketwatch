@@ -2,57 +2,57 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/ruby-haunt-with-special-guests-the-fox-cabaret-tickets/14965773  # Tickets for Ruby Haunt with VHS Ghost - Dec 11
-https://www.ticketweb.ca/event/mobb-deep-the-starlite-room-tickets/14366574  # Tickets for Mobb Deep - Dec 13
-https://www.ticketweb.ca/event/justin-jay-moe-joes-tickets/14414294  # Tickets for Justin Jay - Dec 13
-https://www.ticketweb.ca/event/mobb-deep-with-havoc-the-pearl-tickets/14378274  # Tickets for MOBB DEEP with Havoc - Big Noyd - DJ L.E.S & JUNK Plus DJs Flipout & Rhek - Dec 16
-https://www.ticketweb.ca/event/fish56octagon-village-studios-tickets/14384304  # Tickets for Fish56Octagon - Dec 18
-https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913  # Tickets for Michael Smoak - The Purpose Progression: Understanding Your "Why" - Dec 19
-https://www.ticketweb.ca/event/playhouse-pres-no-thanks-boxing-celebrities-nightclub-tickets/14368964  # Tickets for Playhouse Pres: No Thanks (Boxing Day Bash) - Dec 26
-https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/14452534  # Tickets for Hannah Flawed Art & The Buckingham - Dec 29
+https://www.ticketweb.ca/event/ruby-haunt-with-special-guests-the-fox-cabaret-tickets/14965773  # Tickets for Ruby Haunt with VHS Ghost - Dec 12
+https://www.ticketweb.ca/event/mobb-deep-the-starlite-room-tickets/14366574  # Tickets for Mobb Deep - Dec 14
+https://www.ticketweb.ca/event/justin-jay-moe-joes-tickets/14414294  # Tickets for Justin Jay - Dec 14
+https://www.ticketweb.ca/event/mobb-deep-with-havoc-the-pearl-tickets/14378274  # Tickets for MOBB DEEP with Havoc - Big Noyd - DJ L.E.S & JUNK Plus DJs Flipout & Rhek - Dec 17
+https://www.ticketweb.ca/event/fish56octagon-village-studios-tickets/14384304  # Tickets for Fish56Octagon - Dec 19
+https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913  # Tickets for Michael Smoak - The Purpose Progression: Understanding Your "Why" - Dec 20
+https://www.ticketweb.ca/event/playhouse-pres-no-thanks-boxing-celebrities-nightclub-tickets/14368964  # Tickets for Playhouse Pres: No Thanks (Boxing Day Bash) - Dec 27
+https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/14452534  # Tickets for Hannah Flawed Art & The Buckingham - Dec 30
 
 # === January 2027 ===
-https://www.ticketweb.ca/event/samus-battle-of-the-bands-the-starlite-room-tickets/14415654  # Tickets for SAMU's Battle of the Bands feat: Allura Red, Kristen Elin, Pails/Buckets, Petrichord, and Scene 17 - Jan 08
-https://www.ticketweb.ca/event/blue-hawaii-village-studios-tickets/14370744  # Tickets for Blue Hawaii - Jan 16
-https://www.ticketweb.ca/event/queer-coded-pres-crush-club-celebrities-nightclub-tickets/14451274  # Tickets for Queer Coded Pres: Crush Club - Jan 16
-https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14451174  # Tickets for Bill Callahan with Special Guests - Jan 18
-https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14406244  # Tickets for Bill Callahan with Special Guests - Jan 19
-https://www.ticketweb.ca/event/habibi-w-subcell-pearly-double-dragon-tickets/14362564  # Tickets for Habibi w/ Sub//Cell & Pearly Moon - Winterruption YEG 2027 - Jan 20
-https://www.ticketweb.ca/event/faze-w-mean-bikini-99ten-tickets/14372174  # Tickets for FAZE w/ Mean Bikini & Open Eyes - Winterruption YEG 2027 - Jan 22
-https://www.ticketweb.ca/event/rdso-presents-feel-bos-bar-stage-tickets/14439064  # Tickets for RDSO PRESENTS - FEEL THE BURNS I A performance by members of the Red Deer Symphony - Jan 22
-https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034  # Tickets for Nadja w/ The Nausea & Old Mound - Winterruption YEG 2027 - Jan 22
+https://www.ticketweb.ca/event/samus-battle-of-the-bands-the-starlite-room-tickets/14415654  # Tickets for SAMU's Battle of the Bands feat: Allura Red, Kristen Elin, Pails/Buckets, Petrichord, and Scene 17 - Jan 09
+https://www.ticketweb.ca/event/blue-hawaii-village-studios-tickets/14370744  # Tickets for Blue Hawaii - Jan 17
+https://www.ticketweb.ca/event/queer-coded-pres-crush-club-celebrities-nightclub-tickets/14451274  # Tickets for Queer Coded Pres: Crush Club - Jan 17
+https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14451174  # Tickets for Bill Callahan with Special Guests - Jan 19
+https://www.ticketweb.ca/event/bill-callahan-with-special-guests-the-pearl-tickets/14406244  # Tickets for Bill Callahan with Special Guests - Jan 20
+https://www.ticketweb.ca/event/habibi-w-subcell-pearly-double-dragon-tickets/14362564  # Tickets for Habibi w/ Sub//Cell & Pearly Moon - Winterruption YEG 2027 - Jan 21
+https://www.ticketweb.ca/event/faze-w-mean-bikini-99ten-tickets/14372174  # Tickets for FAZE w/ Mean Bikini & Open Eyes - Winterruption YEG 2027 - Jan 23
+https://www.ticketweb.ca/event/rdso-presents-feel-bos-bar-stage-tickets/14439064  # Tickets for RDSO PRESENTS - FEEL THE BURNS I A performance by members of the Red Deer Symphony - Jan 23
+https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034  # Tickets for Nadja w/ The Nausea & Old Mound - Winterruption YEG 2027 - Jan 23
 https://www.ticketweb.ca/event/shout-out-out-out-out-the-starlite-room-tickets/14373334  # Tickets for Shout Out Out Out Out w/ Slash Need & Mox Jet - Winterruption YEG 2027 - Jan 23
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436384  # Tickets for Wya? Saturdays - Jan 23
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436384  # Tickets for Wya? Saturdays - Jan 24
 
 # === February 2027 ===
-https://www.ticketweb.ca/event/galdive-rumgold-a-friend-the-pearl-tickets/14412504  # Tickets for galdive & rum.gold: A Friend Tour - Feb 01
-https://www.ticketweb.ca/event/stacked-pres-know-good-commonwealth-bar-stage-tickets/14331144  # Tickets for Stacked Pres: Know Good - Feb 04
-https://www.ticketweb.ca/event/le-youth-commonwealth-bar-stage-tickets/14409174  # Tickets for Le Youth - Feb 05
-https://www.ticketweb.ca/event/mariel-buckley-with-janky-bungag-studio-919-previously-known-as-tickets/14339644  # Tickets for Mariel Buckley with Janky Bungag - Feb 07
-https://www.ticketweb.ca/event/jess-williamson-with-special-guests-the-pearl-tickets/15017663  # Tickets for Jess Williamson with Andrew Sa - Feb 11
-https://www.ticketweb.ca/event/zorzas-internet-niche-fame-tour-village-studios-tickets/14405384  # Tickets for ZORZA's internet niche fame Tour - Feb 13
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436434  # Tickets for Wya? Saturdays - Feb 13
-https://www.ticketweb.ca/event/brandon-common-saturdays-commonwealth-bar-stage-tickets/14441014  # Tickets for BRANDON @ Common Saturdays - Feb 20
-https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004  # Tickets for Eluveitie w/ NiNi & Illumishade - Feb 23
-https://www.ticketweb.ca/event/the-harbour-tour-modern-love-tickets/14404634  # Tickets for The Harbour Tour - Jon Bryant - Feb 26
-https://www.ticketweb.ca/event/beast-in-black-north-american-the-pearl-tickets/14402354  # Tickets for Beast In Black: North American Tour 2027 w/ Gloryhammer - Feb 27
+https://www.ticketweb.ca/event/galdive-rumgold-a-friend-the-pearl-tickets/14412504  # Tickets for galdive & rum.gold: A Friend Tour - Feb 02
+https://www.ticketweb.ca/event/stacked-pres-know-good-commonwealth-bar-stage-tickets/14331144  # Tickets for Stacked Pres: Know Good - Feb 05
+https://www.ticketweb.ca/event/le-youth-commonwealth-bar-stage-tickets/14409174  # Tickets for Le Youth - Feb 06
+https://www.ticketweb.ca/event/mariel-buckley-with-janky-bungag-studio-919-previously-known-as-tickets/14339644  # Tickets for Mariel Buckley with Janky Bungag - Feb 08
+https://www.ticketweb.ca/event/jess-williamson-with-special-guests-the-pearl-tickets/15017663  # Tickets for Jess Williamson with Andrew Sa - Feb 12
+https://www.ticketweb.ca/event/zorzas-internet-niche-fame-tour-village-studios-tickets/14405384  # Tickets for ZORZA's internet niche fame Tour - Feb 14
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436434  # Tickets for Wya? Saturdays - Feb 14
+https://www.ticketweb.ca/event/brandon-common-saturdays-commonwealth-bar-stage-tickets/14441014  # Tickets for BRANDON @ Common Saturdays - Feb 21
+https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004  # Tickets for Eluveitie w/ NiNi & Illumishade - Feb 24
+https://www.ticketweb.ca/event/the-harbour-tour-modern-love-tickets/14404634  # Tickets for The Harbour Tour - Jon Bryant - Feb 27
+https://www.ticketweb.ca/event/beast-in-black-north-american-the-pearl-tickets/14402354  # Tickets for Beast In Black: North American Tour 2027 w/ Gloryhammer - Feb 28
 
 # === March 2027 ===
-https://www.ticketweb.ca/event/beast-in-black-north-american-the-starlite-room-tickets/14402434  # Tickets for Beast In Black: North American Tour 2027 - Mar 02
-https://www.ticketweb.ca/event/haken-in-a-fever-dream-the-pearl-tickets/14999263  # Tickets for Haken: In A Fever Dream Tour - Mar 14
-https://www.ticketweb.ca/event/charlotte-adigry-bolis-pupul-hollywood-theatre-tickets/14231184  # Tickets for Charlotte Adigéry & Bolis Pupul: Mainland Madinina - Mar 27
+https://www.ticketweb.ca/event/beast-in-black-north-american-the-starlite-room-tickets/14402434  # Tickets for Beast In Black: North American Tour 2027 - Mar 03
+https://www.ticketweb.ca/event/haken-in-a-fever-dream-the-pearl-tickets/14999263  # Tickets for Haken: In A Fever Dream Tour - Mar 15
+https://www.ticketweb.ca/event/charlotte-adigry-bolis-pupul-hollywood-theatre-tickets/14231184  # Tickets for Charlotte Adigéry & Bolis Pupul: Mainland Madinina - Mar 28
 
 # === April 2027 ===
-https://www.ticketweb.ca/event/narrow-head-horse-jumper-of-rickshaw-theatre-tickets/14444734  # Tickets for Narrow Head, Horse Jumper of Love, Knumears, Worlds Worst - Apr 03
-https://www.ticketweb.ca/event/hotel-mira-with-con-the-capitol-music-club-tickets/15018043  # Tickets for Hotel Mira with Con The Artist - Apr 04
-https://www.ticketweb.ca/event/horse-lords-with-mariam-rezaei-the-pearl-tickets/15053033  # Tickets for HORSE LORDS with Mariam Rezaei - Apr 05
-https://www.ticketweb.ca/event/haywire-w-bton-arm-the-exchange-tickets/15054273  # Tickets for HAYWIRE w/ BÉTON ARMÉ & Guests - Apr 23
+https://www.ticketweb.ca/event/narrow-head-horse-jumper-of-rickshaw-theatre-tickets/14444734  # Tickets for Narrow Head, Horse Jumper of Love, Knumears, Worlds Worst - Apr 04
+https://www.ticketweb.ca/event/hotel-mira-with-con-the-capitol-music-club-tickets/15018043  # Tickets for Hotel Mira with Con The Artist - Apr 05
+https://www.ticketweb.ca/event/horse-lords-with-mariam-rezaei-the-pearl-tickets/15053033  # Tickets for HORSE LORDS with Mariam Rezaei - Apr 06
+https://www.ticketweb.ca/event/haywire-w-bton-arm-the-exchange-tickets/15054273  # Tickets for HAYWIRE w/ BÉTON ARMÉ & Guests - Apr 24
 
 # === May 2027 ===
-https://www.ticketweb.ca/event/too-many-zooz-audio-lipstick-the-pearl-tickets/14330324  # Tickets for Too Many Zooz: Audio Lipstick Tour - May 15
+https://www.ticketweb.ca/event/too-many-zooz-audio-lipstick-the-pearl-tickets/14330324  # Tickets for Too Many Zooz: Audio Lipstick Tour - May 16
 
 # === June 2027 ===
-https://www.ticketweb.ca/event/ty-segall-the-starlite-room-tickets/14442084  # Tickets for Ty Segall - Jun 05
+https://www.ticketweb.ca/event/ty-segall-the-starlite-room-tickets/14442084  # Tickets for Ty Segall - Jun 06
 
 # === July 2027 ===
-https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104  # Tickets for Badlands Music Festival - OUTLAW PASS 2027 - Jul 08
+https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104  # Tickets for Badlands Music Festival - OUTLAW PASS 2027 - Jul 09

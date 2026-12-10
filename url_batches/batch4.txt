@@ -2,58 +2,58 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/time-warp-village-studios-tickets/15060383  # Tickets for TIME WARP - Dec 11
-https://www.ticketweb.ca/event/choir-choir-choir-the-palace-theatre-tickets/14889653  # Tickets for Choir! Choir! Choir! - Un-Silent Night: An EPIC Holiday Sing-Along! - Dec 13
-https://www.ticketweb.ca/event/jake-vaadeland-the-sturgeon-bos-bar-stage-tickets/14321374  # Tickets for JAKE VAADELAND & THE STURGEON RIVER BOYS I GOODNESS GRACIOUS IT'S CHRISTMAS - Dec 14
-https://www.ticketweb.ca/event/kissed-by-fire-evan-sidestage-tickets/14439384  # Tickets for Kissed by Fire - Dec 17
-https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/14452874  # Tickets for FOR REAL FRIDAYS: r4ve&b (nostalgic edm and r&b) - Dec 18
-https://www.ticketweb.ca/event/yalda-night-party-the-pearl-tickets/14355834  # Tickets for Yalda Night Party - Dec 18
-https://www.ticketweb.ca/event/playhouse-pres-laszewo-celebrities-nightclub-tickets/14305174  # Tickets for Playhouse Pres: Laszewo - Dec 19
-https://www.ticketweb.ca/event/for-real-fridays-holid4ys-celebrities-nightclub-tickets/14447654  # Tickets for FOR REAL FRIDAYS: HOLID4YS - Dec 23
+https://www.ticketweb.ca/event/time-warp-village-studios-tickets/15060383  # Tickets for TIME WARP - Dec 12
+https://www.ticketweb.ca/event/choir-choir-choir-the-palace-theatre-tickets/14889653  # Tickets for Choir! Choir! Choir! - Un-Silent Night: An EPIC Holiday Sing-Along! - Dec 14
+https://www.ticketweb.ca/event/jake-vaadeland-the-sturgeon-bos-bar-stage-tickets/14321374  # Tickets for JAKE VAADELAND & THE STURGEON RIVER BOYS I GOODNESS GRACIOUS IT'S CHRISTMAS - Dec 15
+https://www.ticketweb.ca/event/kissed-by-fire-evan-sidestage-tickets/14439384  # Tickets for Kissed by Fire - Dec 18
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/14452874  # Tickets for FOR REAL FRIDAYS: r4ve&b (nostalgic edm and r&b) - Dec 19
+https://www.ticketweb.ca/event/yalda-night-party-the-pearl-tickets/14355834  # Tickets for Yalda Night Party - Dec 19
+https://www.ticketweb.ca/event/playhouse-pres-laszewo-celebrities-nightclub-tickets/14305174  # Tickets for Playhouse Pres: Laszewo - Dec 20
+https://www.ticketweb.ca/event/for-real-fridays-holid4ys-celebrities-nightclub-tickets/14447654  # Tickets for FOR REAL FRIDAYS: HOLID4YS - Dec 24
 
 # === January 2027 ===
-https://www.ticketweb.ca/event/psycho-holiday-with-phantom-killing-sidestage-tickets/14449374  # Tickets for Psycho Holiday with Phantom Killing - Jan 02
-https://www.ticketweb.ca/event/shawn-chidiac-the-laugh-shop-tickets/14360704  # Tickets for Shawn Chidiac - Jan 12
-https://www.ticketweb.ca/event/blue-hawaii-commonundrgrnd-tickets/14370754  # Tickets for Blue Hawaii - Jan 15
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436394  # Tickets for Wya? Saturdays - Jan 16
-https://www.ticketweb.ca/event/muscle-w-lushclot-panic-99ten-tickets/14371904  # Tickets for Muscle w/ lushclot & Panic Pixie - Winterruption YEG 2027 - Jan 21
-https://www.ticketweb.ca/event/bill-callahan-w-faith-healer-mcdougall-united-church-tickets/14372124  # Tickets for Bill Callahan w/ Faith Healer (solo) - Winterruption YEG 2027 - Jan 22
-https://www.ticketweb.ca/event/grouper-w-ora-cogan-mcdougall-united-church-tickets/14373494  # Tickets for Grouper w/ Ora Cogan - Winterruption YEG 2027 - Jan 23
-https://www.ticketweb.ca/event/franklin-manmeat-dead-shit-earth-the-dive-bar-tickets/14373424  # Tickets for Franklin, Manmeat, Dead Shit Earth & Bang HC - Winterruption YEG 2027/ Clean Up Your Act showcase - Jan 23
-https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354  # Tickets for TRAITRS w/ Some Days Are Darker & Uncanny Valley - Winterruption YEG 2027/ Purple City presents - Jan 23
-https://www.ticketweb.ca/event/playhouse-pres-romain-garcia-celebrities-nightclub-tickets/14396184  # Tickets for Playhouse Pres: Romain Garcia - Jan 23
-https://www.ticketweb.ca/event/brother-ali-w-homeboy-sandman-the-starlite-room-tickets/14373344  # Tickets for Brother Ali w/ Homeboy Sandman & REJAZZ: Good Information plays The Roots - Winterruption YEG 2027 - Jan 23
+https://www.ticketweb.ca/event/psycho-holiday-with-phantom-killing-sidestage-tickets/14449374  # Tickets for Psycho Holiday with Phantom Killing - Jan 03
+https://www.ticketweb.ca/event/shawn-chidiac-the-laugh-shop-tickets/14360704  # Tickets for Shawn Chidiac - Jan 13
+https://www.ticketweb.ca/event/blue-hawaii-commonundrgrnd-tickets/14370754  # Tickets for Blue Hawaii - Jan 16
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436394  # Tickets for Wya? Saturdays - Jan 17
+https://www.ticketweb.ca/event/muscle-w-lushclot-panic-99ten-tickets/14371904  # Tickets for Muscle w/ lushclot & Panic Pixie - Winterruption YEG 2027 - Jan 22
+https://www.ticketweb.ca/event/bill-callahan-w-faith-healer-mcdougall-united-church-tickets/14372124  # Tickets for Bill Callahan w/ Faith Healer (solo) - Winterruption YEG 2027 - Jan 23
+https://www.ticketweb.ca/event/grouper-w-ora-cogan-mcdougall-united-church-tickets/14373494  # Tickets for Grouper w/ Ora Cogan - Winterruption YEG 2027 - Jan 24
+https://www.ticketweb.ca/event/franklin-manmeat-dead-shit-earth-the-dive-bar-tickets/14373424  # Tickets for Franklin, Manmeat, Dead Shit Earth & Bang HC - Winterruption YEG 2027/ Clean Up Your Act showcase - Jan 24
+https://www.ticketweb.ca/event/traitrs-w-some-days-are-the-starlite-room-tickets/14373354  # Tickets for TRAITRS w/ Some Days Are Darker & Uncanny Valley - Winterruption YEG 2027/ Purple City presents - Jan 24
+https://www.ticketweb.ca/event/brother-ali-w-homeboy-sandman-the-starlite-room-tickets/14373344  # Tickets for Brother Ali w/ Homeboy Sandman & REJAZZ: Good Information plays The Roots - Winterruption YEG 2027 - Jan 24
+https://www.ticketweb.ca/event/playhouse-pres-romain-garcia-celebrities-nightclub-tickets/14396184  # Tickets for Playhouse Pres: Romain Garcia - Jan 24
 https://www.ticketweb.ca/event/roots-rock-brunch-feat-the-cask-barrel-tickets/14373794  # Tickets for Roots Rock Brunch feat. The Uncas w/ Janky Bungag, Sam Singer, Caylie G, Addison Wall & Peter Stone - Winterruption YEG 2027 - Jan 24
-https://www.ticketweb.ca/event/paradise-on-fire-the-sidestage-tickets/15052663  # Tickets for Paradise on Fire - Jan 28
-https://www.ticketweb.ca/event/bad-suns-disappear-rickshaw-theatre-tickets/14312484  # Tickets for Bad Suns - Disappear Here: A Ten Year Celebration - Jan 29
+https://www.ticketweb.ca/event/paradise-on-fire-the-sidestage-tickets/15052663  # Tickets for Paradise on Fire - Jan 29
+https://www.ticketweb.ca/event/bad-suns-disappear-rickshaw-theatre-tickets/14312484  # Tickets for Bad Suns - Disappear Here: A Ten Year Celebration - Jan 30
 
 # === February 2027 ===
-https://www.ticketweb.ca/event/elephant-stone-with-sun-atoms-the-pearl-tickets/14889613  # Tickets for ELEPHANT STONE with Sun Atoms - Feb 04
-https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436404  # Tickets for Wya? Saturdays - Feb 06
-https://www.ticketweb.ca/event/romare-live-the-fox-cabaret-tickets/14329584  # Tickets for Romare (Live) - Feb 10
-https://www.ticketweb.ca/event/zorzas-internet-niche-fame-tour-commonundrgrnd-tickets/14405374  # Tickets for ZORZA's internet niche fame Tour - Feb 12
-https://www.ticketweb.ca/event/mariel-buckley-with-special-guests-sidestage-tickets/14339624  # Tickets for Mariel Buckley with Wyatt C Louis - Feb 17
-https://www.ticketweb.ca/event/brandon-upstairs-tickets/14445394  # Tickets for Brandon - Feb 19
-https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-arrowhead-tickets/14314094  # Tickets for Eluveitie w/ NiNi & Illumishade - Feb 24
+https://www.ticketweb.ca/event/elephant-stone-with-sun-atoms-the-pearl-tickets/14889613  # Tickets for ELEPHANT STONE with Sun Atoms - Feb 05
+https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436404  # Tickets for Wya? Saturdays - Feb 07
+https://www.ticketweb.ca/event/romare-live-the-fox-cabaret-tickets/14329584  # Tickets for Romare (Live) - Feb 11
+https://www.ticketweb.ca/event/zorzas-internet-niche-fame-tour-commonundrgrnd-tickets/14405374  # Tickets for ZORZA's internet niche fame Tour - Feb 13
+https://www.ticketweb.ca/event/mariel-buckley-with-special-guests-sidestage-tickets/14339624  # Tickets for Mariel Buckley with Wyatt C Louis - Feb 18
+https://www.ticketweb.ca/event/brandon-upstairs-tickets/14445394  # Tickets for Brandon - Feb 20
+https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-arrowhead-tickets/14314094  # Tickets for Eluveitie w/ NiNi & Illumishade - Feb 25
 
 # === March 2027 ===
-https://www.ticketweb.ca/event/strongboi-the-fall-hollywood-theatre-tickets/14970893  # Tickets for strongboi headline tour 2027, Salami Rose Joe Louis - Mar 04
-https://www.ticketweb.ca/event/matt-andersen-i-the-hammer-bos-bar-stage-tickets/14335104  # Tickets for MATT ANDERSEN I THE HAMMER & THE ROSE TOUR - Mar 07
-https://www.ticketweb.ca/event/fenne-lily-trinity-ace-the-wise-hall-tickets/14386004  # Tickets for Fenne Lily, Trinity Ace - Mar 28
-https://www.ticketweb.ca/event/wild-pink-truth-club-the-fox-cabaret-tickets/14407894  # Tickets for Wild Pink, Truth Club - Mar 31
+https://www.ticketweb.ca/event/strongboi-the-fall-hollywood-theatre-tickets/14970893  # Tickets for strongboi headline tour 2027, Salami Rose Joe Louis - Mar 05
+https://www.ticketweb.ca/event/matt-andersen-i-the-hammer-bos-bar-stage-tickets/14335104  # Tickets for MATT ANDERSEN I THE HAMMER & THE ROSE TOUR - Mar 08
+https://www.ticketweb.ca/event/fenne-lily-trinity-ace-the-wise-hall-tickets/14386004  # Tickets for Fenne Lily, Trinity Ace - Mar 29
 
 # === April 2027 ===
-https://www.ticketweb.ca/event/hotel-mira-with-con-the-bos-bar-stage-tickets/15018033  # Tickets for Hotel Mira with Con The Artist - Apr 01
+https://www.ticketweb.ca/event/wild-pink-truth-club-the-fox-cabaret-tickets/14407894  # Tickets for Wild Pink, Truth Club - Apr 01
+https://www.ticketweb.ca/event/hotel-mira-with-con-the-bos-bar-stage-tickets/15018033  # Tickets for Hotel Mira with Con The Artist - Apr 02
 
 # === May 2027 ===
-https://www.ticketweb.ca/event/hello-fiasco-why-sidestage-tickets/14390874  # Tickets for Hello Fiasco - May 07
-https://www.ticketweb.ca/event/stvw-fortune-sound-club-tickets/15036143  # Tickets for STVW - May 15
-https://www.ticketweb.ca/event/mbbm-tour-featuring-modern-love-tickets/14450004  # Tickets for MBBM TOUR - Featuring Authority Zero w/ Guests Belvedere, Ratsalad, and Melonball - May 16
-https://www.ticketweb.ca/event/ryan-harris-w-full-band-the-starlite-room-tickets/14435314  # Tickets for Ryan Harris w/ Full Band - May 20
-https://www.ticketweb.ca/event/introducing-the-aces-with-special-hollywood-theatre-tickets/14197444  # Tickets for The Aces: The Kiss Tour - May 22
-https://www.ticketweb.ca/event/john-splithoff-2027-tour-the-pearl-tickets/14336544  # Tickets for John Splithoff 2027 Tour - May 25
+https://www.ticketweb.ca/event/hello-fiasco-why-sidestage-tickets/14390874  # Tickets for Hello Fiasco - May 08
+https://www.ticketweb.ca/event/stvw-fortune-sound-club-tickets/15036143  # Tickets for STVW - May 16
+https://www.ticketweb.ca/event/mbbm-tour-featuring-modern-love-tickets/14450004  # Tickets for MBBM TOUR - Featuring Authority Zero w/ Guests Belvedere, Ratsalad, and Melonball - May 17
+https://www.ticketweb.ca/event/ryan-harris-w-full-band-the-starlite-room-tickets/14435314  # Tickets for Ryan Harris w/ Full Band - May 21
+https://www.ticketweb.ca/event/introducing-the-aces-with-special-hollywood-theatre-tickets/14197444  # Tickets for The Aces: The Kiss Tour - May 23
+https://www.ticketweb.ca/event/john-splithoff-2027-tour-the-pearl-tickets/14336544  # Tickets for John Splithoff 2027 Tour - May 26
 
 # === June 2027 ===
-https://www.ticketweb.ca/event/ty-segall-louis-pub-tickets/14442144  # Tickets for Ty Segall - Jun 04
-https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-studio-919-previously-known-as-tickets/14413014  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 11
-https://www.ticketweb.ca/event/marsh-commonwealth-bar-stage-tickets/14451204  # Tickets for Marsh - Jun 19
+https://www.ticketweb.ca/event/ty-segall-louis-pub-tickets/14442144  # Tickets for Ty Segall - Jun 05
+https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-studio-919-previously-known-as-tickets/14413014  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 12
+https://www.ticketweb.ca/event/marsh-commonwealth-bar-stage-tickets/14451204  # Tickets for Marsh - Jun 20
