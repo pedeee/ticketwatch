@@ -1374,7 +1374,7 @@
         "tier": "Early Brid",
         "price": 13.67,
         "soldout": false,
-        "selectable": 7,
+        "selectable": 3,
         "configured_max": 10,
         "availability": "H"
       }
@@ -1383,12 +1383,12 @@
     "limit_alerts": [
       {
         "ticket": "General Admission \u2013 Early Brid",
-        "selectable": 7,
+        "selectable": 3,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 0,
-        "stepper_max": 7
+        "stepper_max": 3
       }
     ],
     "ticket_data_ok": true,

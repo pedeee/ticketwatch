@@ -116,7 +116,7 @@
   },
   "https://www.ticketweb.ca/event/audien-presented-by-pawn-shop-live-formally-known-tickets/14309314": {
     "title": "Tickets for Audien - Presented by Nightshift Entertainment and Boodang",
-    "price": 41.24,
+    "price": 47.15,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -124,9 +124,9 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-12T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 GA2",
+    "ticket_type": "General Admission \u2013 GA3",
     "available_ticket_types": [
-      "General Admission \u2013 GA2"
+      "General Admission \u2013 GA3"
     ],
     "tickets": [
       {
@@ -144,6 +144,16 @@
         "section": "General Admission",
         "tier": "GA2",
         "price": 41.24,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 8,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 GA3",
+        "section": "General Admission",
+        "tier": "GA3",
+        "price": 47.15,
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,
@@ -969,7 +979,7 @@
   },
   "https://www.ticketweb.ca/event/justin-jay-commonundrgrnd-tickets/14414354": {
     "title": "Tickets for Justin Jay",
-    "price": 34.36,
+    "price": 40.78,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -977,9 +987,9 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-12T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Early Bird",
+    "ticket_type": "General Admission \u2013 ADV",
     "available_ticket_types": [
-      "General Admission \u2013 Early Bird"
+      "General Admission \u2013 ADV"
     ],
     "tickets": [
       {
@@ -987,16 +997,26 @@
         "section": "General Admission",
         "tier": "Early Bird",
         "price": 34.36,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 40.78,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 34.36,
+    "legacy_price": 8.11,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/nye-at-sidestage-w-vapour-sidestage-tickets/14447224": {
