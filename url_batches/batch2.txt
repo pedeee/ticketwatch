@@ -2,7 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/yaima-the-pearl-tickets/14307884  # Tickets for YAIMA - Dec 11
 https://www.ticketweb.ca/event/audien-presented-by-pawn-shop-live-formally-known-tickets/14309314  # Tickets for Audien - Presented by Nightshift Entertainment and Boodang - Dec 12
 https://www.ticketweb.ca/event/justin-jay-commonundrgrnd-tickets/14414354  # Tickets for Justin Jay - Dec 12
 https://www.ticketweb.ca/event/sidequest-upstairs-tickets/14341854  # Tickets for SIDEQUEST - Dec 12
@@ -23,7 +22,7 @@ https://www.ticketweb.ca/event/clarion-w-bodywash-tebby-the-starlite-room-ticket
 https://www.ticketweb.ca/event/small-pleasures-aversions-blind-commentary-the-dive-bar-tickets/14372054  # Tickets for Small Pleasures, Aversions, blind commentary & Avout - Winterruption YEG 2027/ Blondie Presents showcase - Jan 23
 https://www.ticketweb.ca/event/the-boojums-w-wayfinding-ckua-tickets/14372154  # Tickets for The Boojums w/ Wayfinding & Borscht - Winterruption YEG 2027/ Double Lunch/ Brotherhood of Plates Pizza Party - Jan 23
 https://www.ticketweb.ca/event/the-harbour-tour-the-fox-cabaret-tickets/14404744  # Tickets for The Harbour Tour - Jon Bryant - Jan 23
-https://www.ticketweb.ca/event/blue-hawaii-w-silkrad-heavy-double-dragon-tickets/14372114  # Tickets for Blue Hawaii w/ Silkr∅ad Heavy Industries & Victrix - Winterruption YEG 2027 - Jan 23
+https://www.ticketweb.ca/event/blue-hawaii-w-silkrad-heavy-double-dragon-tickets/14372114  # Tickets for Faux Real w/ Silkr∅ad Heavy Industries & Victrix - Winterruption YEG 2027 - Jan 23
 https://www.ticketweb.ca/event/kevin-mcdonald-superstar-the-freemasons-hall-tickets/14373554  # Tickets for Kevin McDonald Superstar - A Rock Opera - Winterruption YEG 2027 - Jan 24
 https://www.ticketweb.ca/event/jacques-greene-jg-commonundrgrnd-tickets/14411364  # Tickets for Jacques Greene - jg Tour - Jan 24
 https://www.ticketweb.ca/event/bonnie-prince-billy-hollywood-theatre-tickets/14851793  # Tickets for Bonnie Prince Billy, Tiny Vipers - Jan 29

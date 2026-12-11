@@ -263,38 +263,6 @@
     "legacy_price": 41.78,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/yaima-the-pearl-tickets/14307884": {
-    "title": "Tickets for YAIMA",
-    "price": 66.9,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-11T02:30:00+00:00",
-    "ticket_type": "General Admission \u2013 Regular",
-    "available_ticket_types": [
-      "General Admission \u2013 Regular"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Regular",
-        "section": "General Admission",
-        "tier": "Regular",
-        "price": 66.9,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 66.9,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/pratt-moody-2027-tour-the-pearl-tickets/15026153": {
     "title": "Tickets for Pratt & Moody 2027 Tour with Ivan Hartle",
     "price": 33.53,
@@ -424,23 +392,36 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/blue-hawaii-w-silkrad-heavy-double-dragon-tickets/14372114": {
-    "title": "Tickets for Blue Hawaii w/ Silkr\u2205ad Heavy Industries & Victrix - Winterruption YEG 2027",
-    "price": null,
+    "title": "Tickets for Faux Real w/ Silkr\u2205ad Heavy Industries & Victrix - Winterruption YEG 2027",
+    "price": 35.15,
     "price_range": null,
-    "soldout": true,
+    "soldout": false,
     "cancelled": false,
-    "terminated": true,
+    "terminated": false,
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-23T04:15:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
-    "tickets": [],
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 35.15,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "H"
+      }
+    ],
     "purchase_limit": 10,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": null,
-    "price_source": "legacy"
+    "legacy_price": 35.15,
+    "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/clarion-w-bodywash-tebby-the-starlite-room-tickets/14364484": {
     "title": "Tickets for Clarion w/ Bodywash & Tebby & the Heavy - Winterruption YEG 2027",

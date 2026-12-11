@@ -64,7 +64,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/aubory-bugg-the-fox-cabaret-tickets/14329704": {
-    "title": "Tickets for Aubory Bugg",
+    "title": "Tickets for Aubory Bugg, August James",
     "price": 28.15,
     "price_range": null,
     "soldout": false,
@@ -1216,7 +1216,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/heated-rivalry-party-the-pearl-tickets/14443894": {
-    "title": "Tickets for Heated Rivalry Party",
+    "title": "Tickets for HEATED DANCE PARTY: The Ultimate Rivalry Night",
     "price": 35.08,
     "price_range": null,
     "soldout": false,
@@ -1374,13 +1374,23 @@
         "tier": "Early Brid",
         "price": 13.67,
         "soldout": false,
-        "selectable": 10,
+        "selectable": 7,
         "configured_max": 10,
         "availability": "H"
       }
     ],
     "purchase_limit": 10,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission \u2013 Early Brid",
+        "selectable": 7,
+        "page_limit": 10,
+        "configured_max": 10,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 7
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 13.67,
     "price_source": "page_data"

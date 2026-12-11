@@ -481,7 +481,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 10,
@@ -855,7 +855,7 @@
         "soldout": false,
         "selectable": 2,
         "configured_max": 2,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "4 Ticket Bundle \u2013 4PACK",
@@ -1079,7 +1079,7 @@
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436374": {
     "title": "Tickets for Take Me Back to 2016 (last edition) at Wya? Saturdays",
-    "price": 0.0,
+    "price": 18.87,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1087,23 +1087,12 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-20T05:00:00+00:00",
-    "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+    "ticket_type": "All Night Entry \u2013 General Admission - All Night Entry",
     "available_ticket_types": [
-      "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
       "All Night Entry \u2013 General Admission - All Night Entry",
       "All Night Entry \u2013 Fast Lane + Stage Access"
     ],
     "tickets": [
-      {
-        "label": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
-        "section": "Free RSVP Before 11:00 PM",
-        "tier": "Free Before 11PM",
-        "price": 0.0,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "All Night Entry \u2013 General Admission - All Night Entry",
         "section": "All Night Entry",
@@ -1128,7 +1117,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 0.0,
+    "legacy_price": 18.87,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/mbbm-tour-featuring-the-buckingham-tickets/14450014": {
