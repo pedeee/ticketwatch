@@ -1,7 +1,7 @@
 {
   "https://www.ticketweb.ca/event/missio-with-special-guests-the-pearl-tickets/14212334": {
     "title": "Tickets for Missio with Kent Osborne & Wrung",
-    "price": 35.08,
+    "price": 40.23,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -9,16 +9,16 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-13T02:00:00+00:00",
-    "ticket_type": "General Admission \u2013 ADV",
+    "ticket_type": "General Admission \u2013 DOS",
     "available_ticket_types": [
-      "General Admission \u2013 ADV"
+      "General Admission \u2013 DOS"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 ADV",
+        "label": "General Admission \u2013 DOS",
         "section": "General Admission",
-        "tier": "ADV",
-        "price": 35.08,
+        "tier": "DOS",
+        "price": 40.23,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
@@ -28,7 +28,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 35.08,
+    "legacy_price": 40.23,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/anna-von-hausswolff-iconoclasts-tour-the-concert-hall-tickets/14564433": {
@@ -906,7 +906,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
@@ -1355,7 +1355,7 @@
   },
   "https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114": {
     "title": "Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026",
-    "price": 13.67,
+    "price": 19.09,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1363,9 +1363,9 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-19T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Early Brid",
+    "ticket_type": "General Admission \u2013 GA2",
     "available_ticket_types": [
-      "General Admission \u2013 Early Brid"
+      "General Admission \u2013 GA2"
     ],
     "tickets": [
       {
@@ -1373,26 +1373,26 @@
         "section": "General Admission",
         "tier": "Early Brid",
         "price": 13.67,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 10,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 GA2",
+        "section": "General Admission",
+        "tier": "GA2",
+        "price": 19.09,
         "soldout": false,
-        "selectable": 3,
+        "selectable": 10,
         "configured_max": 10,
         "availability": "H"
       }
     ],
     "purchase_limit": 10,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission \u2013 Early Brid",
-        "selectable": 3,
-        "page_limit": 10,
-        "configured_max": 10,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 3
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 13.67,
+    "legacy_price": 10.0,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/the-harbour-tour-double-dragon-tickets/14404654": {

@@ -1,36 +1,4 @@
 {
-  "https://www.ticketweb.ca/event/ruby-haunt-with-special-guests-the-fox-cabaret-tickets/14965773": {
-    "title": "Tickets for Ruby Haunt with VHS Ghost",
-    "price": 37.21,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-12T03:00:00+00:00",
-    "ticket_type": "General Admission \u2013 DOS",
-    "available_ticket_types": [
-      "General Admission \u2013 DOS"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 DOS",
-        "section": "General Admission",
-        "tier": "DOS",
-        "price": 37.21,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 37.21,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913": {
     "title": "Tickets for Michael Smoak - The Purpose Progression: Understanding Your \"Why\"",
     "price": 91.09,
@@ -483,7 +451,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       },
       {
         "label": "General Admission \u2013 GA",
@@ -493,7 +461,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       },
       {
         "label": "Balcony \u2013 ADV",

@@ -810,70 +810,6 @@
     "legacy_price": 37.64,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/house-party-rave-a-the-pearl-tickets/14438154": {
-    "title": "Tickets for House Party Rave  A sweaty love-letter to the 2010s rager",
-    "price": 27.9,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-12T05:30:00+00:00",
-    "ticket_type": "General Admission \u2013 DOS",
-    "available_ticket_types": [
-      "General Admission \u2013 DOS",
-      "2 Ticket Bundle \u2013 2PACK",
-      "4 Ticket Bundle \u2013 4PACK"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 DOS",
-        "section": "General Admission",
-        "tier": "DOS",
-        "price": 27.9,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "H"
-      },
-      {
-        "label": "2 Ticket Bundle \u2013 2PACK",
-        "section": "2 Ticket Bundle",
-        "tier": "2PACK",
-        "price": 25.32,
-        "soldout": false,
-        "selectable": 2,
-        "configured_max": 2,
-        "availability": "M"
-      },
-      {
-        "label": "4 Ticket Bundle \u2013 4PACK",
-        "section": "4 Ticket Bundle",
-        "tier": "4PACK",
-        "price": 22.75,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "H"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "2 Ticket Bundle \u2013 2PACK",
-        "selectable": 2,
-        "page_limit": 4,
-        "configured_max": 2,
-        "reason": "type_cap",
-        "position": 1,
-        "stepper_max": 2
-      }
-    ],
-    "ticket_data_ok": true,
-    "legacy_price": 22.75,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/radio-free-alice-with-special-the-american-tickets/14434064": {
     "title": "Tickets for Radio Free Alice with Special Guests",
     "price": 32.55,
@@ -1172,38 +1108,6 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 33.21,
-    "price_source": "page_data"
-  },
-  "https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/14452864": {
-    "title": "Tickets for FOR REAL FRIDAYS: JUSTIN BIEBER 4EVER",
-    "price": 21.31,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-12T05:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 1",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 1"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 1",
-        "section": "General Admission",
-        "tier": "Tier 1",
-        "price": 21.31,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "H"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 21.31,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/ty-segall-the-park-theatre-tickets/14442164": {

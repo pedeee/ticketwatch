@@ -2,7 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/time-warp-village-studios-tickets/15060383  # Tickets for TIME WARP - Dec 12
 https://www.ticketweb.ca/event/choir-choir-choir-the-palace-theatre-tickets/14889653  # Tickets for Choir! Choir! Choir! - Un-Silent Night: An EPIC Holiday Sing-Along! - Dec 14
 https://www.ticketweb.ca/event/jake-vaadeland-the-sturgeon-bos-bar-stage-tickets/14321374  # Tickets for JAKE VAADELAND & THE STURGEON RIVER BOYS I GOODNESS GRACIOUS IT'S CHRISTMAS - Dec 15
 https://www.ticketweb.ca/event/kissed-by-fire-evan-sidestage-tickets/14439384  # Tickets for Kissed by Fire - Dec 18
