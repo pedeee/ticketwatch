@@ -946,28 +946,220 @@ def telegram_push(title: str, message: str, url: str = None):
     except (requests.RequestException, requests.Timeout) as e:
         print("✖ Telegram error:", e)
 
+_pending_alerts: List[Dict[str, Any]] = []
+
+def note_alert(kind: str, **fields) -> None:
+    """Record one alert. A full scan holds these and sends a single digest at the end."""
+    record = {"kind": kind, **fields}
+    path = os.getenv("TW_ALERTS_FILE")
+    if path:
+        try:
+            with open(path, "a") as f:
+                f.write(json.dumps(record, ensure_ascii=False) + "\n")
+        except Exception as e:
+            print(f"⚠️ Could not queue alert: {e}")
+        return
+    _pending_alerts.append(record)
+
+def _event_name(title: str, limit: int = 70) -> str:
+    name = (title or "Unknown").replace("Tickets for ", "").strip()
+    if len(name) > limit:
+        name = name[:limit - 1].rstrip() + "…"
+    return name
+
+def _when(iso: Optional[str]) -> str:
+    if not iso:
+        return ""
+    try:
+        return dtparse.parse(iso).strftime("%a, %b %-d")
+    except Exception:
+        return ""
+
+def _linked_name(title: str, url: Optional[str]) -> str:
+    name = _tg_escape(_event_name(title))
+    if url:
+        return f'<a href="{url}">{name}</a>'
+    return name
+
+def _pretty_tier(desc: str) -> List[str]:
+    """Turn the stored change into one short line, like 'Early Bird → GA2'."""
+    parts = [part.strip() for part in (desc or "").split(" | ") if part.strip()]
+    arrow = next((part for part in parts if "→" in part), None)
+    if arrow:
+        left, right = [side.strip() for side in arrow.split("→", 1)]
+        if " – " in left and " – " in right:
+            left_head, left_name = left.split(" – ", 1)
+            right_head, right_name = right.split(" – ", 1)
+            if left_head == right_head:
+                return [f"{left_name} → {right_name}"]
+        return [f"{left} → {right}"]
+    lines = []
+    for part in parts:
+        part = part.replace("no longer available: ", "")
+        part = part.replace(" (sold out)", " sold out")
+        part = part.replace(" (no longer listed)", " no longer listed")
+        part = part.replace("now available: ", "Now on sale: ")
+        part = part.replace("left on sale: ", "Still on sale: ")
+        lines.append(part)
+    return lines
+
+def render_digest(records: List[Dict[str, Any]]) -> List[str]:
+    """One scan, one message. Sections stay in the same order every time."""
+    removed_urls = {r.get("url") for r in records if r.get("kind") == "removed" and r.get("url")}
+
+    def unique(kind: str) -> List[Dict[str, Any]]:
+        seen = set()
+        out = []
+        for record in records:
+            if record.get("kind") != kind:
+                continue
+            key = record.get("url") or record.get("title")
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(record)
+        out.sort(key=lambda r: r.get("event_dt") or "9999")
+        return out
+
+    sold = [r for r in unique("soldout") if r.get("url") not in removed_urls]
+    prices = [r for r in unique("price") if r.get("url") not in removed_urls]
+    limits = unique("limit")
+    limits.sort(key=lambda r: (r.get("status") == "STILL", r.get("event_dt") or "9999"))
+    tiers = unique("tier")
+    corrections = unique("correction")
+    removed = unique("removed")
+    failed = unique("failed")
+
+    blocks: List[str] = []
+
+    def add_section(heading: str, items: List[str]) -> None:
+        if items:
+            blocks.append(heading + "\n\n" + "\n\n".join(items))
+
+    def change_item(record: Dict[str, Any], detail: str) -> str:
+        when = _when(record.get("event_dt"))
+        line = _linked_name(record.get("title"), record.get("url"))
+        meta = " · ".join(bit for bit in (when, detail) if bit)
+        return f"{line}\n{meta}" if meta else line
+
+    add_section(
+        "<b>Sold out</b>",
+        [change_item(r, f"{r.get('old') or 'on sale'} → sold out") for r in sold],
+    )
+    add_section(
+        "<b>Price changes</b>",
+        [change_item(r, f"{r.get('old')} → {r.get('new')}") for r in prices],
+    )
+    limit_items = []
+    for record in limits:
+        extra = ""
+        status = record.get("status") or ""
+        was = re.search(r"was \d+", status)
+        if was:
+            extra = " · " + was.group(0)
+        detail = f"{record.get('ticket')}: {record.get('selectable')} of {record.get('page_limit')}{extra}"
+        limit_items.append(change_item(record, detail))
+    add_section("<b>Few tickets left</b>", limit_items)
+    tier_items = []
+    for record in tiers:
+        body = "\n".join(_tg_escape(line) for line in _pretty_tier(record.get("desc") or ""))
+        head = change_item(record, "")
+        tier_items.append(head + ("\n" + body if body else ""))
+    add_section("<b>Ticket type changed</b>", tier_items)
+    if corrections:
+        lines = ["Stored prices fixed. Not a real change."]
+        for record in corrections:
+            lines.append(
+                f"{_tg_escape(_event_name(record.get('title')))} · ${record.get('old'):.2f} → ${record.get('new'):.2f}"
+            )
+        blocks.append("<b>Corrected prices</b>\n\n" + "\n".join(lines))
+    if removed:
+        lines = []
+        for record in removed:
+            when = _when(record.get("event_dt"))
+            lines.append(_tg_escape(_event_name(record.get("title"))) + (f" · {when}" if when else ""))
+        blocks.append("<b>Removed</b>\nShow already happened\n\n" + "\n".join(lines))
+    if failed:
+        lines = []
+        for record in failed[:8]:
+            lines.append(_linked_name(record.get("reason") or "Could not scan", record.get("url")))
+        extra = f"\n… and {len(failed) - 8} more" if len(failed) > 8 else ""
+        blocks.append("<b>Could not scan</b>\n\n" + "\n".join(lines) + extra)
+
+    now = dt.datetime.now(tz.gettz("America/Halifax"))
+    stamp = now.strftime("%A, %b %-d")
+    if not blocks:
+        health = next((r for r in records if r.get("kind") == "health"), None)
+        if not health:
+            return []
+        quiet = f"<b>Ticketwatch</b>\n{stamp}\n\nNo changes.\n{health.get('monitored', 0)} events · {health.get('sold_out', 0)} sold out"
+        return [quiet]
+
+    body = f"<b>Ticketwatch</b>\n{stamp}\n\n" + "\n\n".join(blocks)
+    # Split on section breaks so a long scan still reads as a few whole sections.
+    messages = []
+    current = ""
+    for block in body.split("\n\n"):
+        piece = block if not current else current + "\n\n" + block
+        if current and len(piece) > 3500:
+            messages.append(current)
+            current = block
+        else:
+            current = piece
+    if current:
+        messages.append(current)
+    if len(messages) > 1:
+        messages = [messages[0]] + [f"<b>Ticketwatch</b>, continued\n\n{part}" for part in messages[1:]]
+    return messages
+
+def send_digest(records: List[Dict[str, Any]]) -> None:
+    messages = render_digest(records)
+    if not messages:
+        print("No alerts to send")
+        return
+    if not (TG_TOKEN and TG_CHAT):
+        print(f"⚠️ Telegram credentials missing: TG_TOKEN={'✓' if TG_TOKEN else '✗'}, TG_CHAT={'✓' if TG_CHAT else '✗'}")
+        for message in messages:
+            print(message)
+        return
+    api = f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage"
+    print(f"Sending {len(messages)} digest message(s)")
+    for message in messages:
+        try:
+            response = requests.post(
+                api,
+                data={"chat_id": TG_CHAT, "text": message, "parse_mode": "HTML", "disable_web_page_preview": True},
+                timeout=10,
+            )
+            print(f"✅ Telegram sent: {response.status_code}")
+        except (requests.RequestException, requests.Timeout) as e:
+            print("✖ Telegram error:", e)
+        time.sleep(0.4)
+
+def flush_pending_alerts() -> None:
+    """Send the digest for a single local batch. A GitHub scan sends once, after every batch."""
+    if os.getenv("TW_ALERTS_FILE") or not _pending_alerts:
+        return
+    send_digest(_pending_alerts)
+    _pending_alerts.clear()
+
 def send_queued_alerts(path: str) -> None:
-    """Send alerts that were held during the scan, back to back, grouped by title."""
+    """Send the held scan as one digest."""
     os.environ.pop("TW_ALERTS_FILE", None)
     if not os.path.exists(path):
         print("No queued alerts")
         return
-    items = []
+    records = []
     with open(path) as f:
         for line in f:
             line = line.strip()
-            if line:
-                items.append(json.loads(line))
-    groups = []
-    for item in items:
-        if groups and groups[-1]["title"] == item["title"] and len(groups[-1]["text"]) + len(item["text"]) < 3400:
-            groups[-1]["text"] += "\n" + item["text"]
-        else:
-            groups.append({"title": item["title"], "text": item["text"]})
-    print(f"Sending {len(groups)} message(s) from {len(items)} queued alert(s)")
-    for group in groups:
-        telegram_push(group["title"], group["text"])
-        time.sleep(0.4)
+            if not line:
+                continue
+            item = json.loads(line)
+            if item.get("kind"):
+                records.append(item)
+    print(f"{len(records)} alert(s) collected")
+    send_digest(records)
 
 def send_failed_urls_notification(failed_urls):
     """Send notification about URLs that failed to scan"""
@@ -1071,154 +1263,50 @@ def telegram_lines(title: str, lines: List[str]) -> None:
         telegram_push(title, "\n".join(chunk))
 
 def telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_corrections) -> None:
-    """Urgent ticket-limit alerts, tier changes, and one-time stored-price corrections."""
-    if not (TG_TOKEN and TG_CHAT):
-        return
-
-    # low_stock: the page limit is 4 but the + button stops at 3 or fewer.
-    # A 2-pack that is simply capped at 2 is not "running out", so it is not texted.
-    # Already-known low stock is included too. The first cloud scan hid those, so they never arrived.
-    low_stock = [row for row in limit_alert_rows if row[2].get("reason") == "low_stock"]
-    if low_stock:
-        lines = []
-        for event, url, alert, status in low_stock:
-            title = _tg_escape((event.get("title") or "").replace("Tickets for ", "").strip())
-            when = ""
-            if event.get("event_dt"):
-                try:
-                    when = " (" + dtparse.parse(event["event_dt"]).strftime("%b %d") + ")"
-                except Exception:
-                    pass
-            lines.append(f"🚨 <b>[{_tg_escape(status)}]</b> {title}{when}")
-            lines.append(_tg_escape(describe_limit_alert(alert)))
-            lines.append(f"🔗 <a href='{url}'>Check this event</a>\n")
-        telegram_lines("🚨 Ticket limit — check manually", lines)
-
-    if ticket_type_changes:
-        lines = []
-        for event, url, desc in ticket_type_changes:
-            title = _tg_escape((event.get("title") or "").replace("Tickets for ", "").strip())
-            when = ""
-            if event.get("event_dt"):
-                try:
-                    when = " (" + dtparse.parse(event["event_dt"]).strftime("%b %d") + ")"
-                except Exception:
-                    pass
-            lines.append(f"🎟️ <b>{title}</b>{when}")
-            lines.append(_tg_escape(desc))
-            lines.append(f"🔗 <a href='{url}'>Open event</a>\n")
-        telegram_lines("🎟️ Ticket type / tier change", lines)
-
-    if price_corrections:
-        lines = ["Stored prices fixed from the page. These are not real price changes.\n"]
-        for event, url, old_p, new_p in price_corrections:
-            title = _tg_escape((event.get("title") or "").replace("Tickets for ", "").strip())
-            ticket = _tg_escape(event.get("ticket_type") or "")
-            lines.append(f"• {title}: ${old_p:.2f} → ${new_p:.2f}" + (f" [{ticket}]" if ticket else ""))
-        telegram_lines("🔧 Price corrections", lines)
+    """Record low-stock, tier changes, and one-time price corrections for the digest."""
+    for event, url, alert, status in limit_alert_rows:
+        if alert.get("reason") != "low_stock":
+            continue
+        note_alert(
+            "limit",
+            title=event.get("title"),
+            url=url,
+            event_dt=event.get("event_dt"),
+            ticket=alert.get("ticket"),
+            selectable=alert.get("selectable"),
+            page_limit=alert.get("page_limit"),
+            status=status,
+        )
+    for event, url, desc in ticket_type_changes:
+        note_alert(
+            "tier",
+            title=event.get("title"),
+            url=url,
+            event_dt=event.get("event_dt"),
+            desc=desc,
+        )
+    for event, url, old_p, new_p in price_corrections:
+        note_alert(
+            "correction",
+            title=event.get("title"),
+            url=url,
+            event_dt=event.get("event_dt"),
+            old=old_p,
+            new=new_p,
+        )
 
 def telegram_batch_changes(changes: List[Change]):
-    """Send beautifully formatted batch change notifications"""
-    if not (TG_TOKEN and TG_CHAT) or not changes:
-        return
-    
-    # Group changes by urgency and type
-    urgent_sold_out = []    # This week sold out
-    urgent_changes = []     # This week price changes
-    soon_sold_out = []      # This month sold out
-    soon_changes = []       # This month price changes
-    future_sold_out = []    # Future sold out
-    future_changes = []     # Future price changes
-    
+    """Record sold-out and price changes for the digest."""
     for change in changes:
-        is_sold_out = "SOLD OUT" in change.new_status
-        urgency = get_urgency_emoji(change.event_dt)
-        
-        if urgency == "🔥":  # This week
-            if is_sold_out:
-                urgent_sold_out.append(change)
-            else:
-                urgent_changes.append(change)
-        elif urgency == "⚡":  # This month
-            if is_sold_out:
-                soon_sold_out.append(change)
-            else:
-                soon_changes.append(change)
-        else:  # Future
-            if is_sold_out:
-                future_sold_out.append(change)
-            else:
-                future_changes.append(change)
-    
-    # Send notifications in priority order
-    notification_groups = [
-        ("🔥 URGENT SOLD OUT (This Week)", urgent_sold_out, "🚫"),
-        ("🔥 URGENT PRICE CHANGES (This Week)", urgent_changes, "📊"),
-        ("⚡ SOLD OUT (This Month)", soon_sold_out, "🚫"),
-        ("⚡ PRICE CHANGES (This Month)", soon_changes, "📊"),
-        ("📅 FUTURE SOLD OUT", future_sold_out, "🚫"),
-        ("📅 FUTURE PRICE CHANGES", future_changes, "📊")
-    ]
-    
-    for group_title, group_changes, group_emoji in notification_groups:
-        if not group_changes:
-            continue
-            
-        # Sort by date within each group
-        group_changes.sort(key=lambda x: x.event_dt or "9999")
-        
-        for i in range(0, len(group_changes), BATCH_SIZE):
-            batch = group_changes[i:i + BATCH_SIZE]
-            
-            # Create simple header
-            header = f"{group_emoji} <b>{group_title}</b>\n"
-            header += f"📊 {len(batch)} events found\n\n"
-            
-            msg_lines = [header]
-            
-            for j, change in enumerate(batch, 1):
-                # Get status and urgency emojis
-                status_emoji = get_status_emoji(change.old_status, change.new_status)
-                urgency_emoji = get_urgency_emoji(change.event_dt)
-                
-                # Format date nicely
-                date_str = "TBD"
-                if change.event_dt:
-                    try:
-                        dt_obj = dtparse.parse(change.event_dt)
-                        date_str = dt_obj.strftime("%b %d, %Y")
-                        # Add day of week for near events
-                        if urgency_emoji in ["🔥", "⚡"]:
-                            day_of_week = dt_obj.strftime("%a")
-                            date_str = f"{day_of_week}, {date_str}"
-                    except:
-                        pass
-                
-                # Clean up event title
-                title = change.title.replace("Tickets for ", "").strip()
-                if len(title) > 45:
-                    title = title[:42] + "..."
-                
-                # Format the change beautifully
-                msg_lines.append(f"{j:2}. {status_emoji} <b>{title}</b>")
-                msg_lines.append(f"    {urgency_emoji} {date_str}")
-                msg_lines.append(f"    💰 {change.old_status} → <b>{change.new_status}</b>")
-                msg_lines.append(f"    🔗 <a href='{change.url}'>View Event</a>")
-                msg_lines.append("")
-            
-            # No footer needed
-            
-            msg = "\n".join(msg_lines)
-            
-            # Send with appropriate title
-            if "URGENT" in group_title:
-                title = f"🚨 URGENT ALERT"
-            elif "This Month" in group_title:
-                title = f"⚡ Monthly Alert"
-            else:
-                title = f"📅 Future Alert"
-            
-            telegram_push(title, msg)
+        kind = "soldout" if "SOLD OUT" in (change.new_status or "") else "price"
+        note_alert(
+            kind,
+            title=change.title,
+            url=change.url,
+            event_dt=change.event_dt,
+            old=change.old_status,
+            new=change.new_status,
+        )
 
 def notify(title: str, message: str, url: str):
     mac_banner(title, message, url)
@@ -1779,9 +1867,13 @@ async def main():
 
 ✅ Automatically removed from batch file."""
         
-        # Send past events notification 
-        if TG_TOKEN and TG_CHAT and len(past_events) > 0:
-            telegram_push("🧹 Cleanup Suggestion", cleanup_msg)
+        for event in past_events:
+            note_alert(
+                "removed",
+                title=event.get("title"),
+                url=event.get("url"),
+                event_dt=event.get("event_dt"),
+            )
     
     # Save state (merge with previous to avoid wiping on failed scans, exclude past events)
     merged_state = dict(before)
@@ -1901,32 +1993,16 @@ async def main():
             print(f"📋 Sample data: {sample_data}")
             print(f"📋 Sample formatted: {fmt(sample_data)}")
         
-    # Always send sold-out reminders (every hour) regardless of changes
-    if sold_out_events and is_primary:
-        send_sold_out_reminders(sold_out_events, failed_count)
-    
-    # Send failed URLs notification if any
     if failed_urls and is_primary:
-        send_failed_urls_notification(failed_urls)
-        
-    # Send health check notification only if no changes AND no sold-out reminders
+        for failed_url in failed_urls:
+            note_alert("failed", url=failed_url.get("url"), reason=failed_url.get("reason") or "Could not scan")
+
     if not changes and is_primary:
-        # Send health check notification
         print("✅ No changes detected")
         print(f"📊 Monitored {monitored_count} events, {len(sold_out_events)} sold out, {failed_count} failed")
-        current_time = dt.datetime.now().strftime('%H:%M %Z')
-        health_msg = f"""✅ No price changes detected
-📊 Monitored {monitored_count} events
-🔴 Currently sold out: {len(sold_out_events)} events"""
-        
-        # Add failed URLs section if any
-        if failed_count > 0:
-            health_msg += f"""
-⚠️ Failed to scan: {failed_count} events
-🔍 Manual review needed for blocked URLs"""
-        
-        print("📱 Attempting to send health check notification...")
-        telegram_push("🟢 Health Check", health_msg)
+        note_alert("health", monitored=monitored_count, sold_out=len(sold_out_events), failed=failed_count)
+
+    flush_pending_alerts()
 
 def run_main():
     """Wrapper to run async main function"""
