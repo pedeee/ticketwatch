@@ -2,7 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/missio-with-special-guests-the-pearl-tickets/14212334  # Tickets for Missio with Kent Osborne & Wrung - Dec 13
 https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # Tickets for Jkyl & Hyde - Dec 19
 https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114  # Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026 - Dec 19
 https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574  # Tickets for Malefaction - Dec 20

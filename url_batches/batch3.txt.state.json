@@ -8,7 +8,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2026-12-13T04:00:00+00:00",
+    "event_dt": "2027-01-10T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
       "General Admission \u2013 Tier 1"
@@ -937,38 +937,6 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 0.0,
-    "price_source": "page_data"
-  },
-  "https://www.ticketweb.ca/event/justin-jay-village-studios-tickets/14414154": {
-    "title": "Tickets for Justin Jay",
-    "price": 34.36,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-13T05:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 2",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 2",
-        "section": "General Admission",
-        "tier": "Tier 2",
-        "price": 34.36,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 34.36,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/playhouse-pres-jerro-celebrities-nightclub-tickets/14428924": {
