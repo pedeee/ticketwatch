@@ -1,6 +1,6 @@
 {
-  "monitored_count": 39,
-  "failed_count": 0,
+  "monitored_count": 37,
+  "failed_count": 1,
   "sold_out_events": [
     {
       "url": "https://www.ticketweb.ca/event/blue-hawaii-village-studios-tickets/14370744",
@@ -13,5 +13,11 @@
       "event_dt": "2027-01-20T03:00:00+00:00"
     }
   ],
-  "failed_urls": []
+  "failed_urls": [
+    {
+      "url": "https://www.ticketweb.ca/event/habibi-w-subcell-pearly-double-dragon-tickets/14362564",
+      "reason": "Timeout exceeded",
+      "timestamp": "2026-12-14T03:23:25.225457"
+    }
+  ]
 }

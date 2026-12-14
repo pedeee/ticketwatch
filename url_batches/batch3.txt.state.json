@@ -524,35 +524,22 @@
   },
   "https://www.ticketweb.ca/event/-at-band-wendy-eisenberg-the-fox-cabaret-tickets/14289134": {
     "title": "Tickets for @ (at band), Wendy Eisenberg",
-    "price": 31.23,
+    "price": null,
     "price_range": null,
-    "soldout": false,
+    "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": true,
     "sold_out_banner": false,
     "event_dt": "2027-02-21T02:30:00+00:00",
-    "ticket_type": "General Admission \u2013 Public Onsale",
-    "available_ticket_types": [
-      "General Admission \u2013 Public Onsale"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Public Onsale",
-        "section": "General Admission",
-        "tier": "Public Onsale",
-        "price": 31.23,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "L"
-      }
-    ],
+    "ticket_type": null,
+    "available_ticket_types": [],
+    "tickets": [],
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 31.23,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/donovan-woods-i-the-no-bos-bar-stage-tickets/14385084": {
     "title": "Tickets for DONOVAN WOODS I THE NO DAYS OFF TOUR",

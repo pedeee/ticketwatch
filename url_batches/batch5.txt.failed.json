@@ -1,5 +1,7 @@
 {
-  "failed_urls": [],
-  "timestamp": "2026-12-13T07:44:40.454100",
-  "count": 0
+  "failed_urls": [
+    "https://www.ticketweb.ca/event/habibi-w-subcell-pearly-double-dragon-tickets/14362564"
+  ],
+  "timestamp": "2026-12-14T03:23:25.222869",
+  "count": 1
 }
