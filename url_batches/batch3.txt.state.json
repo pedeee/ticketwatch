@@ -873,7 +873,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436444": {
-    "title": "Tickets for Wya? Saturdays",
+    "title": "Tickets for Run The World (soft launch) at Wya? Saturdays",
     "price": 0.0,
     "price_range": null,
     "soldout": false,
@@ -1099,10 +1099,10 @@
   },
   "https://www.ticketweb.ca/event/playhouse-pres-tobiahs-celebrities-nightclub-tickets/14414394": {
     "title": "Tickets for Playhouse Pres: Tobiahs",
-    "price": 35.36,
+    "price": null,
     "price_range": null,
-    "soldout": false,
-    "cancelled": false,
+    "soldout": true,
+    "cancelled": true,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
@@ -1126,8 +1126,8 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 35.36,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/the-orvald-wayne-show-christmas-the-starlite-room-tickets/15059073": {
     "title": "Tickets for The Orvald Wayne Show Christmas Special with Amy Nelson, Carter Felker and Special Guest Spank Williams",
