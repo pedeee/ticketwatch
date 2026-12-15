@@ -340,7 +340,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 10,
