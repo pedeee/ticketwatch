@@ -848,9 +848,24 @@ def extract_status(html: str) -> Dict[str, Any]:
     }
 
     # Ticket types, tiers and purchase limits come from the page's embedded ticket data.
-    # They never influence sold-out detection above.
     ticket_fields = extract_ticket_data(html)
     result.update(ticket_fields)
+
+    # The page's own ticket data can only clear a sold-out, never create one. If it shows a
+    # priced ticket that can be selected, the event is on sale, whatever the text rules above
+    # guessed (the "$100+ and 'general admission' on the page" rule marked Badlands, Nick
+    # Colletti and others sold out while on sale, Dec 2026). A cancelled/terminated event or a
+    # sold-out banner still counts as sold out, and so does "sold out" in the page text unless
+    # a sold-out tier in the ticket data explains it (e.g. "GA1 SOLD OUT", GA2 on sale).
+    _tickets = ticket_fields["tickets"] or []
+    _says_sold_out = bool(re.search(r"\bsold[\s-]*out\b", text, re.I))
+    if (soldout and ticket_fields["ticket_data_ok"]
+            and not (is_cancelled or is_terminated or banner_sold_out)
+            and (not _says_sold_out or any(t["soldout"] is True for t in _tickets))
+            and any(t["soldout"] is False and (t["selectable"] or 0) > 0 and t["price"] is not None
+                    for t in _tickets)):
+        soldout = False
+        result["soldout"] = False
 
     # Price: use the page data's price for the current ticket (the same ticket named in
     # `ticket_type`, i.e. the first one on sale in page order). The text-based price above
