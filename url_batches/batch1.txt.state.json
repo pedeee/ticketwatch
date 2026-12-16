@@ -168,7 +168,7 @@
         "tier": "General Admission",
         "price": 40.55,
         "soldout": false,
-        "selectable": 8,
+        "selectable": 7,
         "configured_max": 10,
         "availability": "L"
       }
@@ -177,12 +177,12 @@
     "limit_alerts": [
       {
         "ticket": "General Admission",
-        "selectable": 8,
+        "selectable": 7,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 0,
-        "stepper_max": 8
+        "stepper_max": 7
       }
     ],
     "ticket_data_ok": true,
@@ -521,9 +521,9 @@
   },
   "https://www.ticketweb.ca/event/badlands-music-festival-with-fisher-badlands-tent-tickets/14435964": {
     "title": "Tickets for Badlands Music Festival With Fisher",
-    "price": null,
+    "price": 140.03,
     "price_range": null,
-    "soldout": true,
+    "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
@@ -571,7 +571,7 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": null,
-    "price_source": "legacy"
+    "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/blisspop-presents-cant-feel-my-the-pearl-tickets/15026423": {
     "title": "Tickets for Blisspop Presents: Can't Feel My Face - 2010's Dance Party",
@@ -938,7 +938,7 @@
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436424": {
     "title": "Tickets for Wya? Saturdays",
-    "price": 0.0,
+    "price": 18.87,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1343,7 +1343,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 GA",
@@ -1353,7 +1353,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 10,
@@ -1428,9 +1428,9 @@
   },
   "https://www.ticketweb.ca/event/badlands-music-festival-with-sammy-badlands-tent-tickets/14453604": {
     "title": "Tickets for Badlands Music Festival with Sammy Virji, Silva Bumpa",
-    "price": null,
+    "price": 103.08,
     "price_range": null,
-    "soldout": true,
+    "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
@@ -1478,7 +1478,7 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": null,
-    "price_source": "legacy"
+    "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/concrete-vehicles-featuring-semi-gnawing-the-pearl-tickets/15082113": {
     "title": "Tickets for Concrete Vehicles Featuring Semi, Gnawing & Infidelity",
