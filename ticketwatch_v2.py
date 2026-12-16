@@ -464,6 +464,18 @@ def is_past(event_iso: str) -> bool:
     return event_dt < dt.datetime.now(tz.tzutc())
 
 # ─── Scrape one event page ────────────────────────────────────────────────
+# Ticket types that don't count when deciding whether an event is sold out: VIP packages and
+# upgrades (the general admission is what's bought), and free RSVP / kids-free entries.
+_VIP_TICKET = re.compile(
+    r"\bvip\b|v\.i\.p|meet\s*(?:&|and|\+|n|/)?\s*greet|\bm\s*&\s*g\b|\bpackage\b|platinum|diamond|"
+    r"backstage|soundcheck|upgrade|\bbooth\b|bottle service|\bsuite\b|hospitality|front row|early entry", re.I)
+
+def _is_vip_ticket(t: Dict[str, Any]) -> bool:
+    return bool(_VIP_TICKET.search(f"{t.get('section') or ''} {t.get('label') or ''}"))
+
+def _is_free_ticket(t: Dict[str, Any]) -> bool:
+    return t.get("price") == 0 or (t.get("price") is None and bool(re.search(r"\bfree\b", t.get("label") or "", re.I)))
+
 def extract_status(html: str) -> Dict[str, Any]:
     soup  = BeautifulSoup(html, "html.parser")
     text  = soup.get_text(" ", strip=True)
@@ -851,32 +863,39 @@ def extract_status(html: str) -> Dict[str, Any]:
     ticket_fields = extract_ticket_data(html)
     result.update(ticket_fields)
 
-    # The page's own ticket data can only clear a sold-out, never create one. If it shows a
-    # priced ticket that can be selected, the event is on sale, whatever the text rules above
-    # guessed (the "$100+ and 'general admission' on the page" rule marked Badlands, Nick
-    # Colletti and others sold out while on sale, Dec 2026). A cancelled/terminated event or a
-    # sold-out banner still counts as sold out, and so does "sold out" in the page text unless
-    # a sold-out tier in the ticket data explains it (e.g. "GA1 SOLD OUT", GA2 on sale).
-    _tickets = ticket_fields["tickets"] or []
-    _says_sold_out = bool(re.search(r"\bsold[\s-]*out\b", text, re.I))
-    if (soldout and ticket_fields["ticket_data_ok"]
-            and not (is_cancelled or is_terminated or banner_sold_out)
-            and (not _says_sold_out or any(t["soldout"] is True for t in _tickets))
-            and any(t["soldout"] is False and (t["selectable"] or 0) > 0 and t["price"] is not None
-                    for t in _tickets)):
-        soldout = False
-        result["soldout"] = False
+    # Sold-out check from the page's own ticket data. "Sold out" here means the regular tickets
+    # (general admission, tiers, seats) are gone: VIP/meet-and-greet packages and free RSVPs left
+    # on sale don't count, as in the "GA sold out, only VIP left" rule above. Cancelled or
+    # terminated events and a sold-out banner stay sold out whatever the data says.
+    #  - Every regular ticket is marked sold out → sold out (catches VIP-only pages that the text
+    #    rule misses, e.g. when the VIP ticket costs under $100). On a page that mentions a presale
+    #    only if something (a VIP ticket) is on sale, since "not on sale yet" also shows as 0 selectable.
+    #  - A regular ticket has a price and can be selected → on sale (the text rules marked the
+    #    Badlands nights sold out because GA cost over $100, Dec 2026).
+    _tickets = (ticket_fields["tickets"] or []) if ticket_fields["ticket_data_ok"] else []
+    _regular = [t for t in _tickets if not _is_vip_ticket(t) and not _is_free_ticket(t)]
+    if _regular and not (is_cancelled or is_terminated or banner_sold_out):
+        _anything_on_sale = any(t["soldout"] is False and (t["selectable"] or 0) > 0 for t in _tickets)
+        if not soldout and all(t["soldout"] is True for t in _regular) and (_anything_on_sale or not is_presale):
+            soldout = True
+            price = None
+            result.update(soldout=True, price=None)
+        elif soldout and any(t["soldout"] is False and (t["selectable"] or 0) > 0 and t["price"] is not None
+                             for t in _regular):
+            soldout = False
+            result["soldout"] = False
 
-    # Price: use the page data's price for the current ticket (the same ticket named in
-    # `ticket_type`, i.e. the first one on sale in page order). The text-based price above
+    # Price: use the page data's price for the current ticket (the first regular ticket on sale
+    # in page order). The text-based price above
     # is kept as `legacy_price` and remains the fallback when the page has no ticket data.
     result["legacy_price"] = price
     result["price_source"] = "legacy"
     if ticket_fields["ticket_data_ok"] and not soldout:
-        current = next(
-            (t for t in ticket_fields["tickets"] if t["soldout"] is False and t["price"] is not None),
-            None,
-        )
+        # The first regular ticket on sale (a VIP package listed first isn't the price that matters);
+        # a VIP/free ticket only if nothing regular is on sale.
+        on_sale = [t for t in ticket_fields["tickets"] if t["soldout"] is False and t["price"] is not None]
+        current = next((t for t in on_sale if not _is_vip_ticket(t) and not _is_free_ticket(t)),
+                       on_sale[0] if on_sale else None)
         if current is not None:
             result["price"] = current["price"]
             result["price_source"] = "page_data"
