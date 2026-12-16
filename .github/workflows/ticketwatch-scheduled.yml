@@ -3,10 +3,11 @@ name: Ticketwatch scheduled scan
 # Scans batches 1–5 on GitHub's servers and sends Telegram alerts.
 # Run it from a phone: GitHub app → Actions → Ticketwatch scheduled scan → Run workflow.
 #
-# Scans run every 6 hours. GitHub often delays or skips scheduled runs (it only managed
-# about one a day with a plain 6-hour schedule), so this checks in every hour at :23 and
-# only scans when the last scan finished 5.5+ hours ago (time saved in url_batches/last_scan.txt).
-# A manual "Run workflow" always scans.
+# Scans run every 6 hours. GitHub's own scheduler rarely fires for this repo, so each scan
+# starts the next one itself: the "next-scan" job waits until 6 hours after the scan began,
+# then triggers this workflow again. The hourly :23 check-in is only a backup that restarts the
+# chain if it ever breaks (it scans only if the last scan, saved in url_batches/last_scan.txt,
+# finished 5.5+ hours ago). A manual "Run workflow" always scans and restarts the chain.
 on:
   schedule:
     - cron: '23 * * * *'
@@ -15,14 +16,16 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: ticketwatch-scan
-  cancel-in-progress: false
-
 jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    concurrency:
+      group: ticketwatch-scan
+      cancel-in-progress: false
+    outputs:
+      ran: ${{ steps.due.outputs.run }}
+      started: ${{ steps.due.outputs.started }}
     steps:
       - uses: actions/checkout@v4
 
@@ -46,6 +49,7 @@ jobs:
           print("Scan now:", run)
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"run={'true' if run else 'false'}\n")
+              f.write(f"started={int(now.timestamp())}\n")
           PY
 
       - uses: actions/setup-python@v5
@@ -117,3 +121,27 @@ jobs:
           git commit -m "auto: scan results"
           git pull --rebase origin main
           git push
+
+  # Starts the next scan 6 hours after this one began. Runs even if the scan had errors,
+  # so the chain keeps going. Only one waiting timer exists at a time (a newer one replaces it).
+  next-scan:
+    needs: scan
+    if: always() && needs.scan.outputs.ran == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      actions: write
+    concurrency:
+      group: ticketwatch-next-scan
+      cancel-in-progress: true
+    steps:
+      - name: Wait until 6 hours after this scan started, then start the next scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.scan.outputs.started }}
+        run: |
+          target=$(( STARTED + 6*3600 ))
+          wait=$(( target - $(date +%s) ))
+          echo "Next scan at $(date -u -d @$target) (waiting ${wait}s)"
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          gh workflow run ticketwatch-scheduled.yml -R "$GITHUB_REPOSITORY" --ref main
