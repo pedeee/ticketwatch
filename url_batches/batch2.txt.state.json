@@ -1042,5 +1042,751 @@
     "ticket_data_ok": true,
     "legacy_price": 36.67,
     "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/beyond-creation-decrepit-sidestage-tickets/15066163": {
+    "title": "Tickets for Beyond Creation - Decrepit Birth - Vulvodynia",
+    "price": 41.58,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-10T23:45:00+00:00",
+    "ticket_type": "General Admission - Standing Only",
+    "available_ticket_types": [
+      "General Admission - Standing Only"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Standing Only",
+        "section": "General Admission - Standing Only",
+        "tier": "General Admission - Standing Only",
+        "price": 41.58,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 41.58,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/beyond-creation-the-aura-the-starlite-room-tickets/15066963": {
+    "title": "Tickets for BEYOND CREATION  \"The Aura\" 15th Anniversary Tour  w/ DECREPIT BIRTH & VULVODYNIA",
+    "price": 42.9,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-13T00:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 42.9,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 42.9,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/beyond-creation-the-aura-dickens-pub-tickets/15066973": {
+    "title": "Tickets for BEYOND CREATION  \"The Aura\" 15th Anniversary Tour  w/ DECREPIT BIRTH & VULVODYNIA",
+    "price": 42.9,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T00:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 42.9,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 42.9,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/commonundrgrnd-pres-midnight-cabaret-commonundrgrnd-tickets/15066143": {
+    "title": "Tickets for Common/UNDRGRND Pres. Midnight Cabaret - NYE Celebration",
+    "price": 64.15,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-01T03:00:00+00:00",
+    "ticket_type": "General Admission + Skip The Line",
+    "available_ticket_types": [
+      "General Admission + Skip The Line"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission + Skip The Line",
+        "section": "General Admission + Skip The Line",
+        "tier": "General Admission + Skip The Line",
+        "price": 64.15,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 64.15,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/commonwealth-pres-nye-in-ibiza-commonwealth-bar-stage-tickets/15066113": {
+    "title": "Tickets for Commonwealth Pres. NYE In Ibiza",
+    "price": 64.15,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-01T03:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 64.15,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 64.15,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/peel-off-bump-n-rind-the-pearl-tickets/15066053": {
+    "title": "Tickets for PEEL OFF: Bump 'n' Rind",
+    "price": 40.45,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-24T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 40.45,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 40.45,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/shrek-rave-studio-919-previously-known-as-tickets/14434194": {
+    "title": "Tickets for Shrek Rave",
+    "price": 30.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-06T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 26.43,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 30.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 20.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/shrek-rave-double-dragon-tickets/14434334": {
+    "title": "Tickets for Shrek Rave",
+    "price": 33.56,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-27T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 27.41,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 33.56,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 8.56,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/samus-winter-fest-feat-rich-the-starlite-room-tickets/14453294": {
+    "title": "Tickets for SAMU's Winter Fest feat: Rich Amiri",
+    "price": 25.94,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-16T01:30:00+00:00",
+    "ticket_type": "General Admission - Public Ticket",
+    "available_ticket_types": [
+      "General Admission - Public Ticket"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Public Ticket",
+        "section": "General Admission - Public Ticket",
+        "tier": "General Admission - Public Ticket",
+        "price": 25.94,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 25.94,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/bayaan-the-safar-commonwealth-bar-stage-tickets/15084033": {
+    "title": "Tickets for Bayaan - The Safar Tour",
+    "price": 46.15,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-19T02:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission",
+      "Bayaan VIP Meet & Greet Experience \u2013 VIP Meet & Greet"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 46.15,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Bayaan VIP Meet & Greet Experience \u2013 VIP Meet & Greet",
+        "section": "Bayaan VIP Meet & Greet Experience",
+        "tier": "VIP Meet & Greet",
+        "price": 146.01,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 46.15,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/dahe-60-party-the-pearl-tickets/15079973": {
+    "title": "Tickets for Dahe 60 Party",
+    "price": 38.98,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-23T05:30:00+00:00",
+    "ticket_type": "General Admission \u2013 Early Bird",
+    "available_ticket_types": [
+      "General Admission \u2013 Early Bird"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission ",
+        "tier": "Early Bird",
+        "price": 38.98,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 38.98,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/girls-night-out-the-park-theatre-tickets/15078443": {
+    "title": "Tickets for Girls\u2019 Night Out - Legally Blonde Movie Screening",
+    "price": 16.7,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-27T00:15:00+00:00",
+    "ticket_type": "General Admission - Rush Seating",
+    "available_ticket_types": [
+      "General Admission - Rush Seating"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Rush Seating",
+        "section": "General Admission - Rush Seating",
+        "tier": "General Admission - Rush Seating",
+        "price": 16.7,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 16.7,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/lysergic-nocturnal-departure-sidestage-tickets/14449834": {
+    "title": "Tickets for Lysergic",
+    "price": 36.18,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-10T02:00:00+00:00",
+    "ticket_type": "General Admission - Standing Only",
+    "available_ticket_types": [
+      "General Admission - Standing Only"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Standing Only",
+        "section": "General Admission - Standing Only",
+        "tier": "General Admission - Standing Only",
+        "price": 36.18,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 36.18,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/playhouse-pres-chris-luno-celebrities-nightclub-tickets/15091213": {
+    "title": "Tickets for Playhouse Pres: Chris Luno",
+    "price": 35.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 35.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/stacked-pres-tynan-commonwealth-bar-stage-tickets/14441114": {
+    "title": "Tickets for Stacked Pres: Tynan",
+    "price": 40.78,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 40.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 40.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/vincen-garca-hollywood-theatre-tickets/15068123": {
+    "title": "Tickets for VINCEN GARC\u00cdA",
+    "price": 47.13,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-15T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 47.13,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 58.18,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 47.13,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chris-luno-garfinkels-tickets/15091293": {
+    "title": "Tickets for Chris Luno",
+    "price": 39.78,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-13T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 39.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 39.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/sen-dagher-with-special-guests-double-dragon-tickets/15073683": {
+    "title": "Tickets for Se\u00e1n Dagher with Special Guests",
+    "price": 32.58,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-28T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission ",
+        "tier": "ADV",
+        "price": 32.58,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 32.58,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/aprs-arlo-ski-tour-commonundrgrnd-tickets/15051543": {
+    "title": "Tickets for Apr\u00e8s Arlo Ski Tour",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-23T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/day-out-with-thomas-tm-heritage-park-tickets/15074743": {
+    "title": "Tickets for Day Out With Thomas (TM)",
+    "price": 38.45,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-02T15:00:00+00:00",
+    "ticket_type": "Tickets \u2013 General Admission",
+    "available_ticket_types": [
+      "Tickets \u2013 General Admission",
+      "Tickets \u2013 Group Sales (20+ Tickets)"
+    ],
+    "tickets": [
+      {
+        "label": "Tickets \u2013 General Admission",
+        "section": "Tickets",
+        "tier": "General Admission",
+        "price": 38.45,
+        "soldout": false,
+        "selectable": 19,
+        "configured_max": 19,
+        "availability": "H"
+      },
+      {
+        "label": "Tickets \u2013 Group Sales (20+ Tickets)",
+        "section": "Tickets",
+        "tier": "Group Sales (20+ Tickets)",
+        "price": 34.25,
+        "soldout": false,
+        "selectable": 50,
+        "configured_max": 50,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 50,
+    "limit_alerts": [
+      {
+        "ticket": "Tickets \u2013 General Admission",
+        "selectable": 19,
+        "page_limit": 50,
+        "configured_max": 19,
+        "reason": "type_cap",
+        "position": 0,
+        "stepper_max": 12
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 34.25,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/yasuaki-shimizu-with-special-guests-the-pearl-tickets/15102233": {
+    "title": "Tickets for Yasuaki Shimizu with Special Guests",
+    "price": 38.17,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-18T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 38.17,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 49.72,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 38.17,
+    "price_source": "page_data"
   }
 }

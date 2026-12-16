@@ -1202,5 +1202,623 @@
     "ticket_data_ok": true,
     "legacy_price": 9.05,
     "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/mose-with-andy-fischer-price-the-pearl-tickets/15072193": {
+    "title": "Tickets for Mose with Andy-Fischer-Price",
+    "price": 59.22,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-14T01:45:00+00:00",
+    "ticket_type": "General Admission \u2013 Early Bird",
+    "available_ticket_types": [
+      "General Admission \u2013 Early Bird"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission ",
+        "tier": "Early Bird",
+        "price": 59.22,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 59.22,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/replay-throwback-party-common-commonwealth-bar-stage-tickets/15066263": {
+    "title": "Tickets for REPLAY: Throwback Party @ Common Saturdays (FREE RSVP)",
+    "price": 0.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-03T04:00:00+00:00",
+    "ticket_type": "FREE BEFORE 11PM RSVP",
+    "available_ticket_types": [
+      "FREE BEFORE 11PM RSVP",
+      "All Night Entry"
+    ],
+    "tickets": [
+      {
+        "label": "FREE BEFORE 11PM RSVP",
+        "section": "FREE BEFORE 11PM RSVP",
+        "tier": "FREE BEFORE 11PM RSVP",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "All Night Entry",
+        "section": "All Night Entry",
+        "tier": "All Night Entry",
+        "price": 15.91,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/shrek-rave-the-pearl-tickets/14434274": {
+    "title": "Tickets for Shrek Rave",
+    "price": 34.56,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-07T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 28.41,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 34.56,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 8.41,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/tanika-charles-with-ahsia-the-pearl-tickets/15059693": {
+    "title": "Tickets for Tanika Charles with AHSIA & DJ Keith McCafferty (Burning Hearts Soul Club)",
+    "price": 33.53,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-16T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 27.38,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 2,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 33.53,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 8.53,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/authority-zero-belvedere-the-the-park-theatre-tickets/14449344": {
+    "title": "Tickets for Authority Zero & Belvedere *The Park Theatre*",
+    "price": 35.68,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-24T00:30:00+00:00",
+    "ticket_type": "General Admission - Standing Only",
+    "available_ticket_types": [
+      "General Admission - Standing Only"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Standing Only",
+        "section": "General Admission - Standing Only",
+        "tier": "General Admission - Standing Only",
+        "price": 35.68,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.68,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/belle-plaine-trio-sidestage-tickets/15101433": {
+    "title": "Tickets for Belle Plaine Trio",
+    "price": 30.78,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-04T00:30:00+00:00",
+    "ticket_type": "GA - Seated Event",
+    "available_ticket_types": [
+      "GA - Seated Event"
+    ],
+    "tickets": [
+      {
+        "label": "GA - Seated Event",
+        "section": "GA - Seated Event",
+        "tier": "GA - Seated Event",
+        "price": 30.78,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 30.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/edwin-from-i-mother-earth-bos-bar-stage-tickets/15072663": {
+    "title": "Tickets for EDWIN (From I Mother Earth) I ANOTHER SPIN AROUND THE SUN TOUR",
+    "price": 43.1,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-07T02:30:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "GENERAL ADMISSION",
+        "price": 43.1,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 43.1,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-park-theatre-tickets/15088613": {
+    "title": "Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM",
+    "price": 45.64,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-06-19T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 45.64,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 45.64,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/madball-the-pearl-tickets/15097293": {
+    "title": "Tickets for Madball",
+    "price": 44.05,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-03T02:30:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission ",
+        "tier": "ADV",
+        "price": 44.05,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.05,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/real-love-holidays-celebrities-nightclub-tickets/15075593": {
+    "title": "Tickets for Real Love Holidays",
+    "price": 29.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-22T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 29.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/stacked-pres-tynan-village-studios-tickets/14441064": {
+    "title": "Tickets for Stacked Pres: Tynan",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-13T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/boy-golden-i-good-goddamn-bos-bar-stage-tickets/15072593": {
+    "title": "Tickets for BOY GOLDEN I GOOD GODDAMN ANOTHER TOUR",
+    "price": 37.96,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-17T02:30:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "GENERAL ADMISSION",
+        "price": 37.96,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 37.96,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chxrry-fortune-sound-club-tickets/15067713": {
+    "title": "Tickets for Chxrry",
+    "price": 35.78,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-14T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Public Onsale",
+    "available_ticket_types": [
+      "General Admission \u2013 Public Onsale"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Public Onsale",
+        "section": "General Admission",
+        "tier": "Public Onsale",
+        "price": 35.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/what-so-not-celebrities-nightclub-tickets/15060353": {
+    "title": "Tickets for What So Not",
+    "price": 39.5,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-28T06:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 39.5,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 39.5,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/tara-clerkin-trio-the-fox-cabaret-tickets/14345384": {
+    "title": "Tickets for Tara Clerkin Trio",
+    "price": 34.31,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-24T02:30:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 34.31,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.31,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/day-out-with-thomas-tm-heritage-park-tickets/15074683": {
+    "title": "Tickets for Day Out With Thomas (TM)",
+    "price": 38.45,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-08T15:00:00+00:00",
+    "ticket_type": "Tickets \u2013 General Admission",
+    "available_ticket_types": [
+      "Tickets \u2013 General Admission",
+      "Tickets \u2013 Group Sales (20+ Tickets)"
+    ],
+    "tickets": [
+      {
+        "label": "Tickets \u2013 General Admission",
+        "section": "Tickets",
+        "tier": "General Admission",
+        "price": 38.45,
+        "soldout": false,
+        "selectable": 19,
+        "configured_max": 19,
+        "availability": "H"
+      },
+      {
+        "label": "Tickets \u2013 Group Sales (20+ Tickets)",
+        "section": "Tickets",
+        "tier": "Group Sales (20+ Tickets)",
+        "price": 34.25,
+        "soldout": false,
+        "selectable": 50,
+        "configured_max": 50,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 50,
+    "limit_alerts": [
+      {
+        "ticket": "Tickets \u2013 General Admission",
+        "selectable": 19,
+        "page_limit": 50,
+        "configured_max": 19,
+        "reason": "type_cap",
+        "position": 0,
+        "stepper_max": 12
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 34.25,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/boxing-day-banger-pawn-shop-live-formally-known-tickets/15107913": {
+    "title": "Tickets for Boxing Day Banger",
+    "price": 0.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-27T03:00:00+00:00",
+    "ticket_type": "Free RSVP Before 10:30 PM",
+    "available_ticket_types": [
+      "Free RSVP Before 10:30 PM",
+      "Express Entry All Night",
+      "Express Entry All Night \u2013 Day of show"
+    ],
+    "tickets": [
+      {
+        "label": "Free RSVP Before 10:30 PM",
+        "section": "Free RSVP Before 10:30 PM",
+        "tier": "Free RSVP Before 10:30 PM",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Express Entry All Night",
+        "section": "Express Entry All Night",
+        "tier": "Express Entry All Night",
+        "price": 24.66,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Express Entry All Night \u2013 Day of show",
+        "section": "Express Entry All Night",
+        "tier": "Day of show",
+        "price": 31.36,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
   }
 }

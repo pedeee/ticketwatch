@@ -12,6 +12,7 @@
     "ticket_type": "VIP Gold Package \u2013 VIP2",
     "available_ticket_types": [
       "VIP Gold Package \u2013 VIP2",
+      "Floor \u2013 ADV",
       "Dress Circle \u2013 ADV"
     ],
     "tickets": [
@@ -24,6 +25,16 @@
         "selectable": 4,
         "configured_max": 4,
         "availability": "M"
+      },
+      {
+        "label": "Floor \u2013 ADV",
+        "section": "Floor",
+        "tier": "ADV",
+        "price": 52.28,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "L"
       },
       {
         "label": "Dress Circle \u2013 ADV",
@@ -366,7 +377,7 @@
     "available_ticket_types": [
       "General Admission \u2013 GA",
       "Balcony \u2013 ADV",
-      "VIP Meet & Greet \u2013 VIP"
+      "Balcony \u2013 Box Office"
     ],
     "tickets": [
       {
@@ -385,7 +396,7 @@
         "tier": "GA",
         "price": 59.74,
         "soldout": false,
-        "selectable": 3,
+        "selectable": 4,
         "configured_max": 4,
         "availability": "L"
       },
@@ -400,10 +411,10 @@
         "availability": "M"
       },
       {
-        "label": "VIP Meet & Greet \u2013 VIP",
-        "section": "VIP Meet & Greet",
-        "tier": "VIP",
-        "price": 102.95,
+        "label": "Balcony \u2013 Box Office",
+        "section": "Balcony",
+        "tier": "Box Office",
+        "price": 92.14,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
@@ -411,17 +422,7 @@
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission \u2013 GA",
-        "selectable": 3,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 3
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 9.19,
     "price_source": "page_data"
@@ -799,7 +800,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 ADV",
@@ -809,7 +810,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
@@ -1341,6 +1342,508 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 39.7,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/shrek-rave-the-park-theatre-tickets/14434214": {
+    "title": "Tickets for Shrek Rave",
+    "price": 33.56,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-20T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission",
+        "tier": "Early Bird",
+        "price": 27.41,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 33.56,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 8.56,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/lovefoxy-village-studios-tickets/15073213": {
+    "title": "Tickets for LOVEFOXY",
+    "price": 30.85,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-27T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 30.85,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 30.85,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/badlands-music-festival-with-disco-badlands-tent-tickets/15078683": {
+    "title": "Tickets for Badlands Music Festival With Disco Lines",
+    "price": null,
+    "price_range": null,
+    "soldout": true,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-07-10T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 GA - Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 GA - Tier 2",
+      "General Admission PLUS \u2013 GA+ - Tier 1",
+      "Sunset VIP \u2013 Sunset - Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 GA - Tier 2",
+        "section": "General Admission",
+        "tier": "GA - Tier 2",
+        "price": 115.4,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission PLUS \u2013 GA+ - Tier 1",
+        "section": "General Admission PLUS",
+        "tier": "GA+ - Tier 1",
+        "price": 140.03,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "Sunset VIP \u2013 Sunset - Tier 1",
+        "section": "Sunset VIP ",
+        "tier": "Sunset - Tier 1",
+        "price": 219.23,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": null,
+    "price_source": "legacy"
+  },
+  "https://www.ticketweb.ca/event/colemine-revue-featuring-parlor-greens-the-pearl-tickets/14404004": {
+    "title": "Tickets for \"Colemine Revue\" featuring\u00a0 Parlor Greens\u00a0 Kendra Morris\u00a0 Taylor Williams\u00a0 Celebrating the 25th Anniversary of Colemine Records",
+    "price": 43.54,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-06T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 43.54,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 43.54,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/forrest-nolan-w-lola-blue-the-pearl-tickets/15072913": {
+    "title": "Tickets for Forrest Nolan w/ Lola Blue",
+    "price": 49.16,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-21T01:30:00+00:00",
+    "ticket_type": "ADV",
+    "available_ticket_types": [
+      "ADV"
+    ],
+    "tickets": [
+      {
+        "label": "ADV",
+        "section": "ADV",
+        "tier": "ADV",
+        "price": 49.16,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 49.16,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-pawn-shop-live-formally-known-tickets/14413164": {
+    "title": "Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM",
+    "price": 45.08,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-06-06T01:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 45.08,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 45.08,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/okonski-the-american-tickets/14437624": {
+    "title": "Tickets for Okonski",
+    "price": 35.62,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-29T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 35.62,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.62,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/sen-dagher-with-special-guests-commonwealth-bar-stage-tickets/15073943": {
+    "title": "Tickets for Se\u00e1n Dagher with Special Guests",
+    "price": 36.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-27T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 36.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 36.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/trans-canada-highwaymen-i-bos-bos-bar-stage-tickets/15073253": {
+    "title": "Tickets for TRANS-CANADA HIGHWAYMEN I BO'S BAR & STAGE",
+    "price": 43.1,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-23T02:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "GENERAL ADMISSION",
+        "price": 43.1,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 43.1,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chixmas-ii-cxidiggit-bos-bar-stage-tickets/15075513": {
+    "title": "Tickets for CHIXMAS II - CXIDIGGIT X RAMBLIN AMBASSADORS X TRASHED AMBULANCE",
+    "price": 27.69,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-22T01:15:00+00:00",
+    "ticket_type": "General Admission (All Ages)",
+    "available_ticket_types": [
+      "General Admission (All Ages)"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission (All Ages)",
+        "section": "General Admission (All Ages)",
+        "tier": "General Admission (All Ages)",
+        "price": 27.69,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 27.69,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773": {
+    "title": "Tickets for IN THIS BIH' 2027 CELEBS NYE",
+    "price": 53.84,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-01T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 5",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 5",
+      "General Admission - After 1AM \u2013 After 1AM Entry"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 5",
+        "section": "General Admission",
+        "tier": "Tier 5",
+        "price": 53.84,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission - After 1AM \u2013 After 1AM Entry",
+        "section": "General Admission - After 1AM",
+        "tier": "After 1AM Entry",
+        "price": 31.85,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 31.85,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/playhouse-pres-brandon-celebrities-nightclub-tickets/14420204": {
+    "title": "Tickets for Playhouse Pres: BRANDON",
+    "price": 29.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-03T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 29.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 29.21,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/uncle-strut-presents-until-the-the-starlite-room-tickets/14451574": {
+    "title": "Tickets for Uncle Strut presents: Until The Sun Comes Up Tour",
+    "price": 25.93,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-29T01:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission",
+      "The Royal Strut VIP Experience"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 25.93,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      },
+      {
+        "label": "The Royal Strut VIP Experience",
+        "section": "The Royal Strut VIP Experience",
+        "tier": "The Royal Strut VIP Experience",
+        "price": 81.75,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 25.93,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/ruzz-guitars-blues-revue-sidestage-tickets/15113563": {
+    "title": "Tickets for Ruzz Guitar's Blues Revue",
+    "price": 24.38,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-06-21T01:30:00+00:00",
+    "ticket_type": "General Admission - Standing Only",
+    "available_ticket_types": [
+      "General Admission - Standing Only"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission - Standing Only",
+        "section": "General Admission - Standing Only",
+        "tier": "General Admission - Standing Only",
+        "price": 24.38,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 24.38,
     "price_source": "page_data"
   }
 }

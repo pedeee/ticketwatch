@@ -332,7 +332,7 @@
   },
   "https://www.ticketweb.ca/event/shawn-chidiac-the-laugh-shop-tickets/14360704": {
     "title": "Tickets for Shawn Chidiac",
-    "price": 65.58,
+    "price": 49.34,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -340,22 +340,11 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-13T01:00:00+00:00",
-    "ticket_type": "Premium - Front Row",
+    "ticket_type": "General Admission",
     "available_ticket_types": [
-      "Premium - Front Row",
       "General Admission"
     ],
     "tickets": [
-      {
-        "label": "Premium - Front Row",
-        "section": "Premium - Front Row",
-        "tier": "Premium - Front Row",
-        "price": 65.58,
-        "soldout": false,
-        "selectable": 1,
-        "configured_max": 8,
-        "availability": "L"
-      },
       {
         "label": "General Admission",
         "section": "General Admission ",
@@ -368,17 +357,7 @@
       }
     ],
     "purchase_limit": 8,
-    "limit_alerts": [
-      {
-        "ticket": "Premium - Front Row",
-        "selectable": 1,
-        "page_limit": 8,
-        "configured_max": 8,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 1
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 49.34,
     "price_source": "page_data"
@@ -1238,7 +1217,7 @@
   },
   "https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/14452874": {
     "title": "Tickets for FOR REAL FRIDAYS: r4ve&b (nostalgic edm and r&b)",
-    "price": 0.0,
+    "price": 21.31,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1246,22 +1225,11 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-19T05:00:00+00:00",
-    "ticket_type": "Free Before 11:00 PM \u2013 Free Before 11PM",
+    "ticket_type": "General Admission \u2013 Tier 1",
     "available_ticket_types": [
-      "Free Before 11:00 PM \u2013 Free Before 11PM",
       "General Admission \u2013 Tier 1"
     ],
     "tickets": [
-      {
-        "label": "Free Before 11:00 PM \u2013 Free Before 11PM",
-        "section": "Free Before 11:00 PM",
-        "tier": "Free Before 11PM",
-        "price": 0.0,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      },
       {
         "label": "General Admission \u2013 Tier 1",
         "section": "General Admission",
@@ -1276,7 +1244,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 0.0,
+    "legacy_price": 21.31,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/marsh-commonwealth-bar-stage-tickets/14451204": {
@@ -1405,6 +1373,434 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 24.38,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chxrry-commonwealth-bar-stage-tickets/15067723": {
+    "title": "Tickets for Chxrry",
+    "price": 35.78,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-17T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Public Onsale",
+    "available_ticket_types": [
+      "General Admission \u2013 Public Onsale"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Public Onsale",
+        "section": "General Admission",
+        "tier": "Public Onsale",
+        "price": 35.78,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 35.78,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/emily-mcdonald-rewire-hollywood-theatre-tickets/14409294": {
+    "title": "Tickets for Emily McDonald - Rewire Your Brain 2027 Tour",
+    "price": 142.59,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-23T03:00:00+00:00",
+    "ticket_type": "Ultimate VIP Diamond + Exclusive Meet & Greet \u2013 VIP1",
+    "available_ticket_types": [
+      "Ultimate VIP Diamond + Exclusive Meet & Greet \u2013 VIP1",
+      "VIP Gold + Meet & Greet \u2013 VIP2",
+      "General Admission Seated \u2013 ADV",
+      "Dress Circle \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "Ultimate VIP Diamond + Exclusive Meet & Greet \u2013 VIP1",
+        "section": "Ultimate VIP Diamond + Exclusive Meet & Greet",
+        "tier": "VIP1",
+        "price": 142.59,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "VIP Gold + Meet & Greet \u2013 VIP2",
+        "section": "VIP Gold + Meet & Greet",
+        "tier": "VIP2",
+        "price": 91.09,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission Seated \u2013 ADV",
+        "section": "General Admission Seated",
+        "tier": "ADV",
+        "price": 52.28,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Dress Circle \u2013 ADV",
+        "section": "Dress Circle",
+        "tier": "ADV",
+        "price": 47.64,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 45.07,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 45.07,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-pearl-tickets/14412894": {
+    "title": "Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM",
+    "price": 45.08,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-06-13T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 45.08,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 45.08,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/mood-ii-swing-mr-the-pearl-tickets/15073803": {
+    "title": "Tickets for MOOD II SWING & MR V  With support from Thomas Workshop & Luke McKeehan",
+    "price": 41.48,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-16T05:30:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission ",
+        "tier": "Tier 1",
+        "price": 41.48,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 41.48,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/robert-lester-folsom-hollywood-theatre-tickets/14453614": {
+    "title": "Tickets for Robert Lester Folsom - Music and Dreams 50th Anniversary Tour",
+    "price": 44.55,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-06T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 44.55,
+        "soldout": false,
+        "selectable": 6,
+        "configured_max": 6,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 6,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.55,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/trans-canada-highwaymen-with-special-the-palace-theatre-tickets/15075003": {
+    "title": "Tickets for Trans-Canada Highwaymen with Special Guests",
+    "price": 55.62,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-24T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 55.62,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 55.62,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chad-van-gaalen-ckua-tickets/15096013": {
+    "title": "Tickets for Chad Van Gaalen - MATINEE SHOW w/ Christo Graham & Nisha Patel - Winterruption YEG 2027",
+    "price": 40.55,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-23T20:20:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 40.55,
+        "soldout": false,
+        "selectable": 10,
+        "configured_max": 10,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 10,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 40.55,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/djdave-village-studios-tickets/15074143": {
+    "title": "Tickets for DJ_Dave",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-04-24T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 General Admission 1",
+    "available_ticket_types": [
+      "General Admission \u2013 General Admission 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 General Admission 1",
+        "section": "General Admission",
+        "tier": "General Admission 1",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/kevin-shiu-open-to-close-village-studios-tickets/14445244": {
+    "title": "Tickets for Kevin Shiu (Open to Close Set)",
+    "price": 0.0,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-20T06:00:00+00:00",
+    "ticket_type": "Free RSVP Before Midnight \u2013 Free til Midnight",
+    "available_ticket_types": [
+      "Free RSVP Before Midnight \u2013 Free til Midnight",
+      "Access All Night \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "Free RSVP Before Midnight \u2013 Free til Midnight",
+        "section": "Free RSVP Before Midnight",
+        "tier": "Free til Midnight",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "Access All Night \u2013 ADV",
+        "section": "Access All Night",
+        "tier": "ADV",
+        "price": 27.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/stacked-pres-twofaced-commonundrgrnd-tickets/14451324": {
+    "title": "Tickets for Stacked Pres: TWOFACED",
+    "price": 30.85,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-28T04:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 30.85,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 30.85,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/day-out-with-thomas-tm-heritage-park-tickets/15074673": {
+    "title": "Tickets for Day Out With Thomas (TM)",
+    "price": 38.45,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-09T15:00:00+00:00",
+    "ticket_type": "Tickets \u2013 General Admission",
+    "available_ticket_types": [
+      "Tickets \u2013 General Admission",
+      "Tickets \u2013 Group Sales (20+ Tickets)"
+    ],
+    "tickets": [
+      {
+        "label": "Tickets \u2013 General Admission",
+        "section": "Tickets",
+        "tier": "General Admission",
+        "price": 38.45,
+        "soldout": false,
+        "selectable": 19,
+        "configured_max": 19,
+        "availability": "H"
+      },
+      {
+        "label": "Tickets \u2013 Group Sales (20+ Tickets)",
+        "section": "Tickets",
+        "tier": "Group Sales (20+ Tickets)",
+        "price": 34.25,
+        "soldout": false,
+        "selectable": 50,
+        "configured_max": 50,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 50,
+    "limit_alerts": [
+      {
+        "ticket": "Tickets \u2013 General Admission",
+        "selectable": 19,
+        "page_limit": 50,
+        "configured_max": 19,
+        "reason": "type_cap",
+        "position": 0,
+        "stepper_max": 12
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 34.25,
     "price_source": "page_data"
   }
 }

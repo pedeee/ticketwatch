@@ -1425,5 +1425,486 @@
     "ticket_data_ok": true,
     "legacy_price": 33.21,
     "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/badlands-music-festival-with-sammy-badlands-tent-tickets/14453604": {
+    "title": "Tickets for Badlands Music Festival with Sammy Virji, Silva Bumpa",
+    "price": null,
+    "price_range": null,
+    "soldout": true,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-07-15T00:00:00+00:00",
+    "ticket_type": "General Admission \u2013 GA - Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 GA - Tier 2",
+      "General Admission PLUS \u2013 GA+ - Tier 1",
+      "Sunset VIP \u2013 Sunset - Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 GA - Tier 2",
+        "section": "General Admission",
+        "tier": "GA - Tier 2",
+        "price": 103.08,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission PLUS \u2013 GA+ - Tier 1",
+        "section": "General Admission PLUS",
+        "tier": "GA+ - Tier 1",
+        "price": 127.71,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "Sunset VIP \u2013 Sunset - Tier 1",
+        "section": "Sunset VIP ",
+        "tier": "Sunset - Tier 1",
+        "price": 185.29,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": null,
+    "price_source": "legacy"
+  },
+  "https://www.ticketweb.ca/event/concrete-vehicles-featuring-semi-gnawing-the-pearl-tickets/15082113": {
+    "title": "Tickets for Concrete Vehicles Featuring Semi, Gnawing & Infidelity",
+    "price": 14.8,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-23T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission",
+        "tier": "ADV",
+        "price": 14.8,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 14.8,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/fundo-de-quintal-the-pearl-tickets/15083963": {
+    "title": "Tickets for Fundo de Quintal",
+    "price": 72.05,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-22T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 72.05,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 72.05,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/julio-avila-cuban-the-pearl-tickets/15079493": {
+    "title": "Tickets for JULIO AVILA - CUBAN BAND",
+    "price": 32.5,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-07T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV",
+      "Balcony \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission ",
+        "tier": "ADV",
+        "price": 32.5,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "Balcony \u2013 ADV",
+        "section": "Balcony",
+        "tier": "ADV",
+        "price": 44.05,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 32.5,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/pikete-bell-the-pearl-tickets/15087753": {
+    "title": "Tickets for PIKETE BELL",
+    "price": 21.97,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-20T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Early Bird",
+    "available_ticket_types": [
+      "General Admission \u2013 Early Bird"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Early Bird",
+        "section": "General Admission ",
+        "tier": "Early Bird",
+        "price": 21.97,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 21.97,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/snail-mail-solo-greg-mendez-hollywood-theatre-tickets/15067343": {
+    "title": "Tickets for Snail Mail (Solo), Greg Mendez, The Softies",
+    "price": 50.16,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": true,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-19T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Public Onsale",
+    "available_ticket_types": [
+      "General Admission \u2013 Public Onsale"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Public Onsale",
+        "section": "General Admission",
+        "tier": "Public Onsale",
+        "price": 50.16,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 50.16,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/trish-toledo-feat-the-charities-the-pearl-tickets/15079543": {
+    "title": "Tickets for TRISH TOLEDO feat. THE CHARITIES with DJ Keith McCafferty",
+    "price": 36.62,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-03-11T03:00:00+00:00",
+    "ticket_type": "General Admission \u2013 ADV",
+    "available_ticket_types": [
+      "General Admission \u2013 ADV"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 ADV",
+        "section": "General Admission ",
+        "tier": "ADV",
+        "price": 36.62,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 36.62,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/chris-luno-upstairs-tickets/15091243": {
+    "title": "Tickets for Chris Luno",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-02-12T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 1",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 1"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/jingle-mingle-christmas-eve-celebrities-nightclub-tickets/15089383": {
+    "title": "Tickets for Jingle & Mingle: Christmas Eve Party",
+    "price": 28.21,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2026-12-25T05:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 1",
+        "section": "General Admission",
+        "tier": "Tier 1",
+        "price": 24.52,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 28.21,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 16.88,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/somewhere-special-fortune-sound-club-tickets/15056113": {
+    "title": "Tickets for Somewhere Special",
+    "price": 34.36,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-10T02:00:00+00:00",
+    "ticket_type": "General Admission \u2013 Tier 2",
+    "available_ticket_types": [
+      "General Admission \u2013 Tier 2"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission \u2013 Tier 2",
+        "section": "General Admission",
+        "tier": "Tier 2",
+        "price": 34.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 4,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 34.36,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/day-out-with-thomas-tm-heritage-park-tickets/15074423": {
+    "title": "Tickets for Day Out With Thomas (TM)",
+    "price": 38.45,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-01T15:00:00+00:00",
+    "ticket_type": "Tickets \u2013 General Admission",
+    "available_ticket_types": [
+      "Tickets \u2013 General Admission",
+      "Tickets \u2013 Group Sales (20+ Tickets)"
+    ],
+    "tickets": [
+      {
+        "label": "Tickets \u2013 General Admission",
+        "section": "Tickets",
+        "tier": "General Admission",
+        "price": 38.45,
+        "soldout": false,
+        "selectable": 19,
+        "configured_max": 19,
+        "availability": "H"
+      },
+      {
+        "label": "Tickets \u2013 Group Sales (20+ Tickets)",
+        "section": "Tickets",
+        "tier": "Group Sales (20+ Tickets)",
+        "price": 34.25,
+        "soldout": false,
+        "selectable": 50,
+        "configured_max": 50,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 50,
+    "limit_alerts": [
+      {
+        "ticket": "Tickets \u2013 General Admission",
+        "selectable": 19,
+        "page_limit": 50,
+        "configured_max": 19,
+        "reason": "type_cap",
+        "position": 0,
+        "stepper_max": 12
+      }
+    ],
+    "ticket_data_ok": true,
+    "legacy_price": 34.25,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/wackydoodle-dance-party-for-kids-the-park-theatre-tickets/15105873": {
+    "title": "Tickets for Wackydoodle Dance Party for Kids",
+    "price": 8.89,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-01-01T18:30:00+00:00",
+    "ticket_type": "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
+    "available_ticket_types": [
+      "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
+      "Early Bird Tickets - Standing & Dancing \u2013 3 Pack (3 tickets)",
+      "Early Bird Tickets - Standing & Dancing \u2013 4 Pack",
+      "Kids 2 and Under Are Free - No Ticket Required"
+    ],
+    "tickets": [
+      {
+        "label": "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
+        "section": "Early Bird  Tickets - Standing & Dancing",
+        "tier": "Single Ticket",
+        "price": 8.89,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Early Bird Tickets - Standing & Dancing \u2013 3 Pack (3 tickets)",
+        "section": "Early Bird  Tickets - Standing & Dancing",
+        "tier": "3 Pack (3 tickets) ",
+        "price": 23.09,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Early Bird Tickets - Standing & Dancing \u2013 4 Pack",
+        "section": "Early Bird  Tickets - Standing & Dancing",
+        "tier": "4 Pack",
+        "price": 28.55,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Kids 2 and Under Are Free - No Ticket Required",
+        "section": "Kids 2 and Under Are Free - No Ticket Required",
+        "tier": "Kids 2 and Under Are Free - No Ticket Required",
+        "price": 0.0,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 0.0,
+    "price_source": "page_data"
   }
 }
