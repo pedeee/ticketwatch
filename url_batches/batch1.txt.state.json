@@ -1184,7 +1184,7 @@
   },
   "https://www.ticketweb.ca/event/heated-rivalry-party-the-pearl-tickets/14443894": {
     "title": "Tickets for HEATED DANCE PARTY: The Ultimate Rivalry Night",
-    "price": 35.08,
+    "price": 35.06,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1201,7 +1201,7 @@
         "label": "General Admission \u2013 Early Bird",
         "section": "General Admission",
         "tier": "Early Bird",
-        "price": 28.93,
+        "price": 28.91,
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
@@ -1211,7 +1211,7 @@
         "label": "General Admission \u2013 ADV",
         "section": "General Admission",
         "tier": "ADV",
-        "price": 35.08,
+        "price": 35.06,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
@@ -1221,7 +1221,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 8.93,
+    "legacy_price": 8.91,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/peel-dream-magazine-the-fox-cabaret-tickets/14418364": {

@@ -9,23 +9,12 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-20T01:30:00+00:00",
-    "ticket_type": "VIP Gold Package \u2013 VIP2",
+    "ticket_type": "Floor \u2013 ADV",
     "available_ticket_types": [
-      "VIP Gold Package \u2013 VIP2",
       "Floor \u2013 ADV",
       "Dress Circle \u2013 ADV"
     ],
     "tickets": [
-      {
-        "label": "VIP Gold Package \u2013 VIP2",
-        "section": "VIP Gold Package",
-        "tier": "VIP2",
-        "price": 91.09,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      },
       {
         "label": "Floor \u2013 ADV",
         "section": "Floor",
@@ -34,7 +23,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "L"
+        "availability": "M"
       },
       {
         "label": "Dress Circle \u2013 ADV",
@@ -608,7 +597,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
@@ -1634,7 +1623,7 @@
   },
   "https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773": {
     "title": "Tickets for IN THIS BIH' 2027 CELEBS NYE",
-    "price": 53.84,
+    "price": 61.43,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1642,17 +1631,17 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 5",
+    "ticket_type": "General Admission \u2013 Tier 6",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 5",
+      "General Admission \u2013 Tier 6",
       "General Admission - After 1AM \u2013 After 1AM Entry"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 Tier 5",
+        "label": "General Admission \u2013 Tier 6",
         "section": "General Admission",
-        "tier": "Tier 5",
-        "price": 53.84,
+        "tier": "Tier 6",
+        "price": 61.43,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
