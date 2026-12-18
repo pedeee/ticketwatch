@@ -2,7 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # Tickets for Jkyl & Hyde - Dec 19
 https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114  # Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026 - Dec 19
 https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574  # Tickets for Malefaction - Dec 20
 https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384  # Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026 - Dec 20
@@ -68,3 +67,6 @@ https://www.ticketweb.ca/event/ty-segall-the-palace-theatre-tickets/14441884  # 
 # === July 2027 ===
 https://www.ticketweb.ca/event/badlands-music-festival-with-fisher-badlands-tent-tickets/14435964  # Tickets for Badlands Music Festival With Fisher - Jul 12
 https://www.ticketweb.ca/event/badlands-music-festival-with-sammy-badlands-tent-tickets/14453604  # Tickets for Badlands Music Festival with Sammy Virji, Silva Bumpa - Jul 15
+
+# === Events without dates ===
+https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # TicketWeb - No date found

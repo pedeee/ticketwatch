@@ -659,7 +659,10 @@
     "event_dt": "2027-01-01T04:00:00+00:00",
     "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
+      "General Admission \u2013 Tier 2",
+      "General Admission \u2013 Tier 3",
+      "General Admission \u2013 Tier 4",
+      "General Admission \u2013 Tier 5"
     ],
     "tickets": [
       {
@@ -681,6 +684,36 @@
         "selectable": 4,
         "configured_max": 4,
         "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 3",
+        "section": "General Admission",
+        "tier": "Tier 3",
+        "price": 46.35,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 4",
+        "section": "General Admission",
+        "tier": "Tier 4",
+        "price": 52.51,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
+      {
+        "label": "General Admission \u2013 Tier 5",
+        "section": "General Admission",
+        "tier": "Tier 5",
+        "price": 57.92,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
       }
     ],
     "purchase_limit": 4,
@@ -690,7 +723,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436414": {
-    "title": "Tickets for Wya? Saturdays",
+    "title": "Tickets for Take Me Back to 2017 at Wya? Saturdays",
     "price": 18.87,
     "price_range": null,
     "soldout": false,
