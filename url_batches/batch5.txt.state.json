@@ -1,7 +1,7 @@
 {
   "https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913": {
     "title": "Tickets for Michael Smoak - The Purpose Progression: Understanding Your \"Why\"",
-    "price": 52.28,
+    "price": 47.64,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -9,22 +9,11 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-20T01:30:00+00:00",
-    "ticket_type": "Floor \u2013 ADV",
+    "ticket_type": "Dress Circle \u2013 ADV",
     "available_ticket_types": [
-      "Floor \u2013 ADV",
       "Dress Circle \u2013 ADV"
     ],
     "tickets": [
-      {
-        "label": "Floor \u2013 ADV",
-        "section": "Floor",
-        "tier": "ADV",
-        "price": 52.28,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "Dress Circle \u2013 ADV",
         "section": "Dress Circle",
@@ -1484,7 +1473,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,

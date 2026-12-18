@@ -1371,7 +1371,7 @@
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
-    "event_dt": "2027-01-16T01:30:00+00:00",
+    "event_dt": "2027-01-16T01:00:00+00:00",
     "ticket_type": "General Admission - Public Ticket",
     "available_ticket_types": [
       "General Admission - Public Ticket"
