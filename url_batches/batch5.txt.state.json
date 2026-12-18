@@ -354,7 +354,7 @@
   },
   "https://www.ticketweb.ca/event/fish56octagon-village-studios-tickets/14384304": {
     "title": "Tickets for Fish56Octagon",
-    "price": 46.09,
+    "price": 51.07,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -362,36 +362,26 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-19T03:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 2",
+    "ticket_type": "General Admission \u2013 Tier 3",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
+      "General Admission \u2013 Tier 3"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 Tier 2",
+        "label": "General Admission \u2013 Tier 3",
         "section": "General Admission",
-        "tier": "Tier 2",
-        "price": 46.09,
+        "tier": "Tier 3",
+        "price": 51.07,
         "soldout": false,
-        "selectable": 2,
+        "selectable": 4,
         "configured_max": 4,
         "availability": "M"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission \u2013 Tier 2",
-        "selectable": 2,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 2
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 46.09,
+    "legacy_price": 51.07,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/faze-w-mean-bikini-99ten-tickets/14372174": {

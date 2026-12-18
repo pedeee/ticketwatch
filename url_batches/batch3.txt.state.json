@@ -373,7 +373,7 @@
         "tier": "VIP meet and greet and priority seating - 8PM",
         "price": 84.5,
         "soldout": false,
-        "selectable": 10,
+        "selectable": 9,
         "configured_max": 10,
         "availability": "M"
       },
@@ -389,7 +389,17 @@
       }
     ],
     "purchase_limit": 10,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "VIP meet and greet and priority seating - 8PM",
+        "selectable": 9,
+        "page_limit": 10,
+        "configured_max": 10,
+        "reason": "low_stock",
+        "position": 1,
+        "stepper_max": 9
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 40.55,
     "price_source": "page_data"
