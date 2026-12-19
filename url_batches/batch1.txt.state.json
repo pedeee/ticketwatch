@@ -444,13 +444,23 @@
         "tier": "GA3",
         "price": 24.13,
         "soldout": false,
-        "selectable": 10,
+        "selectable": 7,
         "configured_max": 10,
         "availability": "M"
       }
     ],
     "purchase_limit": 10,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission \u2013 GA3",
+        "selectable": 7,
+        "page_limit": 10,
+        "configured_max": 10,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 7
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 10.0,
     "price_source": "page_data"
@@ -1322,7 +1332,7 @@
   },
   "https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-amigos-tickets/14414114": {
     "title": "Tickets for The Emo Nightmare Before Christmas Saskatoon at Amigos w/ DJ Liam Cormier - Dec 18 2026",
-    "price": 16.37,
+    "price": 18.98,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1330,9 +1340,9 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2026-12-19T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 GA",
+    "ticket_type": "General Admission \u2013 GA2",
     "available_ticket_types": [
-      "General Admission \u2013 GA"
+      "General Admission \u2013 GA2"
     ],
     "tickets": [
       {
@@ -1349,7 +1359,17 @@
         "label": "General Admission \u2013 GA",
         "section": "General Admission",
         "tier": "GA",
-        "price": 16.37,
+        "price": 16.25,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 10,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 GA2",
+        "section": "General Admission",
+        "tier": "GA2",
+        "price": 18.98,
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
