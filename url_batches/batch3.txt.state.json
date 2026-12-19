@@ -992,7 +992,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "All Night Entry \u2013 Fast Lane + Stage Access",
@@ -1002,7 +1002,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,

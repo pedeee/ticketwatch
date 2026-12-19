@@ -2,7 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/fish56octagon-village-studios-tickets/14384304  # Tickets for Fish56Octagon - Dec 19
 https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913  # Tickets for Michael Smoak - The Purpose Progression: Understanding Your "Why" - Dec 20
 https://www.ticketweb.ca/event/chixmas-ii-cxidiggit-bos-bar-stage-tickets/15075513  # Tickets for CHIXMAS II - CXIDIGGIT X RAMBLIN AMBASSADORS X TRASHED AMBULANCE - Dec 22
 https://www.ticketweb.ca/event/playhouse-pres-no-thanks-boxing-celebrities-nightclub-tickets/14368964  # Tickets for Playhouse Pres: No Thanks (Boxing Day Bash) - Dec 27
