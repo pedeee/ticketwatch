@@ -1,35 +1,22 @@
 {
   "https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913": {
     "title": "Tickets for Michael Smoak - The Purpose Progression: Understanding Your \"Why\"",
-    "price": 47.64,
+    "price": null,
     "price_range": null,
-    "soldout": false,
+    "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": false,
-    "sold_out_banner": false,
+    "sold_out_banner": true,
     "event_dt": "2026-12-20T02:30:00+00:00",
-    "ticket_type": "Dress Circle \u2013 ADV",
-    "available_ticket_types": [
-      "Dress Circle \u2013 ADV"
-    ],
-    "tickets": [
-      {
-        "label": "Dress Circle \u2013 ADV",
-        "section": "Dress Circle",
-        "tier": "ADV",
-        "price": 47.64,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
+    "ticket_type": null,
+    "available_ticket_types": [],
+    "tickets": [],
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 47.64,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004": {
     "title": "Tickets for Eluveitie w/ NiNi & Illumishade",
@@ -959,13 +946,23 @@
         "tier": "ADV",
         "price": 55.62,
         "soldout": false,
-        "selectable": 4,
+        "selectable": 3,
         "configured_max": 4,
         "availability": "L"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "Balcony \u2013 ADV",
+        "selectable": 3,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 1,
+        "stepper_max": 3
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 44.57,
     "price_source": "page_data"
