@@ -414,7 +414,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384": {
-    "title": "Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026",
+    "title": "Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026 - LOW TICKETS",
     "price": 27.21,
     "price_range": null,
     "soldout": false,
@@ -436,7 +436,27 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 10,
-        "availability": "M"
+        "availability": "L"
+      },
+      {
+        "label": "General Admission \u2013 GA2",
+        "section": "General Admission",
+        "tier": "GA2",
+        "price": 19.57,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 10,
+        "availability": "L"
+      },
+      {
+        "label": "General Admission \u2013 GA3",
+        "section": "General Admission",
+        "tier": "GA3",
+        "price": 24.13,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 10,
+        "availability": "L"
       },
       {
         "label": "General Admission \u2013 GA4",
@@ -446,7 +466,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "M"
+        "availability": "L"
       }
     ],
     "purchase_limit": 10,
@@ -828,36 +848,6 @@
     "ticket_data_ok": true,
     "legacy_price": 40.23,
     "price_source": "page_data"
-  },
-  "https://www.ticketweb.ca/event/malefaction-withdrawal-every-sidestage-tickets/14429574": {
-    "title": "Tickets for Malefaction",
-    "price": null,
-    "price_range": null,
-    "soldout": true,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": true,
-    "event_dt": "2026-12-20T01:30:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
-    "tickets": [
-      {
-        "label": "General Admission - Standing Only",
-        "section": "General Admission - Standing Only",
-        "tier": null,
-        "price": null,
-        "soldout": true,
-        "selectable": null,
-        "configured_max": null,
-        "availability": "U"
-      }
-    ],
-    "purchase_limit": 8,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": null,
-    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/stacked-pres-taiki-nulight-full-commonwealth-bar-stage-tickets/14434314": {
     "title": "Tickets for Stacked Pres: Taiki Nulight: Full Circle Tour",
