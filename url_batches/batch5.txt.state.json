@@ -927,7 +927,7 @@
         "tier": "ADV",
         "price": 55.62,
         "soldout": false,
-        "selectable": 3,
+        "selectable": 1,
         "configured_max": 4,
         "availability": "L"
       }
@@ -936,12 +936,12 @@
     "limit_alerts": [
       {
         "ticket": "Balcony \u2013 ADV",
-        "selectable": 3,
+        "selectable": 1,
         "page_limit": 4,
         "configured_max": 4,
         "reason": "low_stock",
         "position": 1,
-        "stepper_max": 3
+        "stepper_max": 1
       }
     ],
     "ticket_data_ok": true,
