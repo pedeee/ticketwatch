@@ -2,8 +2,6 @@
 # Format: URL  # Event Name - Date
 
 # === December 2026 ===
-https://www.ticketweb.ca/event/the-emo-nightmare-before-christmas-the-park-theatre-tickets/14414384  # Tickets for The Emo Nightmare Before Christmas Winnipeg at Park Theatre w/ DJ Liam Cormier - Dec 19 2026 - LOW TICKETS - Dec 20
-https://www.ticketweb.ca/event/pikete-bell-the-pearl-tickets/15087753  # Tickets for PIKETE BELL - Dec 20
 https://www.ticketweb.ca/event/jingle-mingle-christmas-eve-celebrities-nightclub-tickets/15089383  # Tickets for Jingle & Mingle: Christmas Eve Party - Dec 25
 https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436364  # Tickets for Best of 2010's at Wya? Saturdays - Dec 27
 https://www.ticketweb.ca/event/buck-shiddy-tunes-presents-mitch-the-buckingham-tickets/14452544  # Tickets for Buck Shiddy Tunes Presents: Mitch Davis, Jeremy Witten with Band and Dylan Ella - Dec 28

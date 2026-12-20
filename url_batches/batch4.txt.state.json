@@ -373,25 +373,6 @@
     "legacy_price": null,
     "price_source": "legacy"
   },
-  "https://www.ticketweb.ca/event/playhouse-pres-laszewo-celebrities-nightclub-tickets/14305174": {
-    "title": "Tickets for Playhouse Pres: Laszewo",
-    "price": null,
-    "price_range": null,
-    "soldout": true,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": true,
-    "event_dt": "2026-12-20T05:00:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
-    "tickets": [],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": null,
-    "price_source": "legacy"
-  },
   "https://www.ticketweb.ca/event/bill-callahan-w-faith-healer-mcdougall-united-church-tickets/14372124": {
     "title": "Tickets for Bill Callahan w/ Faith Healer (solo) - Winterruption YEG 2027",
     "price": 55.89,
@@ -1556,49 +1537,6 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 34.36,
-    "price_source": "page_data"
-  },
-  "https://www.ticketweb.ca/event/kevin-shiu-open-to-close-village-studios-tickets/14445244": {
-    "title": "Tickets for Kevin Shiu (Open to Close Set)",
-    "price": 27.21,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-20T06:00:00+00:00",
-    "ticket_type": "Free RSVP Before Midnight \u2013 Free til Midnight",
-    "available_ticket_types": [
-      "Free RSVP Before Midnight \u2013 Free til Midnight",
-      "Access All Night \u2013 ADV"
-    ],
-    "tickets": [
-      {
-        "label": "Free RSVP Before Midnight \u2013 Free til Midnight",
-        "section": "Free RSVP Before Midnight",
-        "tier": "Free til Midnight",
-        "price": 0.0,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      },
-      {
-        "label": "Access All Night \u2013 ADV",
-        "section": "Access All Night",
-        "tier": "ADV",
-        "price": 27.21,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "H"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 0.0,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/stacked-pres-twofaced-commonundrgrnd-tickets/14451324": {

@@ -50,38 +50,6 @@
     "legacy_price": null,
     "price_source": "legacy"
   },
-  "https://www.ticketweb.ca/event/ac-slater-common-saturdays-commonwealth-bar-stage-tickets/15035403": {
-    "title": "Tickets for AC Slater @ Common Saturdays",
-    "price": 52.25,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-20T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 2",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 2",
-        "section": "General Admission",
-        "tier": "Tier 2",
-        "price": 52.25,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 52.25,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/games-we-play-i-wish-the-pearl-tickets/14244084": {
     "title": "Tickets for Games We Play \"I Wish I Never Quit\" US Tour",
     "price": 40.23,

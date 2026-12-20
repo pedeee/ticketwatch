@@ -1,12 +1,7 @@
 {
-  "monitored_count": 48,
+  "monitored_count": 46,
   "failed_count": 0,
   "sold_out_events": [
-    {
-      "url": "https://www.ticketweb.ca/event/playhouse-pres-laszewo-celebrities-nightclub-tickets/14305174",
-      "title": "Tickets for Playhouse Pres: Laszewo",
-      "event_dt": "2026-12-20T05:00:00+00:00"
-    },
     {
       "url": "https://www.ticketweb.ca/event/blue-hawaii-commonundrgrnd-tickets/14370754",
       "title": "Tickets for Blue Hawaii",

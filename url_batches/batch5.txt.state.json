@@ -1,23 +1,4 @@
 {
-  "https://www.ticketweb.ca/event/michael-smoak-the-hollywood-theatre-tickets/14967913": {
-    "title": "Tickets for Michael Smoak - The Purpose Progression: Understanding Your \"Why\"",
-    "price": null,
-    "price_range": null,
-    "soldout": true,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": true,
-    "event_dt": "2026-12-20T02:30:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
-    "tickets": [],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": null,
-    "price_source": "legacy"
-  },
   "https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004": {
     "title": "Tickets for Eluveitie w/ NiNi & Illumishade",
     "price": 54.94,
