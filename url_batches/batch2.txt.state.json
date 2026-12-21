@@ -1142,7 +1142,7 @@
   },
   "https://www.ticketweb.ca/event/commonundrgrnd-pres-midnight-cabaret-commonundrgrnd-tickets/15066143": {
     "title": "Tickets for Common/UNDRGRND Pres. Midnight Cabaret - NYE Celebration",
-    "price": 64.15,
+    "price": 51.84,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1150,11 +1150,22 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T03:00:00+00:00",
-    "ticket_type": "General Admission + Skip The Line",
+    "ticket_type": "General Admission",
     "available_ticket_types": [
+      "General Admission",
       "General Admission + Skip The Line"
     ],
     "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 51.84,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
+      },
       {
         "label": "General Admission + Skip The Line",
         "section": "General Admission + Skip The Line",
@@ -1169,7 +1180,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 64.15,
+    "legacy_price": 51.84,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/commonwealth-pres-nye-in-ibiza-commonwealth-bar-stage-tickets/15066113": {
