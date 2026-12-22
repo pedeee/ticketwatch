@@ -1526,7 +1526,7 @@
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 8,
@@ -1535,41 +1535,9 @@
     "legacy_price": 43.1,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/chixmas-ii-cxidiggit-bos-bar-stage-tickets/15075513": {
-    "title": "Tickets for CHIXMAS II - CXIDIGGIT X RAMBLIN AMBASSADORS X TRASHED AMBULANCE",
-    "price": 27.69,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-22T01:15:00+00:00",
-    "ticket_type": "General Admission (All Ages)",
-    "available_ticket_types": [
-      "General Admission (All Ages)"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission (All Ages)",
-        "section": "General Admission (All Ages)",
-        "tier": "General Admission (All Ages)",
-        "price": 27.69,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 8,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 27.69,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773": {
     "title": "Tickets for IN THIS BIH' 2027 CELEBS NYE",
-    "price": 66.15,
+    "price": 72.31,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1577,9 +1545,9 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 7",
+    "ticket_type": "General Admission \u2013 Tier 8",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 7",
+      "General Admission \u2013 Tier 8",
       "General Admission - After 1AM \u2013 After 1AM Entry"
     ],
     "tickets": [
@@ -1588,6 +1556,16 @@
         "section": "General Admission",
         "tier": "Tier 7",
         "price": 66.15,
+        "soldout": true,
+        "selectable": 0,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 Tier 8",
+        "section": "General Admission",
+        "tier": "Tier 8",
+        "price": 72.31,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,

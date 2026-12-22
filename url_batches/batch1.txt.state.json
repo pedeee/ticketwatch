@@ -149,45 +149,33 @@
   },
   "https://www.ticketweb.ca/event/chad-van-gaalen-w-christo-ckua-tickets/14373524": {
     "title": "Tickets for Chad Van Gaalen w/ Christo Graham & Nisha Patel - Winterruption YEG 2027",
-    "price": 40.55,
+    "price": null,
     "price_range": null,
-    "soldout": false,
+    "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": false,
-    "sold_out_banner": false,
+    "sold_out_banner": true,
     "event_dt": "2027-01-24T02:20:00+00:00",
-    "ticket_type": "General Admission",
-    "available_ticket_types": [
-      "General Admission"
-    ],
+    "ticket_type": null,
+    "available_ticket_types": [],
     "tickets": [
       {
         "label": "General Admission",
         "section": "General Admission",
-        "tier": "General Admission",
-        "price": 40.55,
-        "soldout": false,
-        "selectable": 1,
-        "configured_max": 10,
-        "availability": "L"
+        "tier": null,
+        "price": null,
+        "soldout": true,
+        "selectable": null,
+        "configured_max": null,
+        "availability": "U"
       }
     ],
     "purchase_limit": 10,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission",
-        "selectable": 1,
-        "page_limit": 10,
-        "configured_max": 10,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 1
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 40.55,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/scenic-route-to-alaska-w-cask-barrel-tickets/14372084": {
     "title": "Tickets for Scenic Route to Alaska w/ Alexandria Maillot & Vailhalen - Winterruption YEG 2027 LATE NIGHT LOUNGE",
