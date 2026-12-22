@@ -1559,7 +1559,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       },
       {
         "label": "General Admission \u2013 Tier 8",
@@ -1569,7 +1569,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       },
       {
         "label": "General Admission - After 1AM \u2013 After 1AM Entry",
