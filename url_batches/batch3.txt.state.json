@@ -1425,25 +1425,6 @@
     "legacy_price": 44.05,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/real-love-holidays-celebrities-nightclub-tickets/15075593": {
-    "title": "Tickets for Real Love Holidays",
-    "price": null,
-    "price_range": null,
-    "soldout": true,
-    "cancelled": false,
-    "terminated": true,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-22T05:00:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
-    "tickets": [],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": null,
-    "price_source": "legacy"
-  },
   "https://www.ticketweb.ca/event/stacked-pres-tynan-village-studios-tickets/14441064": {
     "title": "Tickets for Stacked Pres: Tynan",
     "price": 34.36,
