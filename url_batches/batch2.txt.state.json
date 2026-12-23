@@ -1207,12 +1207,22 @@
         "selectable": 4,
         "configured_max": 4,
         "availability": "M"
+      },
+      {
+        "label": "Admission + Skip The Line",
+        "section": "Admission + Skip The Line",
+        "tier": null,
+        "price": null,
+        "soldout": true,
+        "selectable": null,
+        "configured_max": null,
+        "availability": "U"
       }
     ],
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 64.15,
+    "legacy_price": 11.65,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/peel-off-bump-n-rind-the-pearl-tickets/15066053": {

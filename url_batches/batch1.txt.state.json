@@ -435,7 +435,7 @@
   },
   "https://www.ticketweb.ca/event/1tbsp-hollywood-theatre-tickets/14413994": {
     "title": "Tickets for 1tbsp",
-    "price": 42.78,
+    "price": 48.68,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -443,16 +443,16 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-02-28T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 1",
+    "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 1"
+      "General Admission \u2013 Tier 2"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 Tier 1",
+        "label": "General Admission \u2013 Tier 2",
         "section": "General Admission",
-        "tier": "Tier 1",
-        "price": 42.78,
+        "tier": "Tier 2",
+        "price": 48.68,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
@@ -462,7 +462,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 42.78,
+    "legacy_price": 48.68,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/badlands-music-festival-with-fisher-badlands-tent-tickets/14435964": {
