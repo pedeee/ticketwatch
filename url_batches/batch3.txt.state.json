@@ -116,13 +116,23 @@
         "tier": "Tier 1",
         "price": 34.36,
         "soldout": false,
-        "selectable": 4,
+        "selectable": 3,
         "configured_max": 4,
         "availability": "M"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission \u2013 Tier 1",
+        "selectable": 3,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 3
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 34.36,
     "price_source": "page_data"
@@ -1661,7 +1671,7 @@
         "tier": "Free RSVP Before 10:30 PM",
         "price": 0.0,
         "soldout": false,
-        "selectable": 8,
+        "selectable": 5,
         "configured_max": 8,
         "availability": "L"
       },
@@ -1687,7 +1697,17 @@
       }
     ],
     "purchase_limit": 8,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "Free RSVP Before 10:30 PM",
+        "selectable": 5,
+        "page_limit": 8,
+        "configured_max": 8,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 5
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 0.0,
     "price_source": "page_data"
