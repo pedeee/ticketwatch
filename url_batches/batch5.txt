@@ -63,3 +63,9 @@ https://www.ticketweb.ca/event/ruzz-guitars-blues-revue-sidestage-tickets/151135
 # === July 2027 ===
 https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104  # Tickets for Badlands Music Festival - OUTLAW PASS 2027 - Jul 09
 https://www.ticketweb.ca/event/badlands-music-festival-with-disco-badlands-tent-tickets/15078683  # Tickets for Badlands Music Festival With Disco Lines - Jul 10
+
+# === Added Dec 24 (sorted on next scan) ===
+https://www.ticketweb.ca/event/carnifex-north-american-the-starlite-room-tickets/15091023
+https://www.ticketweb.ca/event/first-dance-vancouver-the-pearl-tickets/15119723
+https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123523
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123503

@@ -62,3 +62,8 @@ https://www.ticketweb.ca/event/authority-zero-belvedere-the-the-park-theatre-tic
 https://www.ticketweb.ca/event/ty-segall-the-park-theatre-tickets/14442164  # Tickets for Ty Segall - Jun 03
 https://www.ticketweb.ca/event/bodyjar-w-guests-tba-modern-love-tickets/14446044  # Tickets for Bodyjar w/ Guests TBA - Jun 04
 https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-park-theatre-tickets/15088613  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 19
+
+# === Added Dec 24 (sorted on next scan) ===
+https://www.ticketweb.ca/event/all-them-witches-with-color-the-palace-theatre-tickets/15090553
+https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123483
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123543
