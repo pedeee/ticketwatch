@@ -15,6 +15,7 @@ https://www.ticketweb.ca/event/parlor-greens-w-aladean-kheroufi-rocky-mountain-i
 https://www.ticketweb.ca/event/deadbolt-w-confusionaires-double-suede-the-starlite-room-tickets/14371914  # Tickets for Deadbolt w/ Confusionaires, Double Suede & Sawbones - Winterruption YEG 2027 - Jan 23
 https://www.ticketweb.ca/event/bar-jay-bar-w-dani-rocky-mountain-icehouse-tickets/14372984  # Tickets for Bar Jay Bar w/ Dani-Rae Clark & The Western Thistles - Winterruption YEG 2027/ Tear in Your Beer presents - Jan 23
 https://www.ticketweb.ca/event/jacques-greene-jg-fortune-sound-club-tickets/14411374  # Tickets for Jacques Greene - jg Tour - Jan 23
+https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123483  # Tickets for FOR REAL FRIDAYS: r4p&b - Jan 23
 https://www.ticketweb.ca/event/tara-clerkin-trio-the-fox-cabaret-tickets/14345384  # Tickets for Tara Clerkin Trio - Jan 24
 https://www.ticketweb.ca/event/brooke-lynn-hytes-with-miss-evolution-wonderlounge-tickets/14373714  # Tickets for Brooke Lynn Hytes with Miss Michaels, Karly Klimax, Orpheus, Onika Xtravaganza - WYEG 2027 - Jan 24
 https://www.ticketweb.ca/event/cola-w-gizmo-void-double-dragon-tickets/14373484  # Tickets for Cola w/ Gizmo & Void Comp - Winterruption YEG 2027 - Jan 24
@@ -27,6 +28,7 @@ https://www.ticketweb.ca/event/playhouse-pres-tobiahs-celebrities-nightclub-tick
 https://www.ticketweb.ca/event/shrek-rave-the-pearl-tickets/14434274  # Tickets for Shrek Rave - Feb 07
 https://www.ticketweb.ca/event/blade-rave-the-pearl-tickets/15046233  # Tickets for Blade Rave - Feb 13
 https://www.ticketweb.ca/event/stacked-pres-tynan-village-studios-tickets/14441064  # Tickets for Stacked Pres: Tynan - Feb 13
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123543  # Tickets for FOR REAL FRIDAYS - Feb 13
 https://www.ticketweb.ca/event/mose-with-andy-fischer-price-the-pearl-tickets/15072193  # Tickets for Mose with Andy-Fischer-Price - Feb 14
 https://www.ticketweb.ca/event/mariel-buckley-her-band-bos-bar-stage-tickets/14363664  # Tickets for MARIEL BUCKLEY & HER BAND  w. WYATT C. LOUIS I STRANGE TRIP AHEAD TOUR - Feb 16
 https://www.ticketweb.ca/event/-at-band-wendy-eisenberg-the-fox-cabaret-tickets/14289134  # Tickets for @ (at band), Wendy Eisenberg - Feb 21
@@ -46,6 +48,7 @@ https://www.ticketweb.ca/event/death-from-above-1979-bos-bar-stage-tickets/14325
 
 # === April 2027 ===
 https://www.ticketweb.ca/event/thao-show-me-the-fox-cabaret-tickets/14330604  # Tickets for THAO - "SHOW ME" TOUR, V.V. Lightbody - Apr 02
+https://www.ticketweb.ca/event/all-them-witches-with-color-the-palace-theatre-tickets/15090553  # Tickets for All Them Witches with Color Green - Apr 04
 https://www.ticketweb.ca/event/radio-free-alice-with-special-the-american-tickets/14434064  # Tickets for Radio Free Alice with Special Guests - Apr 05
 https://www.ticketweb.ca/event/boy-golden-i-good-goddamn-bos-bar-stage-tickets/15072593  # Tickets for BOY GOLDEN I GOOD GODDAMN ANOTHER TOUR - Apr 17
 https://www.ticketweb.ca/event/haywire-the-pearl-tickets/15053113  # Tickets for HAYWIRE - Apr 30
@@ -62,8 +65,3 @@ https://www.ticketweb.ca/event/authority-zero-belvedere-the-the-park-theatre-tic
 https://www.ticketweb.ca/event/ty-segall-the-park-theatre-tickets/14442164  # Tickets for Ty Segall - Jun 03
 https://www.ticketweb.ca/event/bodyjar-w-guests-tba-modern-love-tickets/14446044  # Tickets for Bodyjar w/ Guests TBA - Jun 04
 https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-park-theatre-tickets/15088613  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 19
-
-# === Added Dec 24 (sorted on next scan) ===
-https://www.ticketweb.ca/event/all-them-witches-with-color-the-palace-theatre-tickets/15090553
-https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123483
-https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123543

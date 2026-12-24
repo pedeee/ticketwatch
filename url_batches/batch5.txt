@@ -8,6 +8,7 @@ https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/1445
 # === January 2027 ===
 https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773  # Tickets for IN THIS BIH' 2027 CELEBS NYE - Jan 01
 https://www.ticketweb.ca/event/playhouse-pres-brandon-celebrities-nightclub-tickets/14420204  # Tickets for Playhouse Pres: BRANDON - Jan 03
+https://www.ticketweb.ca/event/first-dance-vancouver-the-pearl-tickets/15119723  # Tickets for First Dance Vancouver - Jan 03
 https://www.ticketweb.ca/event/samus-battle-of-the-bands-the-starlite-room-tickets/14415654  # Tickets for SAMU's Battle of the Bands feat: Allura Red, Kristen Elin, Pails/Buckets, Petrichord, and Scene 17 - Jan 09
 https://www.ticketweb.ca/event/blue-hawaii-village-studios-tickets/14370744  # Tickets for Blue Hawaii - Jan 17
 https://www.ticketweb.ca/event/queer-coded-pres-crush-club-celebrities-nightclub-tickets/14451274  # Tickets for Playhouse x Queer Coded Pres: Crush Club (Free RSVP) - Jan 17
@@ -19,6 +20,7 @@ https://www.ticketweb.ca/event/rdso-presents-feel-bos-bar-stage-tickets/14439064
 https://www.ticketweb.ca/event/nadja-w-the-nausea-the-starlite-room-tickets/14372034  # Tickets for Nadja w/ The Nausea & Old Mound - Winterruption YEG 2027 - Jan 23
 https://www.ticketweb.ca/event/shout-out-out-out-out-the-starlite-room-tickets/14373334  # Tickets for Shout Out Out Out Out w/ Slash Need & Mox Jet - Winterruption YEG 2027 - Jan 23
 https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436384  # Tickets for Wya? Saturdays - Jan 24
+https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123523  # Tickets for FOR REAL FRIDAYS: r4p&b - Jan 30
 
 # === February 2027 ===
 https://www.ticketweb.ca/event/galdive-rumgold-a-friend-the-pearl-tickets/14412504  # Tickets for galdive & rum.gold: A Friend Tour - Feb 02
@@ -33,6 +35,7 @@ https://www.ticketweb.ca/event/brandon-common-saturdays-commonwealth-bar-stage-t
 https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-starlite-room-tickets/14314004  # Tickets for Eluveitie w/ NiNi & Illumishade - Feb 24
 https://www.ticketweb.ca/event/the-harbour-tour-modern-love-tickets/14404634  # Tickets for The Harbour Tour - Jon Bryant - Feb 27
 https://www.ticketweb.ca/event/lovefoxy-village-studios-tickets/15073213  # Tickets for LOVEFOXY - Feb 27
+https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123503  # Tickets for FOR REAL FRIDAYS - Feb 27
 https://www.ticketweb.ca/event/beast-in-black-north-american-the-pearl-tickets/14402354  # Tickets for Beast In Black: North American Tour 2027 w/ Gloryhammer - Feb 28
 
 # === March 2027 ===
@@ -52,6 +55,7 @@ https://www.ticketweb.ca/event/trans-canada-highwaymen-i-bos-bos-bar-stage-ticke
 https://www.ticketweb.ca/event/haywire-w-bton-arm-the-exchange-tickets/15054273  # Tickets for HAYWIRE w/ BÉTON ARMÉ & Guests - Apr 24
 
 # === May 2027 ===
+https://www.ticketweb.ca/event/carnifex-north-american-the-starlite-room-tickets/15091023  # Tickets for CARNIFEX - NORTH AMERICAN MISERY TOUR - May 01
 https://www.ticketweb.ca/event/too-many-zooz-audio-lipstick-the-pearl-tickets/14330324  # Tickets for Too Many Zooz: Audio Lipstick Tour - May 16
 https://www.ticketweb.ca/event/uncle-strut-presents-until-the-the-starlite-room-tickets/14451574  # Tickets for Uncle Strut presents: Until The Sun Comes Up Tour - May 29
 
@@ -63,9 +67,3 @@ https://www.ticketweb.ca/event/ruzz-guitars-blues-revue-sidestage-tickets/151135
 # === July 2027 ===
 https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104  # Tickets for Badlands Music Festival - OUTLAW PASS 2027 - Jul 09
 https://www.ticketweb.ca/event/badlands-music-festival-with-disco-badlands-tent-tickets/15078683  # Tickets for Badlands Music Festival With Disco Lines - Jul 10
-
-# === Added Dec 24 (sorted on next scan) ===
-https://www.ticketweb.ca/event/carnifex-north-american-the-starlite-room-tickets/15091023
-https://www.ticketweb.ca/event/first-dance-vancouver-the-pearl-tickets/15119723
-https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123523
-https://www.ticketweb.ca/event/for-real-fridays-celebrities-nightclub-tickets/15123503
