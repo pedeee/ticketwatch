@@ -747,38 +747,6 @@
     "legacy_price": 44.57,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/for-real-fridays-holid4ys-celebrities-nightclub-tickets/14447654": {
-    "title": "Tickets for FOR REAL FRIDAYS: HOLID4YS",
-    "price": 21.31,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-24T05:00:00+00:00",
-    "ticket_type": "General Admission - All Night Entry \u2013 Tier 1",
-    "available_ticket_types": [
-      "General Admission - All Night Entry \u2013 Tier 1"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission - All Night Entry \u2013 Tier 1",
-        "section": "General Admission - All Night Entry",
-        "tier": "Tier 1",
-        "price": 21.31,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "H"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 21.31,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-studio-919-previously-known-as-tickets/14413014": {
     "title": "Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM",
     "price": 44.61,
@@ -1498,7 +1466,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 10,

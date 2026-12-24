@@ -1,9 +1,6 @@
 # Ticketwatch URLs - Automatically sorted by event date
 # Format: URL  # Event Name - Date
 
-# === December 2026 ===
-https://www.ticketweb.ca/event/for-real-fridays-holid4ys-celebrities-nightclub-tickets/14447654  # Tickets for FOR REAL FRIDAYS: HOLID4YS - Dec 24
-
 # === January 2027 ===
 https://www.ticketweb.ca/event/psycho-holiday-with-phantom-killing-sidestage-tickets/14449374  # Tickets for Psycho Holiday with Phantom Killing - Jan 03
 https://www.ticketweb.ca/event/shawn-chidiac-the-laugh-shop-tickets/14360704  # Tickets for Shawn Chidiac - Jan 13

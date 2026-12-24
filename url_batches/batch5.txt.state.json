@@ -1003,7 +1003,7 @@
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 8,
@@ -1537,7 +1537,7 @@
   },
   "https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773": {
     "title": "Tickets for IN THIS BIH' 2027 CELEBS NYE",
-    "price": 84.62,
+    "price": 31.85,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1545,32 +1545,11 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 8",
+    "ticket_type": "General Admission - After 1AM \u2013 After 1AM Entry",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 8",
       "General Admission - After 1AM \u2013 After 1AM Entry"
     ],
     "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 7",
-        "section": "General Admission",
-        "tier": "Tier 7",
-        "price": 66.15,
-        "soldout": true,
-        "selectable": 0,
-        "configured_max": 4,
-        "availability": "L"
-      },
-      {
-        "label": "General Admission \u2013 Tier 8",
-        "section": "General Admission",
-        "tier": "Tier 8",
-        "price": 84.62,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "General Admission - After 1AM \u2013 After 1AM Entry",
         "section": "General Admission - After 1AM",
