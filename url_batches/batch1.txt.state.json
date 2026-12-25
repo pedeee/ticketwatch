@@ -1555,48 +1555,6 @@
     "legacy_price": 34.36,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/jingle-mingle-christmas-eve-celebrities-nightclub-tickets/15089383": {
-    "title": "Tickets for Jingle & Mingle: Christmas Eve Party",
-    "price": 28.21,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-25T05:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 2",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 1",
-        "section": "General Admission",
-        "tier": "Tier 1",
-        "price": 24.52,
-        "soldout": true,
-        "selectable": 0,
-        "configured_max": 4,
-        "availability": "M"
-      },
-      {
-        "label": "General Admission \u2013 Tier 2",
-        "section": "General Admission",
-        "tier": "Tier 2",
-        "price": 28.21,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 16.88,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/somewhere-special-fortune-sound-club-tickets/15056113": {
     "title": "Tickets for Somewhere Special",
     "price": 34.36,
