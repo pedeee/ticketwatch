@@ -67,3 +67,6 @@ https://www.ticketweb.ca/event/ruzz-guitars-blues-revue-sidestage-tickets/151135
 # === July 2027 ===
 https://www.ticketweb.ca/event/badlands-music-festival-badlands-tent-tickets/14357104  # Tickets for Badlands Music Festival - OUTLAW PASS 2027 - Jul 09
 https://www.ticketweb.ca/event/badlands-music-festival-with-disco-badlands-tent-tickets/15078683  # Tickets for Badlands Music Festival With Disco Lines - Jul 10
+
+# === Added Dec 25 (sorted on next scan) ===
+https://www.ticketweb.ca/event/pete-bas-at-the-the-park-theatre-tickets/15102963

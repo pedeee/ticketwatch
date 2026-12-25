@@ -69,3 +69,6 @@ https://www.ticketweb.ca/event/badlands-music-festival-with-sammy-badlands-tent-
 
 # === Events without dates ===
 https://www.ticketweb.ca/event/jkyl-hyde-pawn-shop-live-formally-known-tickets/14313724  # TicketWeb - No date found
+
+# === Added Dec 25 (sorted on next scan) ===
+https://www.ticketweb.ca/event/stacked-pres-conducta-common-commonwealth-bar-stage-tickets/15124183
