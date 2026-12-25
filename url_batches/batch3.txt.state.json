@@ -383,7 +383,7 @@
         "tier": "VIP meet and greet and priority seating - 8PM",
         "price": 84.5,
         "soldout": false,
-        "selectable": 9,
+        "selectable": 7,
         "configured_max": 10,
         "availability": "M"
       },
@@ -402,12 +402,12 @@
     "limit_alerts": [
       {
         "ticket": "VIP meet and greet and priority seating - 8PM",
-        "selectable": 9,
+        "selectable": 7,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 1,
-        "stepper_max": 9
+        "stepper_max": 7
       }
     ],
     "ticket_data_ok": true,
@@ -1796,6 +1796,38 @@
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 0.0,
+    "price_source": "page_data"
+  },
+  "https://www.ticketweb.ca/event/unto-others-w-pallbearer-the-starlite-room-tickets/15117753": {
+    "title": "Tickets for UNTO OTHERS w/ Pallbearer & Wayfarer",
+    "price": 44.69,
+    "price_range": null,
+    "soldout": false,
+    "cancelled": false,
+    "terminated": false,
+    "presale": false,
+    "sold_out_banner": false,
+    "event_dt": "2027-05-13T00:00:00+00:00",
+    "ticket_type": "General Admission",
+    "available_ticket_types": [
+      "General Admission"
+    ],
+    "tickets": [
+      {
+        "label": "General Admission",
+        "section": "General Admission",
+        "tier": "General Admission",
+        "price": 44.69,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      }
+    ],
+    "purchase_limit": 8,
+    "limit_alerts": [],
+    "ticket_data_ok": true,
+    "legacy_price": 44.69,
     "price_source": "page_data"
   }
 }

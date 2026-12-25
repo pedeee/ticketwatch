@@ -35,6 +35,7 @@ https://www.ticketweb.ca/event/eluveitie-w-nini-illumishade-the-arrowhead-ticket
 https://www.ticketweb.ca/event/strongboi-the-fall-hollywood-theatre-tickets/14970893  # Tickets for strongboi headline tour 2027, Salami Rose Joe Louis - Mar 05
 https://www.ticketweb.ca/event/matt-andersen-i-the-hammer-bos-bar-stage-tickets/14335104  # Tickets for MATT ANDERSEN I THE HAMMER & THE ROSE TOUR - Mar 08
 https://www.ticketweb.ca/event/emily-mcdonald-rewire-hollywood-theatre-tickets/14409294  # Tickets for Emily McDonald - Rewire Your Brain 2027 Tour - Mar 23
+https://www.ticketweb.ca/event/pete-bas-at-studio-studio-919-previously-known-as-tickets/15103033  # Tickets for Pete & Bas at Studio 919 - Mar 23
 https://www.ticketweb.ca/event/young-franco-aprs-aprs-tickets/15096003  # Tickets for Young Franco - Mar 27
 https://www.ticketweb.ca/event/stacked-pres-twofaced-commonundrgrnd-tickets/14451324  # Tickets for Stacked Pres: TWOFACED - Mar 28
 https://www.ticketweb.ca/event/pete-bas-w-special-the-starlite-room-tickets/15103293  # Tickets for Pete & Bas w/ Special Guests - Mar 29
@@ -63,6 +64,3 @@ https://www.ticketweb.ca/event/ty-segall-louis-pub-tickets/14442144  # Tickets f
 https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-studio-919-previously-known-as-tickets/14413014  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 12
 https://www.ticketweb.ca/event/jessi-cruickshank-djs-evening-club-the-pearl-tickets/14412894  # Tickets for Jessi Cruickshank DJ's: Evening Club - A Dance Party - 7-10 PM - Jun 13
 https://www.ticketweb.ca/event/marsh-commonwealth-bar-stage-tickets/14451204  # Tickets for Marsh - Jun 20
-
-# === Added Dec 25 (sorted on next scan) ===
-https://www.ticketweb.ca/event/pete-bas-at-studio-studio-919-previously-known-as-tickets/15103033
