@@ -1578,7 +1578,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 Tier 2",
@@ -1588,7 +1588,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
