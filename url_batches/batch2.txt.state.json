@@ -630,7 +630,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 Tier 2",
@@ -640,7 +640,7 @@
         "soldout": true,
         "selectable": 0,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 Tier 3",
@@ -650,7 +650,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 Tier 4",
@@ -660,7 +660,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "General Admission \u2013 Tier 5",
@@ -670,7 +670,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
@@ -1203,7 +1203,7 @@
         "tier": "General Admission",
         "price": 64.15,
         "soldout": false,
-        "selectable": 4,
+        "selectable": 2,
         "configured_max": 4,
         "availability": "L"
       },
@@ -1219,7 +1219,17 @@
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission",
+        "selectable": 2,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 2
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 11.65,
     "price_source": "page_data"
