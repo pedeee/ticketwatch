@@ -689,23 +689,12 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-03T05:00:00+00:00",
-    "ticket_type": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
+    "ticket_type": "All Night Entry \u2013 General Admission - All Night Entry",
     "available_ticket_types": [
-      "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
       "All Night Entry \u2013 General Admission - All Night Entry",
       "All Night Entry \u2013 Fast Lane + Stage Access"
     ],
     "tickets": [
-      {
-        "label": "Free RSVP Before 11:00 PM \u2013 Free Before 11PM",
-        "section": "Free RSVP Before 11:00 PM",
-        "tier": "Free Before 11PM",
-        "price": 0.0,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "All Night Entry \u2013 General Admission - All Night Entry",
         "section": "All Night Entry",
@@ -730,7 +719,7 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 0.0,
+    "legacy_price": 18.87,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436454": {
@@ -1184,29 +1173,17 @@
   },
   "https://www.ticketweb.ca/event/commonwealth-pres-nye-in-ibiza-commonwealth-bar-stage-tickets/15066113": {
     "title": "Tickets for Commonwealth Pres. NYE In Ibiza",
-    "price": 64.15,
+    "price": null,
     "price_range": null,
-    "soldout": false,
+    "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T03:00:00+00:00",
-    "ticket_type": "General Admission",
-    "available_ticket_types": [
-      "General Admission"
-    ],
+    "ticket_type": null,
+    "available_ticket_types": [],
     "tickets": [
-      {
-        "label": "General Admission",
-        "section": "General Admission",
-        "tier": "General Admission",
-        "price": 64.15,
-        "soldout": false,
-        "selectable": 2,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "Admission + Skip The Line",
         "section": "Admission + Skip The Line",
@@ -1219,20 +1196,10 @@
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission",
-        "selectable": 2,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 2
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 11.65,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/peel-off-bump-n-rind-the-pearl-tickets/15066053": {
     "title": "Tickets for PEEL OFF: Bump 'n' Rind",
