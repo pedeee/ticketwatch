@@ -1599,7 +1599,7 @@
   },
   "https://www.ticketweb.ca/event/wackydoodle-dance-party-for-kids-the-park-theatre-tickets/15105873": {
     "title": "Tickets for Wackydoodle Dance Party for Kids",
-    "price": 8.89,
+    "price": 12.17,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1607,49 +1607,49 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T18:30:00+00:00",
-    "ticket_type": "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
+    "ticket_type": "Kids 2 and Under Are Free - No Ticket Required",
     "available_ticket_types": [
-      "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
-      "Early Bird Tickets - Standing & Dancing \u2013 3 Pack (3 tickets)",
-      "Early Bird Tickets - Standing & Dancing \u2013 4 Pack",
-      "Kids 2 and Under Are Free - No Ticket Required"
+      "Kids 2 and Under Are Free - No Ticket Required",
+      "Standing & Danicing Tickets \u2013 Single Tickets",
+      "Standing & Danicing Tickets \u2013 3 pack (3 tickets)",
+      "Standing & Danicing Tickets \u2013 4 pack (4 tickets)"
     ],
     "tickets": [
-      {
-        "label": "Early Bird Tickets - Standing & Dancing \u2013 Single Ticket",
-        "section": "Early Bird  Tickets - Standing & Dancing",
-        "tier": "Single Ticket",
-        "price": 8.89,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "M"
-      },
-      {
-        "label": "Early Bird Tickets - Standing & Dancing \u2013 3 Pack (3 tickets)",
-        "section": "Early Bird  Tickets - Standing & Dancing",
-        "tier": "3 Pack (3 tickets) ",
-        "price": 23.09,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "M"
-      },
-      {
-        "label": "Early Bird Tickets - Standing & Dancing \u2013 4 Pack",
-        "section": "Early Bird  Tickets - Standing & Dancing",
-        "tier": "4 Pack",
-        "price": 28.55,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "M"
-      },
       {
         "label": "Kids 2 and Under Are Free - No Ticket Required",
         "section": "Kids 2 and Under Are Free - No Ticket Required",
         "tier": "Kids 2 and Under Are Free - No Ticket Required",
         "price": 0.0,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Standing & Danicing Tickets \u2013 Single Tickets",
+        "section": "Standing & Danicing Tickets",
+        "tier": "Single Tickets",
+        "price": 12.17,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Standing & Danicing Tickets \u2013 3 pack (3 tickets)",
+        "section": "Standing & Danicing Tickets",
+        "tier": "3 pack (3 tickets) ",
+        "price": 32.82,
+        "soldout": false,
+        "selectable": 8,
+        "configured_max": 8,
+        "availability": "H"
+      },
+      {
+        "label": "Standing & Danicing Tickets \u2013 4 pack (4 tickets)",
+        "section": "Standing & Danicing Tickets",
+        "tier": "4 pack (4 tickets)",
+        "price": 41.55,
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,
