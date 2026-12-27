@@ -861,38 +861,6 @@
     "legacy_price": 31.55,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/simon-doty-boxing-day-special-commonwealth-bar-stage-tickets/14421354": {
-    "title": "Tickets for Simon Doty: Boxing Day Special @ Common Saturdays",
-    "price": 34.36,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-27T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 2",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 2"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 2",
-        "section": "General Admission",
-        "tier": "Tier 2",
-        "price": 34.36,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 34.36,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/tyr-dynazty-w-dominum-the-starlite-room-tickets/14451534": {
     "title": "Tickets for TYR & DYNAZTY w/ Dominum & Edge of Paradise",
     "price": 42.9,
@@ -1162,16 +1130,18 @@
   },
   "https://www.ticketweb.ca/event/commonwealth-pres-nye-in-ibiza-commonwealth-bar-stage-tickets/15066113": {
     "title": "Tickets for Commonwealth Pres. NYE In Ibiza",
-    "price": null,
+    "price": 33.36,
     "price_range": null,
-    "soldout": true,
+    "soldout": false,
     "cancelled": false,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T03:00:00+00:00",
-    "ticket_type": null,
-    "available_ticket_types": [],
+    "ticket_type": "After Midnight Tickets",
+    "available_ticket_types": [
+      "After Midnight Tickets"
+    ],
     "tickets": [
       {
         "label": "Admission + Skip The Line",
@@ -1182,13 +1152,23 @@
         "selectable": null,
         "configured_max": null,
         "availability": "U"
+      },
+      {
+        "label": "After Midnight Tickets",
+        "section": "After Midnight Tickets",
+        "tier": "After Midnight Tickets",
+        "price": 33.36,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "H"
       }
     ],
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": null,
-    "price_source": "legacy"
+    "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/peel-off-bump-n-rind-the-pearl-tickets/15066053": {
     "title": "Tickets for PEEL OFF: Bump 'n' Rind",

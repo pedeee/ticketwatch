@@ -1,9 +1,6 @@
 # Ticketwatch URLs - Automatically sorted by event date
 # Format: URL  # Event Name - Date
 
-# === December 2026 ===
-https://www.ticketweb.ca/event/boxing-day-banger-pawn-shop-live-formally-known-tickets/15107913  # Tickets for Boxing Day Banger - Dec 27
-
 # === January 2027 ===
 https://www.ticketweb.ca/event/replay-throwback-party-common-commonwealth-bar-stage-tickets/15066263  # Tickets for REPLAY: Throwback Party @ Common Saturdays (FREE RSVP) - Jan 03
 https://www.ticketweb.ca/event/daniel-allan-commonwealth-bar-stage-tickets/15003943  # Tickets for Daniel Allan @ Common Saturdays - Jan 10

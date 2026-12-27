@@ -1,9 +1,6 @@
 # Ticketwatch URLs - Automatically sorted by event date
 # Format: URL  # Event Name - Date
 
-# === December 2026 ===
-https://www.ticketweb.ca/event/simon-doty-boxing-day-special-commonwealth-bar-stage-tickets/14421354  # Tickets for Simon Doty: Boxing Day Special @ Common Saturdays - Dec 27
-
 # === January 2027 ===
 https://www.ticketweb.ca/event/nye-at-sidestage-w-vapour-sidestage-tickets/14447224  # Tickets for NYE at Sidestage w/ Vapour Trails - Jan 01
 https://www.ticketweb.ca/event/commonundrgrnd-pres-midnight-cabaret-commonundrgrnd-tickets/15066143  # Tickets for Common/UNDRGRND Pres. Midnight Cabaret - NYE Celebration - Jan 01

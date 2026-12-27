@@ -595,38 +595,6 @@
     "legacy_price": 28.21,
     "price_source": "page_data"
   },
-  "https://www.ticketweb.ca/event/playhouse-pres-no-thanks-boxing-celebrities-nightclub-tickets/14368964": {
-    "title": "Tickets for Playhouse Pres: No Thanks (Boxing Day Bash)",
-    "price": 29.21,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-27T05:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 1",
-    "available_ticket_types": [
-      "General Admission \u2013 Tier 1"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission \u2013 Tier 1",
-        "section": "General Admission",
-        "tier": "Tier 1",
-        "price": 29.21,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      }
-    ],
-    "purchase_limit": 4,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 29.21,
-    "price_source": "page_data"
-  },
   "https://www.ticketweb.ca/event/horse-lords-with-mariam-rezaei-the-pearl-tickets/15053033": {
     "title": "Tickets for HORSE LORDS with Mariam Rezaei",
     "price": 37.14,
@@ -1547,7 +1515,8 @@
     "event_dt": "2027-01-01T04:00:00+00:00",
     "ticket_type": "General Admission - After 1AM \u2013 After 1AM Entry",
     "available_ticket_types": [
-      "General Admission - After 1AM \u2013 After 1AM Entry"
+      "General Admission - After 1AM \u2013 After 1AM Entry",
+      "General Admission - After 1AM \u2013 After 1AM Entry Tier 2"
     ],
     "tickets": [
       {
@@ -1555,6 +1524,16 @@
         "section": "General Admission - After 1AM",
         "tier": "After 1AM Entry",
         "price": 31.85,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission - After 1AM \u2013 After 1AM Entry Tier 2",
+        "section": "General Admission - After 1AM",
+        "tier": "After 1AM Entry Tier 2",
+        "price": 39.5,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,

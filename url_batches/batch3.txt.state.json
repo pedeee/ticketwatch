@@ -1172,7 +1172,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       },
       {
         "label": "All Night Entry",
@@ -1646,38 +1646,6 @@
     ],
     "ticket_data_ok": true,
     "legacy_price": 34.25,
-    "price_source": "page_data"
-  },
-  "https://www.ticketweb.ca/event/boxing-day-banger-pawn-shop-live-formally-known-tickets/15107913": {
-    "title": "Tickets for Boxing Day Banger",
-    "price": 24.66,
-    "price_range": null,
-    "soldout": false,
-    "cancelled": false,
-    "terminated": false,
-    "presale": false,
-    "sold_out_banner": false,
-    "event_dt": "2026-12-27T03:00:00+00:00",
-    "ticket_type": "Express Entry All Night",
-    "available_ticket_types": [
-      "Express Entry All Night"
-    ],
-    "tickets": [
-      {
-        "label": "Express Entry All Night",
-        "section": "Express Entry All Night",
-        "tier": "Express Entry All Night",
-        "price": 24.66,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "H"
-      }
-    ],
-    "purchase_limit": 8,
-    "limit_alerts": [],
-    "ticket_data_ok": true,
-    "legacy_price": 24.66,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/all-them-witches-with-color-the-palace-theatre-tickets/15090553": {
