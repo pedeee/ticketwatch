@@ -1660,8 +1660,7 @@
     "event_dt": "2026-12-27T03:00:00+00:00",
     "ticket_type": "Express Entry All Night",
     "available_ticket_types": [
-      "Express Entry All Night",
-      "Express Entry All Night \u2013 Day of show"
+      "Express Entry All Night"
     ],
     "tickets": [
       {
@@ -1669,16 +1668,6 @@
         "section": "Express Entry All Night",
         "tier": "Express Entry All Night",
         "price": 24.66,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "H"
-      },
-      {
-        "label": "Express Entry All Night \u2013 Day of show",
-        "section": "Express Entry All Night",
-        "tier": "Day of show",
-        "price": 31.36,
         "soldout": false,
         "selectable": 8,
         "configured_max": 8,

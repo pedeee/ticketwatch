@@ -618,8 +618,7 @@
     "ticket_type": "General Admission \u2013 Tier 3",
     "available_ticket_types": [
       "General Admission \u2013 Tier 3",
-      "General Admission \u2013 Tier 4",
-      "General Admission \u2013 Tier 5"
+      "General Admission \u2013 Tier 4"
     ],
     "tickets": [
       {
@@ -657,16 +656,6 @@
         "section": "General Admission",
         "tier": "Tier 4",
         "price": 52.51,
-        "soldout": false,
-        "selectable": 4,
-        "configured_max": 4,
-        "availability": "M"
-      },
-      {
-        "label": "General Admission \u2013 Tier 5",
-        "section": "General Admission",
-        "tier": "Tier 5",
-        "price": 57.92,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
