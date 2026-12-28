@@ -422,6 +422,32 @@ def on_sale_summary(now: Dict[str, Any]) -> List[Dict[str, Any]]:
     return [{"type": _type_name(t, tickets), "price": t.get("price")}
             for t in tickets if _on_sale(t)]
 
+def _section(t: Dict[str, Any]) -> str:
+    return " ".join((t.get("section") or t.get("label") or "").split()).lower()
+
+def _is_free(t: Dict[str, Any]) -> bool:
+    return t.get("price") is not None and float(t.get("price") or 0) == 0
+
+def sold_out_sections(s: Dict[str, Any]) -> List[str]:
+    """Ticket types (sections) with nothing left on a show that still has other tickets on sale.
+
+    Free RSVPs don't count, the same as for a whole show. A closed tier inside a section that
+    still sells a later tier (Early Bird gone, ADV on sale) is not a sold-out ticket type.
+    """
+    tickets = s.get("tickets") or []
+    if s.get("soldout") or not any(_on_sale(t) for t in tickets) or not is_multi_type(s, s):
+        return []
+    out, seen = [], set()
+    for t in tickets:
+        sec = _section(t)
+        if sec in seen:
+            continue
+        seen.add(sec)
+        group = [x for x in tickets if _section(x) == sec]
+        if all(x.get("soldout") is True for x in group) and not all(_is_free(x) for x in group):
+            out.append(" ".join((t.get("section") or t.get("label") or "Ticket").split()))
+    return out
+
 def describe_section_changes(old: Dict[str, Any], now: Dict[str, Any]) -> List[Dict[str, Any]]:
     """Every change to each ticket type of a multi-type event since the last scan.
 
@@ -439,7 +465,10 @@ def describe_section_changes(old: Dict[str, Any], now: Dict[str, Any]) -> List[D
     def by_key(tickets):
         out: Dict[Tuple[str, str], Dict[str, Any]] = {}
         for t in tickets:
-            out.setdefault(_type_key(t), t)
+            k = _type_key(t)
+            # Several tiers of one type listed at once (Tier 1 sold out, Tier 2 on sale): use the live one.
+            if k not in out or (not _on_sale(out[k]) and _on_sale(t)):
+                out[k] = t
         return out
 
     om, nm = by_key(old_t), by_key(new_t)
@@ -455,12 +484,26 @@ def describe_section_changes(old: Dict[str, Any], now: Dict[str, Any]) -> List[D
             lone_old.remove(o)
             lone_new.remove(same_sec_new[0])
 
+    # A tier that closed while its section moved on (GA Tier 1 sold out, Tier 2 on sale) is a
+    # price/tier change, not a sold-out ticket type.
+    for i, (o, n) in enumerate(list(pairs)):
+        if _on_sale(o) and not _on_sale(n):
+            sec = _section(n)
+            nxt = [x for x in lone_new if _section(x) == sec and _on_sale(x)]
+            if nxt:
+                pairs[i] = (o, nxt[0])
+                lone_new.remove(nxt[0])
+            elif any(_section(x) == sec and _on_sale(x) for x in new_t):
+                pairs[i] = None
+    pairs = [pr for pr in pairs if pr]
+
     changes: List[Dict[str, Any]] = []
     for o, n in pairs:
         item = {"type": _type_name(n, new_t), "old_price": o.get("price"), "new_price": n.get("price"),
                 "old_tier": o.get("tier"), "new_tier": n.get("tier")}
         if _on_sale(o) and not _on_sale(n):
-            changes.append({**item, "kind": "soldout"})
+            if not _is_free(o):
+                changes.append({**item, "kind": "soldout"})
         elif not _on_sale(o) and _on_sale(n):
             changes.append({**item, "kind": "back"})
         elif _on_sale(o) and _on_sale(n):
@@ -1213,8 +1256,9 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
 
     blocks: List[str] = []
 
-    # 🚨 SOLD OUT: whole shows, and single ticket types (e.g. Sunset VIP) on multi-type shows
+    # 🚨 SOLD OUT. New since the last scan first (loud), then everything still sold out (every scan).
     sold_items = []
+    new_types = set()  # (url, ticket type) that sold out in this scan
     for r in sold:
         sold_items.append(f"🔴 {head(r, True)}\n📅 {when(r)} · <b>WHOLE SHOW SOLD OUT</b>\n"
                           f"<i>was {_tg_escape(str(r.get('old') or 'on sale'))}</i>")
@@ -1224,12 +1268,38 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
             continue
         lines = [f"🔴 {head(r, True)}", f"📅 {when(r)}"]
         for row in gone:
+            new_types.add((r.get("url"), " ".join((row.get("type") or "").split()).lower()))
             lines.append(f"❌ <b>{_tg_escape(row.get('type'))} SOLD OUT</b> <i>(was {_money(row.get('old_price'))})</i>")
         lines.append(f"<i>{still_on_sale(r)}</i>")
         sold_items.append("\n".join(lines))
     sold_count = len(sold) + sum(len(rows_of(r, ("soldout",))) for r in types)
     if sold_items:
-        blocks.append("🚨🚨🚨 <b>SOLD OUT</b> 🚨🚨🚨\n<blockquote>" + "\n\n".join(sold_items) + "</blockquote>")
+        blocks.append(f"🚨🚨🚨 <b>NEW SOLD OUT ({sold_count})</b> 🚨🚨🚨\n<blockquote>"
+                      + "\n\n".join(sold_items) + "</blockquote>")
+
+    new_urls = {r.get("url") for r in sold}
+    still_items = []
+    for r in unique("soldout_now"):
+        if r.get("url") in new_urls or r.get("url") in removed_urls:
+            continue
+        mark = " · <i>not rechecked this scan</i>" if r.get("unchecked") else ""
+        if r.get("cancelled"):
+            mark = " · <b>CANCELLED</b>" + mark
+        still_items.append((r.get("event_dt") or "9999", f"⛔ {head(r)} · {when(r)}{mark}"))
+    for r in unique("type_soldout_now"):
+        if r.get("url") in removed_urls:
+            continue
+        left = [t for t in (r.get("types") or [])
+                if (r.get("url"), " ".join(t.split()).lower()) not in new_types]
+        if not left:
+            continue
+        mark = " · <i>not rechecked this scan</i>" if r.get("unchecked") else ""
+        still_items.append((r.get("event_dt") or "9999",
+                            f"⛔ {head(r)} · {when(r)} · <b>{_tg_escape(', '.join(left))}</b> only{mark}"))
+    still_items.sort(key=lambda x: x[0])
+    if still_items:
+        blocks.append(f"⛔ <b>STILL SOLD OUT ({len(still_items)})</b> · <i>already reported</i>\n\n"
+                      + "\n".join(item for _, item in still_items))
 
     # 🟢 Back on sale
     back_items = [f"🟢 {head(r)}\n📅 {when(r)} · back on sale at <b>{_tg_escape(str(r.get('new')))}</b>" for r in back]
@@ -1323,7 +1393,9 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
     # The first line is what the phone notification shows.
     counts = []
     if sold_count:
-        counts.append(f"🚨 {sold_count} sold out")
+        counts.append(f"🚨 {sold_count} new sold out")
+    if still_items:
+        counts.append(f"⛔ {len(still_items)} still sold out")
     if back_items:
         counts.append(f"🟢 {len(back_items)} back")
     if price_count:
@@ -1333,9 +1405,11 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
     if tier_items:
         counts.append(f"🎟️ {len(tier_items)} type change{'s' if len(tier_items) != 1 else ''}")
     if sold_count:
-        top = f"🚨 <b>SOLD OUT ALERT</b> 🚨\n🎫 Ticketwatch · {stamp}"
+        top = f"🚨 <b>NEW SOLD OUT ALERT</b> 🚨\n🎫 Ticketwatch · {stamp}"
     else:
         top = f"🎫 <b>Ticketwatch</b> · {stamp}"
+    if not (sold_count or back_items or price_count or limit_items or tier_items):
+        counts.insert(0, "✅ no new changes")
     header = top + ("\n" + " · ".join(counts) if counts else "")
     sep = "\n━━━━━━━━━━━━━━━\n"
 
@@ -1353,8 +1427,14 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
             continue
         heading, _, rest = block.partition("\n")
         quoted = rest.startswith("<blockquote>")
-        items = rest.removeprefix("<blockquote>").removesuffix("</blockquote>").strip("\n").split("\n\n")
-        wrap = (lambda xs: "<blockquote>" + "\n\n".join(xs) + "</blockquote>") if quoted else (lambda xs: "\n\n".join(xs))
+        inner = rest.removeprefix("<blockquote>").removesuffix("</blockquote>").strip("\n")
+        joiner = "\n\n"
+        items = inner.split(joiner)
+        if any(len(item) > 3000 for item in items):
+            joiner = "\n"  # a one-line-per-show list (still sold out)
+            items = inner.split(joiner)
+        wrap = ((lambda xs: "<blockquote>" + joiner.join(xs) + "</blockquote>") if quoted
+                else (lambda xs: joiner.join(xs)))
         chunk: List[str] = []
         for item in items:
             if chunk and len(heading) + len(wrap(chunk + [item])) > 3400:
@@ -2174,6 +2254,23 @@ async def main():
     # State is saved here and committed by the GitHub Actions workflow after the scan.
     # Committing from inside the scan used to push to main and stop the run — including
     # the Telegram alerts — whenever that push failed.
+
+    # Every scan lists every show (and ticket type) that is sold out right now. The digest marks
+    # which ones are new since the last scan; the rest show again under "still sold out".
+    for url in all_urls:
+        s_now = merged_state.get(url)
+        if not s_now or is_past(s_now.get("event_dt")):
+            continue
+        if s_now.get("soldout"):
+            note_alert("soldout_now", title=s_now.get("title"), url=url, event_dt=s_now.get("event_dt"),
+                       unchecked=url in failed_urls_with_reasons,
+                       cancelled=bool(s_now.get("cancelled") or s_now.get("terminated")))
+        else:
+            gone_types = sold_out_sections(s_now)
+            if gone_types:
+                note_alert("type_soldout_now", title=s_now.get("title"), url=url,
+                           event_dt=s_now.get("event_dt"), types=gone_types,
+                           on_sale=on_sale_summary(s_now), unchecked=url in failed_urls_with_reasons)
 
     # Save batch stats for aggregation (exclude past events from counts)
     batch_stats = {
