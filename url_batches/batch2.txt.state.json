@@ -340,7 +340,7 @@
         "soldout": false,
         "selectable": 10,
         "configured_max": 10,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 10,
@@ -1117,13 +1117,23 @@
         "tier": "General Admission + Skip The Line",
         "price": 64.15,
         "soldout": false,
-        "selectable": 4,
+        "selectable": 2,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission + Skip The Line",
+        "selectable": 2,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 1,
+        "stepper_max": 2
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 51.84,
     "price_source": "page_data"
@@ -1161,7 +1171,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,

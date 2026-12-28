@@ -364,7 +364,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "M"
+        "availability": "L"
       }
     ],
     "purchase_limit": 4,
@@ -950,35 +950,22 @@
   },
   "https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/14452534": {
     "title": "Tickets for Hannah Flawed Art & The Buckingham",
-    "price": 47.7,
+    "price": null,
     "price_range": null,
-    "soldout": false,
+    "soldout": true,
     "cancelled": false,
     "terminated": false,
     "presale": false,
-    "sold_out_banner": false,
+    "sold_out_banner": true,
     "event_dt": "2026-12-30T01:00:00+00:00",
-    "ticket_type": "General Admission",
-    "available_ticket_types": [
-      "General Admission"
-    ],
-    "tickets": [
-      {
-        "label": "General Admission",
-        "section": "General Admission",
-        "tier": "General Admission",
-        "price": 47.7,
-        "soldout": false,
-        "selectable": 8,
-        "configured_max": 8,
-        "availability": "M"
-      }
-    ],
+    "ticket_type": null,
+    "available_ticket_types": [],
+    "tickets": [],
     "purchase_limit": 8,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 47.7,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/narrow-head-horse-jumper-of-rickshaw-theatre-tickets/14444734": {
     "title": "Tickets for Narrow Head, Horse Jumper of Love, Knumears, Worlds Worst",
