@@ -386,6 +386,98 @@ def describe_ticket_type_change(old: Dict[str, Any], now: Dict[str, Any]) -> Opt
         parts.append("left on sale: " + ", ".join(new_types))
     return " | ".join(parts)
 
+# ─── Changes per ticket type (GA, GA PLUS, Sunset VIP… on the same event) ───
+def _norm_words(text: Optional[str]) -> str:
+    """'GA - Tier 2' → 'ga', 'GA+ - Tier 1' → 'ga+', 'Tier 3 (Full Price)' → 'full price'."""
+    t = (text or "").lower()
+    t = re.sub(r"\b(tier|phase|round|release|wave)\b", " ", t)
+    t = re.sub(r"\d+", " ", t)
+    t = re.sub(r"[^a-z+]+", " ", t)
+    return " ".join(t.split())
+
+def _type_key(t: Dict[str, Any]) -> Tuple[str, str]:
+    """Same ticket type across scans even when its price tier moves (Tier 2 → Tier 3)."""
+    return (_norm_words(t.get("section") or t.get("label")), _norm_words(t.get("tier")))
+
+def _on_sale(t: Dict[str, Any]) -> bool:
+    return t.get("soldout") is False
+
+def ticket_type_count(s: Dict[str, Any]) -> int:
+    return len({_type_key(t) for t in (s.get("tickets") or [])})
+
+def is_multi_type(old: Dict[str, Any], now: Dict[str, Any]) -> bool:
+    """Event sells more than one kind of ticket (e.g. GA, GA PLUS and Sunset VIP)."""
+    keys = {_type_key(t) for t in (old.get("tickets") or []) + (now.get("tickets") or [])}
+    return len(keys) >= 2
+
+def _type_name(t: Dict[str, Any], tickets: List[Dict[str, Any]]) -> str:
+    """The ticket type's section name, or the full label when two types share a section."""
+    sec = " ".join((t.get("section") or "").split())
+    if sec and sum(1 for x in tickets if (x.get("section") or "").strip() == (t.get("section") or "").strip()) == 1:
+        return sec
+    return t.get("label") or sec or "Ticket"
+
+def on_sale_summary(now: Dict[str, Any]) -> List[Dict[str, Any]]:
+    tickets = now.get("tickets") or []
+    return [{"type": _type_name(t, tickets), "price": t.get("price")}
+            for t in tickets if _on_sale(t)]
+
+def describe_section_changes(old: Dict[str, Any], now: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Every change to each ticket type of a multi-type event since the last scan.
+
+    Kinds: soldout, back, price, tier (new tier, same price), added, removed.
+    Returns [] when there is no baseline, the event has one ticket type (the headline
+    price and tier reports cover those), or the whole event sold out / came back
+    (the event-level sold-out report covers that).
+    """
+    old_t, new_t = old.get("tickets"), now.get("tickets")
+    if old_t is None or new_t is None or not is_multi_type(old, now):
+        return []
+    if old.get("soldout") or now.get("soldout"):
+        return []
+
+    def by_key(tickets):
+        out: Dict[Tuple[str, str], Dict[str, Any]] = {}
+        for t in tickets:
+            out.setdefault(_type_key(t), t)
+        return out
+
+    om, nm = by_key(old_t), by_key(new_t)
+    pairs = [(om[k], nm[k]) for k in om if k in nm]
+    lone_old = [om[k] for k in om if k not in nm]
+    lone_new = [nm[k] for k in nm if k not in om]
+    # A tier renamed inside the same section (Early Bird → ADV) is still the same ticket type.
+    for o in list(lone_old):
+        same_sec_old = [x for x in lone_old if _type_key(x)[0] == _type_key(o)[0]]
+        same_sec_new = [x for x in lone_new if _type_key(x)[0] == _type_key(o)[0]]
+        if len(same_sec_old) == 1 and len(same_sec_new) == 1:
+            pairs.append((o, same_sec_new[0]))
+            lone_old.remove(o)
+            lone_new.remove(same_sec_new[0])
+
+    changes: List[Dict[str, Any]] = []
+    for o, n in pairs:
+        item = {"type": _type_name(n, new_t), "old_price": o.get("price"), "new_price": n.get("price"),
+                "old_tier": o.get("tier"), "new_tier": n.get("tier")}
+        if _on_sale(o) and not _on_sale(n):
+            changes.append({**item, "kind": "soldout"})
+        elif not _on_sale(o) and _on_sale(n):
+            changes.append({**item, "kind": "back"})
+        elif _on_sale(o) and _on_sale(n):
+            if _prices_differ(o.get("price"), n.get("price")):
+                changes.append({**item, "kind": "price"})
+            elif (o.get("label") or "") != (n.get("label") or ""):
+                changes.append({**item, "kind": "tier"})
+    for n in lone_new:
+        if _on_sale(n):
+            changes.append({"kind": "added", "type": _type_name(n, new_t), "new_price": n.get("price"),
+                            "new_tier": n.get("tier")})
+    for o in lone_old:
+        if _on_sale(o):
+            changes.append({"kind": "removed", "type": _type_name(o, old_t), "old_price": o.get("price"),
+                            "old_tier": o.get("tier")})
+    return changes
+
 def limit_alert_status(old: Dict[str, Any], alert: Dict[str, Any]) -> str:
     """NEW / CHANGED (was n) / STILL, compared with the alerts stored from the last scan."""
     prev = [a for a in (old.get("limit_alerts") or []) if a.get("ticket") == alert.get("ticket")]
@@ -1037,8 +1129,43 @@ def _pretty_tier(desc: str) -> List[str]:
         lines.append(part)
     return lines
 
+def _money(v) -> str:
+    try:
+        return f"${float(v):.2f}"
+    except (TypeError, ValueError):
+        return str(v) if v else "?"
+
+def _num(v) -> Optional[float]:
+    try:
+        return float(str(v).replace("$", ""))
+    except (TypeError, ValueError):
+        return None
+
+def _tier_note(row: Dict[str, Any]) -> str:
+    old_t, new_t = row.get("old_tier"), row.get("new_tier")
+    if old_t and new_t and old_t != new_t:
+        return f" ({old_t} → {new_t})"
+    return ""
+
+def describe_type_row(row: Dict[str, Any]) -> str:
+    """One plain-text line for a ticket type change (console and Telegram)."""
+    kind, name = row.get("kind"), row.get("type") or "Ticket"
+    if kind == "soldout":
+        return f"{name} SOLD OUT (was {_money(row.get('old_price'))})"
+    if kind == "back":
+        return f"{name} back on sale at {_money(row.get('new_price'))}"
+    if kind == "price":
+        return f"{name}: {_money(row.get('old_price'))} → {_money(row.get('new_price'))}{_tier_note(row)}"
+    if kind == "tier":
+        return f"{name}: now {row.get('new_tier')} (was {row.get('old_tier')}), still {_money(row.get('new_price'))}"
+    if kind == "added":
+        return f"New ticket type: {name} {_money(row.get('new_price'))}"
+    if kind == "removed":
+        return f"{name} no longer listed (was {_money(row.get('old_price'))})"
+    return name
+
 def render_digest(records: List[Dict[str, Any]]) -> List[str]:
-    """One scan, one message. Sections stay in the same order every time."""
+    """One scan, one message. Sold out always comes first and is impossible to miss."""
     removed_urls = {r.get("url") for r in records if r.get("kind") == "removed" and r.get("url")}
 
     def unique(kind: str) -> List[Dict[str, Any]]:
@@ -1056,7 +1183,10 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
         return out
 
     sold = [r for r in unique("soldout") if r.get("url") not in removed_urls]
-    prices = [r for r in unique("price") if r.get("url") not in removed_urls]
+    price_recs = [r for r in unique("price") if r.get("url") not in removed_urls]
+    back = [r for r in price_recs if "SOLD OUT" in str(r.get("old") or "")]
+    prices = [r for r in price_recs if r not in back]
+    types = [r for r in unique("types") if r.get("url") not in removed_urls]
     limits = unique("limit")
     limits.sort(key=lambda r: (r.get("status") == "STILL", r.get("event_dt") or "9999"))
     tiers = unique("tier")
@@ -1064,61 +1194,121 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
     removed = unique("removed")
     failed = unique("failed")
 
+    def rows_of(record, kinds):
+        return [row for row in (record.get("changes") or []) if row.get("kind") in kinds]
+
+    def head(record: Dict[str, Any], bold: bool = False) -> str:
+        name = _linked_name(record.get("title"), record.get("url"))
+        return f"<b>{name}</b>" if bold else name
+
+    def when(record: Dict[str, Any]) -> str:
+        return _when(record.get("event_dt")) or "date TBD"
+
+    def still_on_sale(record: Dict[str, Any]) -> str:
+        left = record.get("on_sale") or []
+        if not left:
+            return "Nothing else on sale"
+        return "Still on sale: " + ", ".join(
+            f"{_tg_escape(x.get('type') or '?')} {_money(x.get('price'))}" for x in left)
+
     blocks: List[str] = []
 
-    def add_section(heading: str, items: List[str]) -> None:
-        if items:
-            blocks.append(heading + "\n\n" + "\n\n".join(items))
+    # 🚨 SOLD OUT: whole shows, and single ticket types (e.g. Sunset VIP) on multi-type shows
+    sold_items = []
+    for r in sold:
+        sold_items.append(f"🔴 {head(r, True)}\n📅 {when(r)} · <b>WHOLE SHOW SOLD OUT</b>\n"
+                          f"<i>was {_tg_escape(str(r.get('old') or 'on sale'))}</i>")
+    for r in types:
+        gone = rows_of(r, ("soldout",))
+        if not gone:
+            continue
+        lines = [f"🔴 {head(r, True)}", f"📅 {when(r)}"]
+        for row in gone:
+            lines.append(f"❌ <b>{_tg_escape(row.get('type'))} SOLD OUT</b> <i>(was {_money(row.get('old_price'))})</i>")
+        lines.append(f"<i>{still_on_sale(r)}</i>")
+        sold_items.append("\n".join(lines))
+    sold_count = len(sold) + sum(len(rows_of(r, ("soldout",))) for r in types)
+    if sold_items:
+        blocks.append("🚨🚨🚨 <b>SOLD OUT</b> 🚨🚨🚨\n<blockquote>" + "\n\n".join(sold_items) + "</blockquote>")
 
-    def change_item(record: Dict[str, Any], detail: str) -> str:
-        when = _when(record.get("event_dt"))
-        line = _linked_name(record.get("title"), record.get("url"))
-        meta = " · ".join(bit for bit in (when, detail) if bit)
-        return f"{line}\n{meta}" if meta else line
+    # 🟢 Back on sale
+    back_items = [f"🟢 {head(r)}\n📅 {when(r)} · back on sale at <b>{_tg_escape(str(r.get('new')))}</b>" for r in back]
+    for r in types:
+        for row in rows_of(r, ("back",)):
+            back_items.append(f"🟢 {head(r)}\n📅 {when(r)} · <b>{_tg_escape(row.get('type'))}</b> back on sale at "
+                              f"<b>{_money(row.get('new_price'))}</b>")
+    if back_items:
+        blocks.append("🟢 <b>BACK ON SALE</b>\n\n" + "\n\n".join(back_items))
 
-    add_section(
-        "<b>Sold out</b>",
-        [change_item(r, f"{r.get('old') or 'on sale'} → sold out") for r in sold],
-    )
-    add_section(
-        "<b>Price changes</b>",
-        [change_item(r, f"{r.get('old')} → {r.get('new')}") for r in prices],
-    )
+    # 💲 Price changes: one arrow per ticket type
+    price_items = []
+    for r in prices:
+        o, n = _num(r.get("old")), _num(r.get("new"))
+        arrow = "🆕" if o is None else ("📈" if (n or 0) > o else "📉")
+        price_items.append((r.get("event_dt") or "9999",
+                            f"{head(r)}\n📅 {when(r)}\n{arrow} {_tg_escape(str(r.get('old')))} → "
+                            f"<b>{_tg_escape(str(r.get('new')))}</b>"))
+    for r in types:
+        moved = rows_of(r, ("price",))
+        if not moved:
+            continue
+        lines = [head(r), f"📅 {when(r)}"]
+        for row in moved:
+            up = (row.get("new_price") or 0) > (row.get("old_price") or 0)
+            lines.append(f"{'📈' if up else '📉'} {_tg_escape(row.get('type'))}: {_money(row.get('old_price'))} → "
+                         f"<b>{_money(row.get('new_price'))}</b>{_tg_escape(_tier_note(row))}")
+        price_items.append((r.get("event_dt") or "9999", "\n".join(lines)))
+    price_items.sort(key=lambda x: x[0])
+    price_count = len(prices) + sum(len(rows_of(r, ("price",))) for r in types)
+    if price_items:
+        blocks.append("💲 <b>PRICE CHANGES</b>\n\n" + "\n\n".join(item for _, item in price_items))
+
+    # ⚠️ Few tickets left
     limit_items = []
     for record in limits:
         extra = ""
-        status = record.get("status") or ""
-        was = re.search(r"was \d+", status)
+        was = re.search(r"was \d+", record.get("status") or "")
         if was:
             extra = " · " + was.group(0)
-        detail = f"{record.get('ticket')}: {record.get('selectable')} of {record.get('page_limit')}{extra}"
-        limit_items.append(change_item(record, detail))
-    add_section("<b>Few tickets left</b>", limit_items)
+        limit_items.append(f"⚠️ {head(record)}\n📅 {when(record)} · {_tg_escape(record.get('ticket'))}: "
+                           f"{record.get('selectable')} of {record.get('page_limit')}{extra}")
+    if limit_items:
+        blocks.append("⚠️ <b>FEW TICKETS LEFT</b>\n\n" + "\n\n".join(limit_items))
+
+    # 🎟️ Ticket types added / removed / tier renamed
     tier_items = []
     for record in tiers:
         body = "\n".join(_tg_escape(line) for line in _pretty_tier(record.get("desc") or ""))
-        head = change_item(record, "")
-        tier_items.append(head + ("\n" + body if body else ""))
-    add_section("<b>Ticket type changed</b>", tier_items)
+        tier_items.append(f"{head(record)}\n📅 {when(record)}" + ("\n" + body if body else ""))
+    for r in types:
+        other = rows_of(r, ("added", "removed", "tier"))
+        if not other:
+            continue
+        icons = {"added": "🆕", "removed": "➖", "tier": "🔁"}
+        lines = [head(r), f"📅 {when(r)}"] + [f"{icons[row['kind']]} {_tg_escape(describe_type_row(row))}" for row in other]
+        tier_items.append("\n".join(lines))
+    if tier_items:
+        blocks.append("🎟️ <b>TICKET TYPE CHANGES</b>\n\n" + "\n\n".join(tier_items))
+
     if corrections:
         lines = ["Stored prices fixed. Not a real change."]
         for record in corrections:
             lines.append(
                 f"{_tg_escape(_event_name(record.get('title')))} · ${record.get('old'):.2f} → ${record.get('new'):.2f}"
             )
-        blocks.append("<b>Corrected prices</b>\n\n" + "\n".join(lines))
+        blocks.append("🛠️ <b>Corrected prices</b>\n\n" + "\n".join(lines))
     if removed:
         lines = []
         for record in removed:
-            when = _when(record.get("event_dt"))
-            lines.append(_tg_escape(_event_name(record.get("title"))) + (f" · {when}" if when else ""))
-        blocks.append("<b>Removed</b>\nShow already happened\n\n" + "\n".join(lines))
+            w = _when(record.get("event_dt"))
+            lines.append(_tg_escape(_event_name(record.get("title"))) + (f" · {w}" if w else ""))
+        blocks.append("🗑️ <b>Removed</b>\nShow already happened\n\n" + "\n".join(lines))
     if failed:
         lines = []
         for record in failed[:8]:
             lines.append(_linked_name(record.get("reason") or "Could not scan", record.get("url")))
         extra = f"\n… and {len(failed) - 8} more" if len(failed) > 8 else ""
-        blocks.append("<b>Could not scan</b>\n\n" + "\n".join(lines) + extra)
+        blocks.append("❓ <b>Could not scan</b>\n\n" + "\n".join(lines) + extra)
 
     now = dt.datetime.now(tz.gettz("America/Halifax"))
     stamp = now.strftime("%A, %b %-d")
@@ -1126,24 +1316,56 @@ def render_digest(records: List[Dict[str, Any]]) -> List[str]:
         health = next((r for r in records if r.get("kind") == "health"), None)
         if not health:
             return []
-        quiet = f"<b>Ticketwatch</b>\n{stamp}\n\nNo changes.\n{health.get('monitored', 0)} events · {health.get('sold_out', 0)} sold out"
+        quiet = (f"🎫 <b>Ticketwatch</b> · {stamp}\n\n✅ No changes.\n"
+                 f"{health.get('monitored', 0)} events · {health.get('sold_out', 0)} sold out")
         return [quiet]
 
-    body = f"<b>Ticketwatch</b>\n{stamp}\n\n" + "\n\n".join(blocks)
-    # Split on section breaks so a long scan still reads as a few whole sections.
-    messages = []
-    current = ""
-    for block in body.split("\n\n"):
-        piece = block if not current else current + "\n\n" + block
-        if current and len(piece) > 3500:
-            messages.append(current)
-            current = block
-        else:
+    # The first line is what the phone notification shows.
+    counts = []
+    if sold_count:
+        counts.append(f"🚨 {sold_count} sold out")
+    if back_items:
+        counts.append(f"🟢 {len(back_items)} back")
+    if price_count:
+        counts.append(f"💲 {price_count} price change{'s' if price_count != 1 else ''}")
+    if limit_items:
+        counts.append(f"⚠️ {len(limit_items)} low")
+    if tier_items:
+        counts.append(f"🎟️ {len(tier_items)} type change{'s' if len(tier_items) != 1 else ''}")
+    if sold_count:
+        top = f"🚨 <b>SOLD OUT ALERT</b> 🚨\n🎫 Ticketwatch · {stamp}"
+    else:
+        top = f"🎫 <b>Ticketwatch</b> · {stamp}"
+    header = top + ("\n" + " · ".join(counts) if counts else "")
+    sep = "\n━━━━━━━━━━━━━━━\n"
+
+    # Split between sections (or between events inside a long section); never inside a <blockquote>.
+    messages: List[str] = []
+    current = header
+    for block in blocks:
+        piece = current + sep + block
+        if len(piece) <= 3500:
             current = piece
+            continue
+        messages.append(current)
+        if len(block) <= 3500:
+            current = block
+            continue
+        heading, _, rest = block.partition("\n")
+        quoted = rest.startswith("<blockquote>")
+        items = rest.removeprefix("<blockquote>").removesuffix("</blockquote>").strip("\n").split("\n\n")
+        wrap = (lambda xs: "<blockquote>" + "\n\n".join(xs) + "</blockquote>") if quoted else (lambda xs: "\n\n".join(xs))
+        chunk: List[str] = []
+        for item in items:
+            if chunk and len(heading) + len(wrap(chunk + [item])) > 3400:
+                messages.append(heading + "\n" + wrap(chunk))
+                chunk = []
+            chunk.append(item)
+        current = heading + "\n" + wrap(chunk) if chunk else ""
     if current:
         messages.append(current)
     if len(messages) > 1:
-        messages = [messages[0]] + [f"<b>Ticketwatch</b>, continued\n\n{part}" for part in messages[1:]]
+        messages = [messages[0]] + [f"🎫 <b>Ticketwatch</b>, continued\n\n{part}" for part in messages[1:]]
     return messages
 
 def send_digest(records: List[Dict[str, Any]]) -> None:
@@ -1166,6 +1388,12 @@ def send_digest(records: List[Dict[str, Any]]) -> None:
                 timeout=10,
             )
             print(f"✅ Telegram sent: {response.status_code}")
+            if response.status_code == 400:
+                # Formatting rejected: send the same words without HTML so the alert still arrives.
+                plain = re.sub(r"<[^>]+>", "", message).replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+                response = requests.post(api, data={"chat_id": TG_CHAT, "text": plain,
+                                                    "disable_web_page_preview": True}, timeout=10)
+                print(f"↩️ Resent as plain text: {response.status_code}")
         except (requests.RequestException, requests.Timeout) as e:
             print("✖ Telegram error:", e)
         time.sleep(0.4)
@@ -1296,8 +1524,18 @@ def telegram_lines(title: str, lines: List[str]) -> None:
     if chunk:
         telegram_push(title, "\n".join(chunk))
 
-def telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_corrections) -> None:
-    """Record low-stock, tier changes, and one-time price corrections for the digest."""
+def telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_corrections,
+                           section_changes=()) -> None:
+    """Record low-stock, tier changes, per-ticket-type changes and price corrections for the digest."""
+    for event, url, rows, on_sale in section_changes:
+        note_alert(
+            "types",
+            title=event.get("title"),
+            url=url,
+            event_dt=event.get("event_dt"),
+            changes=rows,
+            on_sale=on_sale,
+        )
     for event, url, alert, status in limit_alert_rows:
         if alert.get("reason") != "low_stock":
             continue
@@ -1738,6 +1976,7 @@ async def main():
     past_events = []  # Store past events for notification (but don't remove)
     changes = []
     ticket_type_changes = []   # (now, url, description)
+    section_changes = []       # (now, url, [per-ticket-type changes], [types on sale]) multi-type events
     limit_alert_rows = []      # (now, url, alert, "NEW" | "CHANGED (was n)" | "STILL")
     ticket_data_missing = []   # (now, url) pages fetched but with no readable ticket data
     ticket_data_read = 0
@@ -1760,9 +1999,15 @@ async def main():
         if now.get("ticket_data_ok"):
             ticket_data_read += 1
             if not is_past(now["event_dt"]):
-                type_change = describe_ticket_type_change(old, now)
-                if type_change:
-                    ticket_type_changes.append((now, url, type_change))
+                if is_multi_type(old, now):
+                    # GA / GA PLUS / VIP on one event: report every ticket type, not just the first
+                    type_rows = describe_section_changes(old, now)
+                    if type_rows:
+                        section_changes.append((now, url, type_rows, on_sale_summary(now)))
+                else:
+                    type_change = describe_ticket_type_change(old, now)
+                    if type_change:
+                        ticket_type_changes.append((now, url, type_change))
                 for alert in now.get("limit_alerts") or []:
                     limit_alert_rows.append((now, url, alert, limit_alert_status(old, alert)))
         else:
@@ -1775,7 +2020,11 @@ async def main():
             old_cmp["price"] = now_cmp.get("price")
 
         # Only a real sold-out or price change is an alert. Date and title rewrites are saved, not sent.
-        if status_changed(old_cmp, now_cmp):
+        covered_by_types = (
+            bool(section_changes) and section_changes[-1][1] == url
+            and bool(old.get("soldout")) == bool(now.get("soldout"))
+        )  # the per-ticket-type report already shows this price move
+        if status_changed(old_cmp, now_cmp) and not covered_by_types:
             change = Change(
                 title=now["title"],
                 old_status=fmt(old),
@@ -1816,6 +2065,13 @@ async def main():
     else:
         print("✅ No ticket limit alerts")
 
+    if section_changes:
+        print(f"\n🎟️  CHANGES BY TICKET TYPE ({len(section_changes)} events):")
+        for d, u, rows, _ in sorted(section_changes, key=lambda r: r[0].get("event_dt") or ""):
+            print(f"   • {_short_date(d)} — {_short_title(d)}")
+            for r in rows:
+                print(f"       {describe_type_row(r)}")
+
     if ticket_type_changes:
         print(f"\n🎟️  TICKET TYPE / TIER CHANGES ({len(ticket_type_changes)}):")
         for d, u, desc in sorted(ticket_type_changes, key=lambda r: r[0].get("event_dt") or ""):
@@ -1831,7 +2087,7 @@ async def main():
             print(f"   • {_short_title(d)} ({_short_date(d)}): ${old_p:.2f} → ${new_p:.2f}  [{d.get('ticket_type')}]")
     print()
 
-    telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_corrections)
+    telegram_ticket_alerts(limit_alert_rows, ticket_type_changes, price_corrections, section_changes)
     
     # Track failed URLs for priority next time
     successful_urls = set(after.keys())
