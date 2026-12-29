@@ -373,7 +373,7 @@
         "tier": "VIP meet and greet and priority seating - 8PM",
         "price": 84.5,
         "soldout": false,
-        "selectable": 7,
+        "selectable": 5,
         "configured_max": 10,
         "availability": "M"
       },
@@ -392,12 +392,12 @@
     "limit_alerts": [
       {
         "ticket": "VIP meet and greet and priority seating - 8PM",
-        "selectable": 7,
+        "selectable": 5,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 1,
-        "stepper_max": 7
+        "stepper_max": 5
       }
     ],
     "ticket_data_ok": true,
@@ -851,7 +851,7 @@
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/wya-saturdays-fortune-sound-club-tickets/14436444": {
-    "title": "Tickets for Run The World (soft launch) at Wya? Saturdays",
+    "title": "Tickets for 2000: Y2K HITS AND FITS 4 YEAR ANNI",
     "price": 18.87,
     "price_range": null,
     "soldout": false,
