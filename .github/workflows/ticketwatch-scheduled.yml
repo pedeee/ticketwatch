@@ -27,7 +27,12 @@ jobs:
       ran: ${{ steps.due.outputs.run }}
       started: ${{ steps.due.outputs.started }}
     steps:
+      # The latest main, not the commit this run was triggered on: a run that waited in the queue
+      # behind another scan would otherwise see an old last_scan.txt, scan again, and its save
+      # would clash with the first scan's results (Dec 29, 09:41 UTC run).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Is a scan due?
         id: due
