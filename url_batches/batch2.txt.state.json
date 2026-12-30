@@ -607,7 +607,7 @@
   },
   "https://www.ticketweb.ca/event/new-years-eve-countdown-the-pearl-tickets/14425824": {
     "title": "Tickets for NEW YEARS EVE COUNTDOWN",
-    "price": 46.35,
+    "price": 52.51,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -615,10 +615,10 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 3",
+    "ticket_type": "General Admission \u2013 Tier 4",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 3",
-      "General Admission \u2013 Tier 4"
+      "General Admission \u2013 Tier 4",
+      "General Admission \u2013 Tier 5"
     ],
     "tickets": [
       {
@@ -646,8 +646,8 @@
         "section": "General Admission",
         "tier": "Tier 3",
         "price": 46.35,
-        "soldout": false,
-        "selectable": 4,
+        "soldout": true,
+        "selectable": 0,
         "configured_max": 4,
         "availability": "M"
       },
@@ -656,6 +656,16 @@
         "section": "General Admission",
         "tier": "Tier 4",
         "price": 52.51,
+        "soldout": false,
+        "selectable": 4,
+        "configured_max": 4,
+        "availability": "M"
+      },
+      {
+        "label": "General Admission \u2013 Tier 5",
+        "section": "General Admission",
+        "tier": "Tier 5",
+        "price": 57.92,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
@@ -1108,7 +1118,7 @@
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,
-        "availability": "H"
+        "availability": "M"
       }
     ],
     "purchase_limit": 4,
