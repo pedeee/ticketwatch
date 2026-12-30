@@ -1631,10 +1631,10 @@
   },
   "https://www.ticketweb.ca/event/first-dance-vancouver-the-pearl-tickets/15119723": {
     "title": "Tickets for First Dance Vancouver",
-    "price": 16.57,
+    "price": null,
     "price_range": null,
-    "soldout": false,
-    "cancelled": false,
+    "soldout": true,
+    "cancelled": true,
     "terminated": false,
     "presale": false,
     "sold_out_banner": false,
@@ -1658,8 +1658,8 @@
     "purchase_limit": 4,
     "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 16.57,
-    "price_source": "page_data"
+    "legacy_price": null,
+    "price_source": "legacy"
   },
   "https://www.ticketweb.ca/event/for-real-fridays-r4pb-celebrities-nightclub-tickets/15123523": {
     "title": "Tickets for FOR REAL FRIDAYS: r4p&b",
