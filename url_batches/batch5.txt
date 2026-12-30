@@ -1,9 +1,6 @@
 # Ticketwatch URLs - Automatically sorted by event date
 # Format: URL  # Event Name - Date
 
-# === December 2026 ===
-https://www.ticketweb.ca/event/hannah-flawed-art-the-the-buckingham-tickets/14452534  # Tickets for Hannah Flawed Art & The Buckingham - Dec 30
-
 # === January 2027 ===
 https://www.ticketweb.ca/event/in-this-bih-2027-celebs-celebrities-nightclub-tickets/15083773  # Tickets for IN THIS BIH' 2027 CELEBS NYE - Jan 01
 https://www.ticketweb.ca/event/playhouse-pres-brandon-celebrities-nightclub-tickets/14420204  # Tickets for Playhouse Pres: BRANDON - Jan 03

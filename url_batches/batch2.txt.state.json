@@ -1097,8 +1097,7 @@
     "event_dt": "2027-01-01T03:00:00+00:00",
     "ticket_type": "General Admission",
     "available_ticket_types": [
-      "General Admission",
-      "General Admission + Skip The Line"
+      "General Admission"
     ],
     "tickets": [
       {
@@ -1110,30 +1109,10 @@
         "selectable": 4,
         "configured_max": 4,
         "availability": "H"
-      },
-      {
-        "label": "General Admission + Skip The Line",
-        "section": "General Admission + Skip The Line",
-        "tier": "General Admission + Skip The Line",
-        "price": 64.15,
-        "soldout": false,
-        "selectable": 2,
-        "configured_max": 4,
-        "availability": "L"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission + Skip The Line",
-        "selectable": 2,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 1,
-        "stepper_max": 2
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
     "legacy_price": 51.84,
     "price_source": "page_data"
