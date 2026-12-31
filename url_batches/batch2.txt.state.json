@@ -607,7 +607,7 @@
   },
   "https://www.ticketweb.ca/event/new-years-eve-countdown-the-pearl-tickets/14425824": {
     "title": "Tickets for NEW YEARS EVE COUNTDOWN",
-    "price": 52.51,
+    "price": 57.92,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -615,9 +615,8 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 4",
+    "ticket_type": "General Admission \u2013 Tier 5",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 4",
       "General Admission \u2013 Tier 5"
     ],
     "tickets": [
@@ -656,8 +655,8 @@
         "section": "General Admission",
         "tier": "Tier 4",
         "price": 52.51,
-        "soldout": false,
-        "selectable": 4,
+        "soldout": true,
+        "selectable": 0,
         "configured_max": 4,
         "availability": "M"
       },
@@ -1129,7 +1128,7 @@
   },
   "https://www.ticketweb.ca/event/commonwealth-pres-nye-in-ibiza-commonwealth-bar-stage-tickets/15066113": {
     "title": "Tickets for Commonwealth Pres. NYE In Ibiza",
-    "price": 64.15,
+    "price": 33.36,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -1137,22 +1136,11 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-01T03:00:00+00:00",
-    "ticket_type": "General Admission",
+    "ticket_type": "After Midnight Tickets",
     "available_ticket_types": [
-      "General Admission",
       "After Midnight Tickets"
     ],
     "tickets": [
-      {
-        "label": "General Admission",
-        "section": "General Admission",
-        "tier": "General Admission",
-        "price": 64.15,
-        "soldout": false,
-        "selectable": 2,
-        "configured_max": 4,
-        "availability": "L"
-      },
       {
         "label": "Admission + Skip The Line",
         "section": "Admission + Skip The Line",
@@ -1175,19 +1163,9 @@
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission",
-        "selectable": 2,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 2
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 11.65,
+    "legacy_price": null,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/peel-off-bump-n-rind-the-pearl-tickets/15066053": {
