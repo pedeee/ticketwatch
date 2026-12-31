@@ -914,7 +914,7 @@
         "tier": "General Admission",
         "price": 13.1,
         "soldout": false,
-        "selectable": 6,
+        "selectable": 4,
         "configured_max": 10,
         "availability": "M"
       }
@@ -923,12 +923,12 @@
     "limit_alerts": [
       {
         "ticket": "General Admission",
-        "selectable": 6,
+        "selectable": 4,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 0,
-        "stepper_max": 6
+        "stepper_max": 4
       }
     ],
     "ticket_data_ok": true,
