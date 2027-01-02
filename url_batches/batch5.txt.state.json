@@ -1586,16 +1586,16 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-03T05:30:00+00:00",
-    "ticket_type": "General Admission \u2013 Early Bird",
+    "ticket_type": "General Admission \u2013 DOS",
     "available_ticket_types": [
-      "General Admission \u2013 Early Bird"
+      "General Admission \u2013 DOS"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 Early Bird",
+        "label": "General Admission \u2013 DOS",
         "section": "General Admission ",
-        "tier": "Early Bird",
-        "price": 16.57,
+        "tier": "DOS",
+        "price": 52.01,
         "soldout": false,
         "selectable": 4,
         "configured_max": 4,

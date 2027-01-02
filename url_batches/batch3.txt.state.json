@@ -1,7 +1,7 @@
 {
   "https://www.ticketweb.ca/event/daniel-allan-commonwealth-bar-stage-tickets/15003943": {
     "title": "Tickets for Daniel Allan @ Common Saturdays",
-    "price": 28.21,
+    "price": 34.36,
     "price_range": null,
     "soldout": false,
     "cancelled": false,
@@ -9,36 +9,26 @@
     "presale": false,
     "sold_out_banner": false,
     "event_dt": "2027-01-10T04:00:00+00:00",
-    "ticket_type": "General Admission \u2013 Tier 1",
+    "ticket_type": "General Admission \u2013 Tier 2",
     "available_ticket_types": [
-      "General Admission \u2013 Tier 1"
+      "General Admission \u2013 Tier 2"
     ],
     "tickets": [
       {
-        "label": "General Admission \u2013 Tier 1",
+        "label": "General Admission \u2013 Tier 2",
         "section": "General Admission",
-        "tier": "Tier 1",
-        "price": 28.21,
+        "tier": "Tier 2",
+        "price": 34.36,
         "soldout": false,
-        "selectable": 1,
+        "selectable": 4,
         "configured_max": 4,
         "availability": "M"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [
-      {
-        "ticket": "General Admission \u2013 Tier 1",
-        "selectable": 1,
-        "page_limit": 4,
-        "configured_max": 4,
-        "reason": "low_stock",
-        "position": 0,
-        "stepper_max": 1
-      }
-    ],
+    "limit_alerts": [],
     "ticket_data_ok": true,
-    "legacy_price": 28.21,
+    "legacy_price": 34.36,
     "price_source": "page_data"
   },
   "https://www.ticketweb.ca/event/reuben-and-the-dark-bos-bar-stage-tickets/14992873": {
