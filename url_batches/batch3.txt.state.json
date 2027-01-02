@@ -20,13 +20,23 @@
         "tier": "Tier 1",
         "price": 28.21,
         "soldout": false,
-        "selectable": 4,
+        "selectable": 1,
         "configured_max": 4,
         "availability": "M"
       }
     ],
     "purchase_limit": 4,
-    "limit_alerts": [],
+    "limit_alerts": [
+      {
+        "ticket": "General Admission \u2013 Tier 1",
+        "selectable": 1,
+        "page_limit": 4,
+        "configured_max": 4,
+        "reason": "low_stock",
+        "position": 0,
+        "stepper_max": 1
+      }
+    ],
     "ticket_data_ok": true,
     "legacy_price": 28.21,
     "price_source": "page_data"
@@ -373,7 +383,7 @@
         "tier": "VIP meet and greet and priority seating - 8PM",
         "price": 84.5,
         "soldout": false,
-        "selectable": 3,
+        "selectable": 2,
         "configured_max": 10,
         "availability": "L"
       },
@@ -392,12 +402,12 @@
     "limit_alerts": [
       {
         "ticket": "VIP meet and greet and priority seating - 8PM",
-        "selectable": 3,
+        "selectable": 2,
         "page_limit": 10,
         "configured_max": 10,
         "reason": "low_stock",
         "position": 1,
-        "stepper_max": 3
+        "stepper_max": 2
       }
     ],
     "ticket_data_ok": true,
